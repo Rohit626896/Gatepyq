@@ -2,7 +2,7 @@
 
 A working, responsive GATE CSE practice MVP built with Next.js App Router, strict TypeScript, Tailwind CSS, a shadcn-style Radix Button, Lucide, KaTeX, Zod, and Supabase. The default is an honest demo: 30 original questions, 10 subjects, 30 topics, MCQ/MSQ/NAT, and browser-local progress. No cloud credentials are needed to try it.
 
-The interface defaults to a deep navy background, slate cards, coral accents, and self-hosted variable Roboto (normal and italic). An optional light theme uses the same design system. Font files and their SIL Open Font License are included in `src/app/fonts`; no third-party font requests are made when browsing.
+The interface uses deep plum, lavender, and muted gold in dark mode, with warm ivory and violet in light mode. Both themes use self-hosted variable Roboto (normal and italic). Font files and their SIL Open Font License are included in `src/app/fonts`; no third-party font requests are made when browsing.
 
 ## Run locally
 
