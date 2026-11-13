@@ -1,0 +1,16 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { demoQuestions,subjects } from '../src/lib/questions/catalog';
+import { evaluate,metrics,latestAttempts } from '../src/lib/questions/engine';
+import { importSchema } from '../src/lib/questions/validation';
+import type { Attempt } from '../src/types';
+const attempt=(id:string,correct:boolean,seconds:number):Attempt=>({id:`a-${seconds}`,questionId:id,answer:['0'],correct,at:new Date(seconds*1000).toISOString()});
+test('MCQ accepts only the exact correct option',()=>{const q=demoQuestions[0];assert.equal(evaluate(q,['0']),true);assert.equal(evaluate(q,['1']),false);assert.equal(evaluate(q,['0','1']),false);});
+test('MSQ checks exact sets irrespective of selection order',()=>{const q=demoQuestions[2];assert.equal(evaluate(q,['2','0']),true);assert.equal(evaluate(q,['0']),false);assert.equal(evaluate(q,['0','1','2']),false);});
+test('NAT uses per-question range, including endpoints',()=>{const q=demoQuestions.find(q=>q.id==='demo-022')!;for(const v of ['1.66','1.665','1.67'])assert.equal(evaluate(q,[v]),true);for(const v of ['1.65','1.68','',' ','NaN','Infinity'])assert.equal(evaluate(q,[v]),false);assert.equal(evaluate(demoQuestions[1],['0.50001']),false);});
+test('retries preserve unique completion and update latest accuracy',()=>{const attempts=[attempt('demo-001',false,1),attempt('demo-001',true,2),attempt('demo-002',true,3)];assert.deepEqual(metrics(demoQuestions,attempts),{total:30,attempted:2,correct:2,accuracy:100,completion:7});});
+test('independent questions retain their latest states',()=>{const a=[attempt('demo-001',true,3),attempt('demo-002',false,2),attempt('demo-001',false,1)];const latest=latestAttempts(a);assert.equal(latest.get('demo-001')?.correct,true);assert.equal(latest.get('demo-002')?.correct,false);});
+test('unpublished and unavailable questions excluded from metrics',()=>{assert.equal(metrics([{...demoQuestions[0],published:false}],[attempt('demo-001',true,1)]).attempted,0);assert.deepEqual(metrics([],[]),{total:0,attempted:0,correct:0,accuracy:0,completion:0});});
+test('subject/topic/year browsing each selects matching records',()=>{for(const s of subjects){assert.equal(demoQuestions.filter(q=>q.subject===s.id).length,3);for(const t of s.topics)assert.equal(demoQuestions.filter(q=>q.subject===s.id&&q.topic===t).length,1);}assert.equal(demoQuestions.filter(q=>q.year===2024).length,10);});
+test('all original samples pass curation validation',()=>assert.equal(importSchema.parse(demoQuestions).length,30));
+test('imports reject bad answers, ranges, unknown taxonomy, fake verified sources and duplicates',()=>{for(const data of [[{...demoQuestions[0],answer:['9']}],[{...demoQuestions[1],natRange:[2,1]}],[{...demoQuestions[0],subject:'unknown'}],[{...demoQuestions[0],source:'verified'}],[demoQuestions[0],demoQuestions[0]],[{...demoQuestions[0],youtubeUrl:'javascript:alert(1)'}]])assert.equal(importSchema.safeParse(data).success,false);});

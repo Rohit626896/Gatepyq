@@ -1,0 +1,8 @@
+'use client';
+import { useState } from 'react';
+import { Search, ArrowRight } from 'lucide-react';
+import Link from 'next/link';
+import { subjects } from '@/lib/questions/catalog';
+import { SubjectCard } from '@/components/subject-card';
+import { DemoNotice } from '@/components/layout';
+export default function Subjects(){const [search,setSearch]=useState('');const filtered=subjects.filter(s=>(s.name+' '+s.short+' '+s.topics.join(' ')).toLowerCase().includes(search.toLowerCase()));return <div className="container page-section"><div className="breadcrumb"><Link href="/">Home</Link><span>/</span>Subjects</div><span className="eyebrow">THE CSE COLLECTION</span><h1 className="page-title">Build knowledge.<br/><span className="accent">Subject by subject.</span></h1><p className="page-description">A thoughtful starting point for every part of your GATE preparation.</p><div className="search-field subject-search"><Search size={18}/><input aria-label="Search subjects and topics" placeholder="Find a subject or topic…" value={search} onChange={e=>setSearch(e.target.value)}/><span>10 subjects</span></div><div className="subject-grid">{filtered.map((s,i)=><SubjectCard subject={s} index={i} key={s.id}/>)}</div>{!filtered.length&&<div className="empty-state"><Search/><h3>No subjects found</h3><p>Try another name or a topic like “SQL”.</p></div>}<div className="info-panel"><div><h3>General Aptitude</h3><p>Coming when curated content is ready. Quality comes first.</p></div><Link href="/practice" className="text-link">Explore the current collection <ArrowRight size={17}/></Link></div><DemoNotice/></div>;}

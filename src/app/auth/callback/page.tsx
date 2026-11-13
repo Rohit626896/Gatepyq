@@ -1,0 +1,5 @@
+'use client';
+import { useEffect, useState } from 'react';
+import { supabase } from '@/lib/supabase/client';
+import Link from 'next/link';
+export default function Callback(){const [message,setMessage]=useState('Confirming your sign-in…');useEffect(()=>{if(!supabase){setMessage('Authentication is not configured.');return;}const client=supabase;const run=async()=>{const p=new URLSearchParams(location.search);const error=p.get('error_description')||new URLSearchParams(location.hash.slice(1)).get('error_description');if(error){setMessage(error);return;}const code=p.get('code');if(code){const {error}=await client.auth.exchangeCodeForSession(code);if(error){setMessage(error.message);return;}}const {data}=await client.auth.getSession();if(data.session)location.replace('/dashboard/');else setMessage('Your confirmation link has been processed. Please sign in with your email and password.');};void run();},[]);return <div className="container empty-state"><h1>{message}</h1><Link href="/login" className="text-link">Go to login →</Link></div>;}
