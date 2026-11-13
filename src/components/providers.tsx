@@ -2,14 +2,14 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
 import type { User } from '@supabase/supabase-js';
 import { supabase } from '@/lib/supabase/client';
-import { demoQuestions } from '@/lib/questions/catalog';
+import { localQuestions } from '@/lib/questions/library';
 import { evaluate } from '@/lib/questions/engine';
 import type { Question, Attempt } from '@/types';
 interface State { questions:Question[]; attempts:Attempt[]; bookmarks:string[]; user:User|null; demo:boolean; ready:boolean; error:string; name:string; submit:(q:Question,a:string[])=>Promise<boolean>; bookmark:(id:string)=>Promise<void>; refresh:()=>Promise<void>; demoProfile:boolean; enterDemo:()=>void; logout:()=>Promise<void> }
 const Context=createContext<State|null>(null);
-const STORAGE='gatepyq-demo-v1';
+const STORAGE='gatepyq-local-v2';
 export function Providers({children}:{children:ReactNode}) {
- const [questions,setQuestions]=useState<Question[]>(supabase?[]:demoQuestions);
+ const [questions,setQuestions]=useState<Question[]>(supabase?[]:localQuestions);
  const [attempts,setAttempts]=useState<Attempt[]>([]); const [bookmarks,setBookmarks]=useState<string[]>([]); const [user,setUser]=useState<User|null>(null); const [name,setName]=useState('Learner'); const [ready,setReady]=useState(false); const [error,setError]=useState(''); const [demoProfile,setDemoProfile]=useState(false);
  const refresh=async()=>{ if(!supabase) return; setError(''); setReady(false); setAttempts([]); setBookmarks([]); try {
   const {data:{user:current}}=await supabase.auth.getUser(); setUser(current);

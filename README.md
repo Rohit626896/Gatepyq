@@ -1,6 +1,18 @@
 # GATEPYQ
 
-A working, responsive GATE CSE practice MVP built with Next.js App Router, strict TypeScript, Tailwind CSS, a shadcn-style Radix Button, Lucide, KaTeX, Zod, and Supabase. The default is an honest demo: 30 original questions, 10 subjects, 30 topics, MCQ/MSQ/NAT, and browser-local progress. No cloud credentials are needed to try it.
+A working, responsive GATE CSE practice MVP built with Next.js App Router, strict TypeScript, Tailwind CSS, a shadcn-style Radix Button, Lucide, KaTeX, Zod, and Supabase. The active local library is the supplied **GATE CSE 2025 Set 2** paper: 65 questions, 100 marks, MCQ/MSQ/NAT, 10 CSE subjects plus General Aptitude, and browser-local progress. No cloud credentials are needed to try it.
+
+## Supplied 2025 paper
+
+The active questions are stored in `src/lib/questions/data/gate-cse-2025-set-2.json`; the ten referenced diagrams are in `public/questions/gate-2025-set-2/`. `content/gate-2025-set-2-import.json` records provenance, the input hash, and counts. The file supplied 32 MCQs, 18 MSQs, and 15 NATs. Original section numbers, answer letters, and each NAT's accepted range are preserved. Every question links to its GATE Overflow discussion. Answer keys are imported from the user-supplied document, **not independently certified against an official key**. No worked explanations were supplied, so the app shows an answer-key note and source link.
+
+Re-extract from the original saved document and its companion asset directory:
+
+```sh
+node scripts/extract-saved-paper.mjs "C:/path/to/results.php.html"
+```
+
+The extractor parses data without executing page scripts and ignores personal results, timing, charts, and engagement statistics. The original demo questions remain development fixtures and are not part of the active library. Local progress uses a new storage namespace so demonstration attempts/bookmarks cannot be confused with the real-paper IDs; old demo storage is not deleted. **Database work for this paper is deferred:** do not apply this imported dataset to the existing Supabase migration until its `imported` provenance and section fields are supported in the next database phase. No database changes were applied as part of this import.
 
 The interface uses deep plum, lavender, and muted gold in dark mode, with warm ivory and violet in light mode. Both themes use self-hosted variable Roboto (normal and italic). Font files and their SIL Open Font License are included in `src/app/fonts`; no third-party font requests are made when browsing.
 
@@ -32,7 +44,7 @@ The deployable static app is in `out/`. `next start` is not used for static expo
 4. Expand a subject for topic progress. Open Bookmarks or Revision to practise those collections.
 5. Refresh: demo data persists in this browser's localStorage. It never syncs across devices. Guest practice does not require an account.
 
-Sample year labels are demonstration collection labels, **not authentic GATE paper attribution**. There are no fabricated engagement statistics or fake external solution URLs. Empty states and all totals use the actual catalogue.
+The active 2025 year collection comes from the supplied paper. Year labels on development-only sample fixtures remain demo collection labels. There are no fabricated engagement statistics or fake external solution URLs. Empty states and all totals use the actual active catalogue.
 
 ## Configure real Supabase accounts
 

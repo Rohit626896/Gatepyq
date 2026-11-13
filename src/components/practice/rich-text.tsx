@@ -1,6 +1,6 @@
 import katex from 'katex';
 function Inline({text}:{text:string}){return <>{text.split(/(\$[^$]+\$)/g).map((part,j)=>part.startsWith('$')&&part.endsWith('$')?<span key={j} className="math" dangerouslySetInnerHTML={{__html:katex.renderToString(part.slice(1,-1),{throwOnError:false,trust:false,strict:'ignore'})}}/>:part)}</>;}
-export function RichText({text}:{text:string}){return <div className="rich-text">{text.split(/\n\n/).map((paragraph,i)=>{
+export function RichText({text}:{text:string}){const blocks=text.split(/(```[\s\S]*?```)/g).flatMap(part=>part.startsWith('```')?[part]:part.split(/\n\n/)).filter(part=>part.trim());return <div className="rich-text">{blocks.map((paragraph,i)=>{
  const image=paragraph.match(/^!\[([^\]]+)\]\((https:\/\/[^\s)]+|\/(?!\/)[^\s)]+)\)$/);
  if(image)return <figure key={i}><img src={image[2]} alt={image[1]} loading="lazy"/><figcaption>{image[1]}</figcaption></figure>;
  if(paragraph.startsWith('int ')||paragraph.startsWith('```'))return <pre key={i}><code>{paragraph.replace(/```\w*\n?|```/g,'')}</code></pre>;

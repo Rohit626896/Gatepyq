@@ -1,0 +1,21 @@
+{
+  "paper": "GATE CSE 2025 Set 2",
+  "source": "User-supplied saved results.php.html",
+  "sourcePage": "https://gateoverflow.in/exam/861",
+  "sha256": "f5febeed29c95ae406a447d8421576bc3e7152ca4de4e63c2afaf73b5018710f",
+  "questions": 65,
+  "assets": 10,
+  "marks": 100,
+  "types": {
+    "MCQ": 32,
+    "NAT": 15,
+    "MSQ": 18
+  },
+  "notes": [
+    "No page scripts or personal result data imported.",
+    "Answer keys are preserved from the supplied file, not independently certified.",
+    "Only question diagrams are copied from the companion folder.",
+    "No third-party worked solutions were copied.",
+    "Database integration is deferred."
+  ]
+}

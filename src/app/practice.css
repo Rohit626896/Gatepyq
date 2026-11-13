@@ -1,4 +1,5 @@
 /* A single reading card, with plain answer rows rather than a stack of option cards. */
+.question-meta{flex-wrap:wrap}.paper-question-label{color:var(--primary);font-size:10px;border-left:1px solid var(--line);padding-left:9px}.rich-text>p{white-space:pre-line}.rich-text figure img{background:#fff;padding:10px;border:1px solid var(--line)}.answer-option .rich-text figure img{max-height:180px;max-width:240px;object-fit:contain}.answer-option .rich-text figure{margin:4px 0}.rich-text .math{white-space:normal}
 .refined-question-card{padding:27px 30px;border-radius:16px;border-color:var(--line);box-shadow:0 5px 20px #11081e05;background:var(--surface)}
 .refined-question-card .question-card-header{padding-bottom:18px;margin-bottom:18px;border-bottom:1px solid var(--line);gap:15px}
 .refined-question-card .question-meta{gap:11px;line-height:1.6}.refined-question-card .question-number{background:var(--primary-soft);color:var(--primary);border:1px solid var(--line);padding:7px 10px;border-radius:9px;font-size:13px;letter-spacing:.02em;margin-right:3px}
