@@ -12,8 +12,6 @@ html.light{--bg:#faf8f3;--surface:#fffefa;--soft:#f1edf5;--text:#30283c;--muted:
 .subject-icon.mint{background:#9cc6b212;color:#9cc6b2;border-color:var(--line)}
 .subject-icon.rose{background:#d6a9c212;color:#d6a9c2;border-color:var(--line)}
 .light .subject-icon.blue{background:#e8eaf7;color:#566791}.light .subject-icon.mint{background:#e6eee7;color:#47735a}.light .subject-icon.rose{background:#f3e7ed;color:#93617c}
-.home-progress-thought>svg{color:var(--accent)}.home-progress-heading .eyebrow{color:var(--accent)}
-.home-progress-card .progress-library-badge{color:var(--accent);background:var(--accent-soft);border-color:var(--line)}
 .light .logo-mark,.light .btn-primary{color:var(--on-action)}
 @media(max-width:900px){.theme-picker button{padding-inline:8px}.nav-links{gap:18px}.nav-links a{font-size:13px}.nav-actions{gap:9px}}
 @media(max-width:800px){.mobile-menu{display:inline-flex}.nav-links{display:none;position:absolute;top:72px;left:0;right:0;padding:20px;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:0 10px 25px #0001;gap:0}.nav-links.open{display:flex;flex-direction:column;align-items:stretch}.nav-links a{padding:13px 10px;font-size:14px}.theme-picker button{padding-inline:10px}}

@@ -6,7 +6,6 @@ import './globals.css';
 import 'katex/dist/katex.min.css';
 import './redesign.css';
 import './themes.css';
-import './home-progress.css';
 import './practice.css';
 import './footer.css';
 const roboto=localFont({src:[{path:'./fonts/Roboto-normal.woff2',weight:'100 900',style:'normal'},{path:'./fonts/Roboto-italic.woff2',weight:'100 900',style:'italic'}],variable:'--font-roboto',display:'swap'});
