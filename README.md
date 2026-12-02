@@ -12,9 +12,9 @@ Re-extract from the original saved document and its companion asset directory:
 node scripts/extract-saved-paper.mjs "C:/path/to/results.php.html"
 ```
 
-The extractor parses data without executing page scripts and ignores personal results, timing, charts, and engagement statistics. The original demo questions remain development fixtures and are not part of the active library. Local progress uses a new storage namespace so demonstration attempts/bookmarks cannot be confused with the real-paper IDs; old demo storage is not deleted. **Database work for this paper is deferred:** do not apply this imported dataset to the existing Supabase migration until its `imported` provenance and section fields are supported in the next database phase. No database changes were applied as part of this import.
+The extractor parses data without executing page scripts and ignores personal results, timing, charts, and engagement statistics. The original demo questions remain development fixtures and are not part of the active library. Local progress uses a separate storage namespace so demonstration attempts/bookmarks cannot be confused with the real-paper IDs; old demo storage is not deleted. The database now supports imported provenance, original section numbers, paper records, and diagram metadata. Follow [the database setup guide](supabase/README.md); `supabase/setup.sql` creates a fresh installation and imports the supplied 65 questions in one transaction. No hosted database is provisioned just by building the frontend.
 
-The interface uses deep plum, lavender, and muted gold in dark mode, with warm ivory and violet in light mode. Both themes use self-hosted variable Roboto (normal and italic). Font files and their SIL Open Font License are included in `src/app/fonts`; no third-party font requests are made when browsing.
+The interface starts in light mode, with white and soft gray surfaces, a forest green accent, and simple bordered cards. An optional dark palette keeps the same layout and content. Both themes use self-hosted variable Roboto (normal and italic). Font files and their SIL Open Font License are included in `src/app/fonts`; no third-party font requests are made when browsing. Theme preferences use `gatepyq-theme-v3` so the refreshed design opens in light mode until a visitor chooses otherwise.
 
 ## Run locally
 
@@ -26,7 +26,7 @@ corepack pnpm install
 corepack pnpm dev
 ```
 
-Visit http://localhost:3000. If pnpm is installed directly, `pnpm dev` works too. On the original machine, `Start.ps1` also discovers Codex's bundled Node runtime.
+Visit http://localhost:3000. If pnpm is installed directly, `pnpm dev` works too.
 
 ```sh
 pnpm test
@@ -35,6 +35,14 @@ pnpm build
 ```
 
 The deployable static app is in `out/`. `next start` is not used for static exports; serve `out/` with a static host. For local production preview use `node scripts/preview.mjs` after building.
+
+## Before publishing to GitHub
+
+Keep real credentials in the ignored `.env.local` file on your computer. The checked-in `.env.example` contains empty placeholders. Never prefix a server secret with `NEXT_PUBLIC_`; only the Supabase publishable key and project URL are public browser configuration.
+
+Run `pnpm security:check` before committing or pushing. It checks the working tree, staged file versions and Git history for common credential formats, and blocks local/private files even if force-added. GitHub Actions runs the same check without receiving your Supabase keys.
+
+Generated import batches and live reports (`content/publication/`), raw source documents, local hosting/editor configuration, caches, builds and backups stay local. Curated question JSON, public question diagrams, database migrations, source code and tests remain part of the project. Tests generate their publication SQL in memory and do not require local credentials or ignored import reports. The optional local hosting configuration is also preserved on disk without being tracked by Git.
 
 ## Try the experience
 
@@ -48,12 +56,12 @@ The active 2025 year collection comes from the supplied paper. Year labels on de
 
 ## Configure real Supabase accounts
 
-1. Create a Supabase project. Apply `supabase/migrations/001_initial.sql` with the SQL Editor or Supabase CLI.
-2. Copy `.env.example` to `.env.local`; set `NEXT_PUBLIC_SUPABASE_URL` and the project's public anon/publishable key as `NEXT_PUBLIC_SUPABASE_ANON_KEY`. Never use a service role key in a `NEXT_PUBLIC_` variable.
+1. Create a Supabase project. For a fresh project, run `supabase/setup.sql` in the SQL Editor. For an existing installation, apply only outstanding migrations in order: 002 adds the question bank; 003 preserves alternative answer keys. See [the database guide](supabase/README.md) for the CLI migration alternative.
+2. Copy `.env.example` to `.env.local`; set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (or the legacy `NEXT_PUBLIC_SUPABASE_ANON_KEY`). Only public keys belong in `NEXT_PUBLIC_` variables.
 3. Set `NEXT_PUBLIC_SITE_URL` to the actual deployed origin. In Supabase Auth URL settings, set that origin as Site URL and allow `<origin>/auth/callback/` and `http://localhost:3000/auth/callback/` as redirect URLs.
 4. Enable email/password authentication; keep email confirmation enabled. New accounts receive private profiles through a database trigger. Confirm email before logging in.
 5. Optional Google: configure the provider in Supabase and set `NEXT_PUBLIC_GOOGLE_AUTH_ENABLED=true` before building. The UI shows the button only when enabled.
-6. For seed/import scripts, supply the URL and `SUPABASE_SERVICE_ROLE_KEY` through the shell or Node's `--env-file=.env.local` option. Scripts do not automatically read `.env.local`. Run `pnpm seed` to validate, then `pnpm seed --apply` to populate the database. Rerunning an applied seed intentionally rejects duplicates.
+6. Trusted import/storage scripts automatically read `.env.local`. Set `SUPABASE_SECRET_KEY` (or the legacy `SUPABASE_SERVICE_ROLE_KEY`) there. `pnpm seed` validates the real 65-question paper; `pnpm seed --apply` imports it if not already seeded by `setup.sql`. Rerunning an applied seed rejects duplicates. `pnpm db:storage --apply` creates the diagram/PDF buckets and uploads the packaged diagrams.
 7. Restart/rebuild after changing public environment variables. These variables are embedded at build time.
 
 When Supabase is configured, the app uses only published database questions, not fallback demo data. Account attempts are submitted through `submit_answer`, which validates the answer and computes correctness in PostgreSQL. Private profile, attempt, and bookmark queries are restricted by RLS. Direct client writes of arbitrary correctness values are prohibited. Signed-out visitors can practise without saving cloud data.
@@ -91,7 +99,7 @@ pnpm import:questions ./questions.json --apply
 
 The default is validation-only. `--apply` inserts validated records with a trusted service role key. Numeric questions require `natRange: [min,max]`, including exact answers as `[value,value]`. Option answers use zero-based string indices. MSQs require all and only the correct options. `source: "verified"` requires an HTTPS `sourceUrl`; a human must still verify authenticity and publication rights. Optional `gateoverflowUrl` and `youtubeUrl` are validated and safely opened. Text supports inline `$KaTeX$`, paragraphs, and basic code snippets, with raw HTML treated as text.
 
-Imports validate subject/topic references, option indices, finite ranges, safe solution URL domains, duplicate IDs, and duplicate normalized statements. A unique database fingerprint also prevents duplicates across files. Question insertion is an atomic multi-row insert; subject/topic setup is idempotent. No third-party solutions are scraped. Extend the configured taxonomy in `catalog.ts` for new topics and rebuild to generate their meaningful routes. Year routes are generated from 1991 through the build year.
+Imports validate subject/topic references, option indices, finite ranges, safe solution URL domains, duplicate IDs, original numbering, and duplicate normalized statements within a paper. Database constraints also prevent duplicates across files for the same paper; a repeated question in a different paper is allowed. Taxonomy, papers, questions and asset metadata are inserted through one atomic transaction. No third-party solutions are scraped. Extend the configured taxonomy in `catalog.ts` for new topics and rebuild to generate their routes. Year routes are generated from 1991 through the build year.
 
 ## Data and progress definitions
 
@@ -104,18 +112,18 @@ Imports validate subject/topic references, option indices, finite ranges, safe s
 
 ## Architecture
 
-`src/app` contains routes; `components/practice` contains the scroll-based engine and independent question cards. `lib/questions` contains the curated catalogue, evaluation, validation, and pure progress functions. `components/providers.tsx` handles demo storage and Supabase data access. `supabase/` contains schema and policy checks; `scripts/` contains trusted seed/import utilities. Theme choice is stored locally. The homepage alone contains a labeled advertisement placeholder.
+`src/app` contains routes; `components/practice` contains the scroll-based engine and independent question cards. `lib/questions` contains the curated catalogue, evaluation, validation, and pure progress functions. `components/providers.tsx` handles demo storage and Supabase data access. `supabase/` contains schema and policy checks; `scripts/` contains trusted extraction, seed and import utilities. Theme choice is stored locally.
 
-## Deploy on Cloudflare
+## Deploy on AWS
 
-This app uses Next.js **static export**. It has no Node-only production server, server actions, middleware, or runtime API routes. Supabase provides the HTTP backend, authentication, PostgreSQL, and RLS. This is a Cloudflare-compatible architecture without a Next.js runtime adapter.
+The prepared architecture is **private S3 + CloudFront for the website, with Supabase PostgreSQL/Auth/Storage as the backend**. This app uses Next.js static export and does not require a Node.js production server. AWS hosting does not automatically provision or connect the Supabase database.
 
-For Cloudflare Pages, connect the repository, set the project root to this folder, use build command `pnpm build`, and output directory `out`. Set public environment variables before building. Use a supported Node version (22+). The same output can be served by Cloudflare Workers Static Assets. Cloudflare setup reference: https://developers.cloudflare.com/pages/framework-guides/nextjs/deploy-a-static-nextjs-site/
+Follow [the AWS deployment guide](docs/AWS-DEPLOYMENT.md) for the CloudFormation template, production configuration checks, custom domain, and upload workflow. `pnpm build:production` requires the real backend configuration; `pnpm aws:deploy` previews its plan and only writes to AWS with `--apply`. This checkout has not provisioned AWS resources. Run `pnpm db:check` to verify the configured Supabase connection using read-only requests.
 
-The Sites-hosted preview is private by default. `.openai/hosting.json` identifies that deployment. To enable real accounts there, rebuild and republish with your own public Supabase configuration. Runtime-only secret changes cannot modify a static JavaScript bundle.
+Use [the paper import guide](docs/PAPER-IMPORTS.md) to extract saved HTML and validate question papers and their diagrams. The seed fixture contains 2025 Set 2; the supplied collection prepares 1,854 questions across 27 papers and 247 diagrams. Eleven source questions need missing keys or a missing image and remain excluded. See the ignored local `content/publication/` directory for generated import batches, SQL, source reports and the latest verified live status.
 
 ## Verification and current limits
 
-Pure tests cover MCQ/MSQ/NAT evaluation, range endpoints, subject/topic/year selection, independent state aggregation, unique completion, latest-attempt accuracy, unpublished denominators, and malformed/duplicate imports. Run `supabase/tests/policies.sql` after migration for structural checks. **Live Supabase signup, email delivery, Google OAuth, RPC execution, and two-user RLS isolation require a configured project and have not been verified without credentials.** Before launch, test with two accounts and ensure neither can read or mutate the other's records or write attempts directly.
+Pure tests cover evaluation, browsing and progress. PostgreSQL integration tests execute the SQL in PGlite with Supabase's role/identity contract simulated, including two-user isolation, server grading, import rollback, migration data preservation, and pagination past 1,000 records. Run `supabase/tests/policies.sql` in a hosted project for structural checks. Live signup, email delivery, Google OAuth, PostgREST and Storage uploads still require verification against a connected Supabase project.
 
-The small MVP fetches at most 1,000 published questions and the database's default response limit applies to attempt history. Browser rendering is batched at 20 cards with a Load more control that preserves the continuous feed. Before importing a large real library, replace catalogue/history fetching with filtered cursor pagination and aggregate SQL progress queries; otherwise totals beyond the response limit will be incomplete. Math/code, Markdown pipe tables, and standalone `![alt](https://image-url)` image paragraphs are supported in questions and explanations. A visual content editor and CMS are not included. There is no password-reset UI yet. No payments, timed mocks, rankings, or paid tests are implemented. This is an initial working MVP, not a claim of production readiness.
+The app fetches lightweight catalogue metadata in cursor-paginated requests, then fetches/caches full question bodies for rendered cards. Latest attempts and bookmarks are paginated too; the 1,000-row truncation is removed. Browser rendering remains batched at 20 cards with Load more. SQL progress aggregates are available through `get_my_progress()`. Text search runs on the database. Math/code, Markdown tables and standalone image paragraphs are supported. A visual content editor/CMS, password-reset UI, payments, timed mocks, rankings and paid tests are not included. Production load testing is still needed before claiming capacity for 500 simultaneous students.

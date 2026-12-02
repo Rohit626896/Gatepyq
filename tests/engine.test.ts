@@ -1,11 +1,21 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { demoQuestions,subjects } from '../src/lib/questions/catalog';
-import { evaluate,metrics,latestAttempts } from '../src/lib/questions/engine';
+import { evaluate,metrics,latestAttempts,numericalAnswerLabel } from '../src/lib/questions/engine';
 import { importSchema } from '../src/lib/questions/validation';
 import type { Attempt } from '../src/types';
 const attempt=(id:string,correct:boolean,seconds:number):Attempt=>({id:`a-${seconds}`,questionId:id,answer:['0'],correct,at:new Date(seconds*1000).toISOString()});
 test('MCQ accepts only the exact correct option',()=>{const q=demoQuestions[0];assert.equal(evaluate(q,['0']),true);assert.equal(evaluate(q,['1']),false);assert.equal(evaluate(q,['0','1']),false);});
+test('MCQ alternative keys accept one listed choice while disjoint NAT intervals reject the gap',()=>{
+ const mcq={...demoQuestions[0],answer:['0','2']};
+ assert.equal(evaluate(mcq,['0']),true);assert.equal(evaluate(mcq,['2']),true);assert.equal(evaluate(mcq,['0','2']),false);assert.equal(evaluate(mcq,['1']),false);
+ const nat={...demoQuestions[1],answer:['819'],natRange:[819,820,205,205] as [number,number,...number[]]};
+ for(const value of ['205','819','819.5','820'])assert.equal(evaluate(nat,[value]),true);
+ for(const value of ['204.9','205.1','500','818.9','820.1'])assert.equal(evaluate(nat,[value]),false);
+ assert.ok(numericalAnswerLabel(nat.natRange).includes(' or 205'));
+ assert.equal(importSchema.parse([mcq,nat]).length,2);
+ for(const bounds of [[819,820,205],[819,820,206,205],[819,820,NaN,205]])assert.equal(importSchema.safeParse([{...nat,natRange:bounds}]).success,false);
+});
 test('MSQ checks exact sets irrespective of selection order',()=>{const q=demoQuestions[2];assert.equal(evaluate(q,['2','0']),true);assert.equal(evaluate(q,['0']),false);assert.equal(evaluate(q,['0','1','2']),false);});
 test('NAT uses per-question range, including endpoints',()=>{const q=demoQuestions.find(q=>q.id==='demo-022')!;for(const v of ['1.66','1.665','1.67'])assert.equal(evaluate(q,[v]),true);for(const v of ['1.65','1.68','',' ','NaN','Infinity'])assert.equal(evaluate(q,[v]),false);assert.equal(evaluate(demoQuestions[1],['0.50001']),false);});
 test('retries preserve unique completion and update latest accuracy',()=>{const attempts=[attempt('demo-001',false,1),attempt('demo-001',true,2),attempt('demo-002',true,3)];assert.deepEqual(metrics(demoQuestions,attempts),{total:30,attempted:2,correct:2,accuracy:100,completion:7});});

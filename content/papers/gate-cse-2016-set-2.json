@@ -1,0 +1,1665 @@
+[
+  {
+    "id": "gate-2016-set-2-ga-01",
+    "subject": "general-aptitude",
+    "topic": "Analytical Aptitude",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 1,
+    "text": "Pick the odd one from the following options.",
+    "options": [
+      "$\\text{CADBE}$",
+      "$\\text{JHKIL}$",
+      "$\\text{XVYWZ}$",
+      "$\\text{ONPMQ}$"
+    ],
+    "answer": [
+      "3"
+    ],
+    "explanation": "The supplied answer key marks option D. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39528",
+    "gateoverflowUrl": "https://gateoverflow.in/39528",
+    "published": true,
+    "paperSection": "General Aptitude",
+    "originalNumber": 1
+  },
+  {
+    "id": "gate-2016-set-2-ga-02",
+    "subject": "general-aptitude",
+    "topic": "Verbal Aptitude",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 1,
+    "text": "The man who is now Municipal Commissioner worked as ________________.",
+    "options": [
+      "the security guard at a university",
+      "a security guard at the university",
+      "a security guard at university",
+      "the security guard at the university"
+    ],
+    "answer": [
+      "1"
+    ],
+    "explanation": "The supplied answer key marks option B. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39529",
+    "gateoverflowUrl": "https://gateoverflow.in/39529",
+    "published": true,
+    "paperSection": "General Aptitude",
+    "originalNumber": 2
+  },
+  {
+    "id": "gate-2016-set-2-ga-03",
+    "subject": "general-aptitude",
+    "topic": "Verbal Aptitude",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 1,
+    "text": "Find the odd one in the following group of words.\n\nmock, deride, praise, jeer",
+    "options": [
+      "Mock",
+      "Deride",
+      "Praise",
+      "Jeer"
+    ],
+    "answer": [
+      "2"
+    ],
+    "explanation": "The supplied answer key marks option C. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39530",
+    "gateoverflowUrl": "https://gateoverflow.in/39530",
+    "published": true,
+    "paperSection": "General Aptitude",
+    "originalNumber": 3
+  },
+  {
+    "id": "gate-2016-set-2-ga-04",
+    "subject": "general-aptitude",
+    "topic": "Verbal Aptitude",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 1,
+    "text": "Nobody knows how the Indian cricket team is going to cope with the difficult and seamer-friendly wickets in Australia.\n\nChoose the option which is closest in meaning to the underlined phrase in the above sentence.",
+    "options": [
+      "Put up with.",
+      "Put in with.",
+      "Put down to.",
+      "Put up against."
+    ],
+    "answer": [
+      "0"
+    ],
+    "explanation": "The supplied answer key marks option A. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39531",
+    "gateoverflowUrl": "https://gateoverflow.in/39531",
+    "published": true,
+    "paperSection": "General Aptitude",
+    "originalNumber": 4
+  },
+  {
+    "id": "gate-2016-set-2-ga-05",
+    "subject": "general-aptitude",
+    "topic": "Quantitative Aptitude",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 1,
+    "text": "In a quadratic function, the value of the product of the roots $(\\alpha, \\beta)$ is $4$. Find the value of\n\n$\\dfrac{\\alpha^{n}+\\beta^{n}}{\\alpha^{-n}+\\beta^{-n}}$",
+    "options": [
+      "$n^{4}$",
+      "$4^{n}$",
+      "$2^{2n-1}$",
+      "$4^{n-1}$"
+    ],
+    "answer": [
+      "1"
+    ],
+    "explanation": "The supplied answer key marks option B. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39532",
+    "gateoverflowUrl": "https://gateoverflow.in/39532",
+    "published": true,
+    "paperSection": "General Aptitude",
+    "originalNumber": 5
+  },
+  {
+    "id": "gate-2016-set-2-ga-06",
+    "subject": "general-aptitude",
+    "topic": "Verbal Aptitude",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 2,
+    "text": "Computers were invented for performing only high-end useful computations. However, it is no understatement that they have taken over our world today. The internet, for example, is ubiquitous. Many believe that the internet itself is an unintended consequence of the original invention. With the advent of mobile computing on our phones, a whole new dimension is now enabled. One is left wondering if all these developments are good or, more importantly, required.\n\nWhich of the statement(s) below is/are logically valid and can be inferred from the above paragraph?\n\n(i) The author believes that computers are not good for us.\n\n(ii) Mobile computers and the internet are both intended inventions.",
+    "options": [
+      "(i) only",
+      "(ii) only",
+      "Both (i) and (ii)",
+      "Neither (i) nor (ii)"
+    ],
+    "answer": [
+      "3"
+    ],
+    "explanation": "The supplied answer key marks option D. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39533",
+    "gateoverflowUrl": "https://gateoverflow.in/39533",
+    "published": true,
+    "paperSection": "General Aptitude",
+    "originalNumber": 6
+  },
+  {
+    "id": "gate-2016-set-2-ga-07",
+    "subject": "general-aptitude",
+    "topic": "Analytical Aptitude",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 2,
+    "text": "All hill-stations have a lake. Ooty has two lakes.\n\nWhich of the statement(s) below is/are logically valid and can be inferred from the above sentences?\n\ni. Ooty is not a hill-station.\nii. No hill-station can have more than one lake.",
+    "options": [
+      "(i) only.",
+      "(ii) only.",
+      "Both (i) and (ii)",
+      "Neither (i) nor (ii)"
+    ],
+    "answer": [
+      "3"
+    ],
+    "explanation": "The supplied answer key marks option D. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39534",
+    "gateoverflowUrl": "https://gateoverflow.in/39534",
+    "published": true,
+    "paperSection": "General Aptitude",
+    "originalNumber": 7
+  },
+  {
+    "id": "gate-2016-set-2-ga-08",
+    "subject": "general-aptitude",
+    "topic": "Quantitative Aptitude",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 2,
+    "text": "![Question diagram](/questions/gate-cse-2016-set-2/diagram-01.png)",
+    "options": [
+      "$f(x) = 1 - |x - 1|$",
+      "$f(x) =1 + |x - 1|$",
+      "$f(x) = 2 - |x - 1|$",
+      "$f(x) = 2 + |x - 1|$"
+    ],
+    "answer": [
+      "2"
+    ],
+    "explanation": "The supplied answer key marks option C. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39535",
+    "gateoverflowUrl": "https://gateoverflow.in/39535",
+    "published": true,
+    "paperSection": "General Aptitude",
+    "originalNumber": 8
+  },
+  {
+    "id": "gate-2016-set-2-ga-09",
+    "subject": "general-aptitude",
+    "topic": "Quantitative Aptitude",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 2,
+    "text": "Among $150$ faculty members in an institute, $55$ are connected with each other through Facebook and $85$ are connected through Whatsapp. $30$ faculty members do not have Facebook or Whatsapp accounts. The numbers of faculty members connected only through Facebook accounts is _______.",
+    "options": [
+      "$35$",
+      "$45$",
+      "$65$",
+      "$90$"
+    ],
+    "answer": [
+      "0"
+    ],
+    "explanation": "The supplied answer key marks option A. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39536",
+    "gateoverflowUrl": "https://gateoverflow.in/39536",
+    "published": true,
+    "paperSection": "General Aptitude",
+    "originalNumber": 9
+  },
+  {
+    "id": "gate-2016-set-2-ga-10",
+    "subject": "general-aptitude",
+    "topic": "Quantitative Aptitude",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 2,
+    "text": "In a $2 \\times 4$ rectangle grid shown below, each cell is rectangle. How many rectangles can be observed in the grid?\n\n$\\begin{array}{|c|c|c|c|c|}\\hline{\\;\\;\\;}&{\\;\\;\\;}&{\\;\\;\\;}&{\\;\\;\\;}\\\\\\hline{}&{}&{}&\\\\\\hline\\end{array}$",
+    "options": [
+      "$21$",
+      "$27$",
+      "$30$",
+      "$36$"
+    ],
+    "answer": [
+      "2"
+    ],
+    "explanation": "The supplied answer key marks option C. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39537",
+    "gateoverflowUrl": "https://gateoverflow.in/39537",
+    "published": true,
+    "paperSection": "General Aptitude",
+    "originalNumber": 10
+  },
+  {
+    "id": "gate-2016-set-2-cs-01",
+    "subject": "digital-logic",
+    "topic": "Combinational Circuits",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 1,
+    "text": "Let, $x_{1} ⊕ x_{2} ⊕ x_{3} ⊕ x_{4}= 0$ where $x_{1}, x_{2}, x_{3}, x_{4}$ are Boolean variables, and $⊕$ is the XOR operator.\n\nWhich one of the following must always be TRUE?",
+    "options": [
+      "$x_{1}x_{2}x_{3}x_{4} = 0$",
+      "$x_{1}x_{3} + x_{2} = 0$",
+      "$\\bar{x}_{1} ⊕ \\bar{x}_{3} = \\bar{x}_{2} ⊕ \\bar{x}_{4}$",
+      "$x_{1} + x_{2} + x_{3} + x_{4} = 0$"
+    ],
+    "answer": [
+      "2"
+    ],
+    "explanation": "The supplied answer key marks option C. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39540",
+    "gateoverflowUrl": "https://gateoverflow.in/39540",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 1
+  },
+  {
+    "id": "gate-2016-set-2-cs-02",
+    "subject": "engineering-mathematics",
+    "topic": "Probability",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 1,
+    "text": "Suppose that a shop has an equal number of LED bulbs of two different types. The probability of an LED bulb lasting more than $100$ hours given that it is of Type $1$ is $0.7$, and given that it is of Type $2$ is $0.4$. The probability that an LED bulb chosen uniformly at random lasts more than $100$ hours is _________.",
+    "options": [],
+    "answer": [
+      "0.55"
+    ],
+    "natRange": [
+      0.55,
+      0.55
+    ],
+    "explanation": "The supplied answer key accepts 0.55. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39541",
+    "gateoverflowUrl": "https://gateoverflow.in/39541",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 2
+  },
+  {
+    "id": "gate-2016-set-2-cs-03",
+    "subject": "theory-of-computation",
+    "topic": "Regular Languages",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 1,
+    "text": "Language $L_{1}$ is defined by the grammar: $S_{1} \\rightarrow a S_{1} b \\mid \\varepsilon$\n\nLanguage $L_{2}$ is defined by the grammar: $S_{2} \\rightarrow a b S_{2} \\mid \\varepsilon$\n\nConsider the following statements:\n\n•. P: $L_{1}$ is regular\n•. Q: $L_{2}$ is regular\n\nWhich one of the following is TRUE?",
+    "options": [
+      "Both $P$ and $Q$ are true.",
+      "$P$ is true and $Q$ is false.",
+      "$P$ is false and $Q$ is true.",
+      "Both $P$ and $Q$ are false."
+    ],
+    "answer": [
+      "2"
+    ],
+    "explanation": "The supplied answer key marks option C. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39542",
+    "gateoverflowUrl": "https://gateoverflow.in/39542",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 3
+  },
+  {
+    "id": "gate-2016-set-2-cs-04",
+    "subject": "computer-networks",
+    "topic": "Network Layer",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 1,
+    "text": "In an Ethernet local area network, which one of the following statements is TRUE?",
+    "options": [
+      "A station stops to sense the channel once it starts transmitting a frame.",
+      "The purpose of the jamming signal is to pad the frames that are smaller than the minimum frame size.",
+      "A station continues to transmit the packet even after the collision is detected.",
+      "The exponential back off mechanism reduces the probability of collision on retransmissions."
+    ],
+    "answer": [
+      "3"
+    ],
+    "explanation": "The supplied answer key marks option D. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39543",
+    "gateoverflowUrl": "https://gateoverflow.in/39543",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 4
+  },
+  {
+    "id": "gate-2016-set-2-cs-05",
+    "subject": "engineering-mathematics",
+    "topic": "Linear Algebra",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 1,
+    "text": "Consider the systems, each consisting of $m$ linear equations in $n$ variables.\n\nI. If $m < n$, then all such systems have a solution.\nII. If $m > n$, then none of these systems has a solution.\nIII. If $m = n$, then there exists a system which has a solution.\n\nWhich one of the following is CORRECT?",
+    "options": [
+      "$\\text{I, II}$ and $\\text{III}$ are true.",
+      "Only $\\text{II}$ and $\\text{III}$ are true.",
+      "Only $\\text{III}$ is true.",
+      "None of them is true."
+    ],
+    "answer": [
+      "2"
+    ],
+    "explanation": "The supplied answer key marks option C. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39545",
+    "gateoverflowUrl": "https://gateoverflow.in/39545",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 5
+  },
+  {
+    "id": "gate-2016-set-2-cs-06",
+    "subject": "digital-logic",
+    "topic": "Combinational Circuits",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 1,
+    "text": "Let $X$ be the number of distinct $16$-bit integers in $2's$ complement representation. Let $Y$ be the number of distinct $16$-bit integers in sign magnitude representation Then $X - Y$ is______.",
+    "options": [],
+    "answer": [
+      "1"
+    ],
+    "natRange": [
+      1,
+      1
+    ],
+    "explanation": "The supplied answer key accepts 1. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39546",
+    "gateoverflowUrl": "https://gateoverflow.in/39546",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 6
+  },
+  {
+    "id": "gate-2016-set-2-cs-07",
+    "subject": "computer-organization",
+    "topic": "Instructions",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 1,
+    "text": "A processor has $40$ distinct instruction and $24$ general purpose registers. A $32$-bit instruction word has an opcode, two registers operands and an immediate operand. The number of bits available for the immediate operand field is_______.",
+    "options": [],
+    "answer": [
+      "16"
+    ],
+    "natRange": [
+      16,
+      16
+    ],
+    "explanation": "The supplied answer key accepts 16. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39547",
+    "gateoverflowUrl": "https://gateoverflow.in/39547",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 7
+  },
+  {
+    "id": "gate-2016-set-2-cs-08",
+    "subject": "compiler-design",
+    "topic": "Code Optimization",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 1,
+    "text": "Match the following:$\\begin{array}{|ll|ll|}\\hline \\text{(P)} & \\text{Lexical analysis} & \\text{(i)} & \\text{Leftmost derivation} \\\\\\hline \\text{(Q)} & \\text{Top down parsing} & \\text{(ii)}& \\text{Type checking} \\\\\\hline \\text{(R)}& \\text{Semantic analysis} & \\text{(iii)} & \\text{Regular expressions} \\\\\\hline \\text{(S)} & \\text{Runtime environment} &\\text{(iv)} & \\text{Activation records} \\\\\\hline \\end{array}$",
+    "options": [
+      "$\\text{P $\\leftrightarrow$ i, Q $\\leftrightarrow$ ii, R $\\leftrightarrow$ iv, S $\\leftrightarrow$ iii}$",
+      "$\\text{P $\\leftrightarrow$ iii, Q $\\leftrightarrow$ i, R $\\leftrightarrow$ ii, S $\\leftrightarrow$ iv}$",
+      "$\\text{P $\\leftrightarrow$ ii, Q $\\leftrightarrow$ iii, R $\\leftrightarrow$ i, S $\\leftrightarrow$ iv}$",
+      "$\\text{P $\\leftrightarrow$ iv, Q $\\leftrightarrow$ i, R $\\leftrightarrow$ ii, S $\\leftrightarrow$ iii}$"
+    ],
+    "answer": [
+      "1"
+    ],
+    "explanation": "The supplied answer key marks option B. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39548",
+    "gateoverflowUrl": "https://gateoverflow.in/39548",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 8
+  },
+  {
+    "id": "gate-2016-set-2-cs-09",
+    "subject": "engineering-mathematics",
+    "topic": "Linear Algebra",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 1,
+    "text": "Suppose that the eigenvalues of matrix $A$ are $1, 2, 4$. The determinant of $\\left(A^{-1}\\right)^{T}$ is _________.",
+    "options": [],
+    "answer": [
+      "0.125"
+    ],
+    "natRange": [
+      0.125,
+      0.125
+    ],
+    "explanation": "The supplied answer key accepts 0.125. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39549",
+    "gateoverflowUrl": "https://gateoverflow.in/39549",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 9
+  },
+  {
+    "id": "gate-2016-set-2-cs-10",
+    "subject": "dbms",
+    "topic": "Normalization",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 1,
+    "text": "Suppose a database schedule $S$ involves transactions $T_1,\\ldots,T_n$ . Construct the precedence graph of $S$ with vertices representing the transactions and edges representing the conflicts. If $S$ is serializable, which one of the following orderings of the vertices of the precedence graph is guaranteed to yield a serial schedule?",
+    "options": [
+      "Topological order",
+      "Depth-first order",
+      "Breadth-first order",
+      "Ascending order of the transaction indices"
+    ],
+    "answer": [
+      "0"
+    ],
+    "explanation": "The supplied answer key marks option A. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39550",
+    "gateoverflowUrl": "https://gateoverflow.in/39550",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 10
+  },
+  {
+    "id": "gate-2016-set-2-cs-11",
+    "subject": "engineering-mathematics",
+    "topic": "Discrete Mathematics",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 1,
+    "text": "The minimum number of colours that is sufficient to vertex-colour any planar graph is ________.",
+    "options": [],
+    "answer": [
+      "4"
+    ],
+    "natRange": [
+      4,
+      4
+    ],
+    "explanation": "The supplied answer key accepts 4. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39553",
+    "gateoverflowUrl": "https://gateoverflow.in/39553",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 11
+  },
+  {
+    "id": "gate-2016-set-2-cs-12",
+    "subject": "computer-networks",
+    "topic": "Network Layer",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 1,
+    "text": "Anarkali digitally signs a message and sends it to Salim. Verification of the signature by Salim requires.",
+    "options": [
+      "Anarkali's public key.",
+      "Salim's public key.",
+      "Salim's private key.",
+      "Anarkali's private key."
+    ],
+    "answer": [
+      "0"
+    ],
+    "explanation": "The supplied answer key marks option A. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39555",
+    "gateoverflowUrl": "https://gateoverflow.in/39555",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 12
+  },
+  {
+    "id": "gate-2016-set-2-cs-13",
+    "subject": "programming-data-structures",
+    "topic": "Data Structure Operations",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 1,
+    "text": "$N$ items are stored in a sorted doubly linked list. For a delete operation, a pointer is provided to the record to be deleted. For a decrease-key operation, a pointer is provided to the record on which the operation is to be performed.\n\nAn algorithm performs the following operations on the list in this order: $\\Theta \\left(N\\right)$ delete, $O (\\log N)$ insert, $O(\\log N)$ find, and $\\Theta(N)$ decrease-key. What is the time complexity of all these operations put together?",
+    "options": [
+      "$O(\\log^{2} N)$",
+      "$O(N)$",
+      "$O(N^{2})$",
+      "$\\Theta\\left(N^{2}\\log N\\right)$"
+    ],
+    "answer": [
+      "2"
+    ],
+    "explanation": "The supplied answer key marks option C. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39557",
+    "gateoverflowUrl": "https://gateoverflow.in/39557",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 13
+  },
+  {
+    "id": "gate-2016-set-2-cs-14",
+    "subject": "operating-systems",
+    "topic": "Process Scheduling",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 1,
+    "text": "In which one of the following page replacement algorithms it is possible for the page fault rate to increase even when the number of allocated frames increases?",
+    "options": [
+      "LRU (Least Recently Used)",
+      "OPT (Optimal Page Replacement)",
+      "MRU (Most Recently Used)",
+      "FIFO (First In First Out)"
+    ],
+    "answer": [
+      "3"
+    ],
+    "explanation": "The supplied answer key marks option D. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39559",
+    "gateoverflowUrl": "https://gateoverflow.in/39559",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 14
+  },
+  {
+    "id": "gate-2016-set-2-cs-15",
+    "subject": "algorithms",
+    "topic": "Complexity",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 1,
+    "text": "Assume that the algorithms considered here sort the input sequences in ascending order. If the input is already in the ascending order, which of the following are TRUE?\n\nI. Quicksort runs in $\\Theta (n^2)$ time\nII. Bubblesort runs in $\\Theta (n^2)$ time\nIII. Mergesort runs in $\\Theta (n)$ time\nIV. Insertion sort runs in $\\Theta (n)$ time",
+    "options": [
+      "I and II only",
+      "I and III only",
+      "II and IV only",
+      "I and IV only"
+    ],
+    "answer": [
+      "3"
+    ],
+    "explanation": "The supplied answer key marks option D. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39561",
+    "gateoverflowUrl": "https://gateoverflow.in/39561",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 15
+  },
+  {
+    "id": "gate-2016-set-2-cs-16",
+    "subject": "theory-of-computation",
+    "topic": "Automata",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 1,
+    "text": "The number of states in the minimum sized DFA that accepts the language defined by the regular expression. $(0+1)^{*} (0+1) (0+1)^{*}$ is ________.",
+    "options": [],
+    "answer": [
+      "2"
+    ],
+    "natRange": [
+      2,
+      2
+    ],
+    "explanation": "The supplied answer key accepts 2. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39562",
+    "gateoverflowUrl": "https://gateoverflow.in/39562",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 16
+  },
+  {
+    "id": "gate-2016-set-2-cs-17",
+    "subject": "algorithms",
+    "topic": "Complexity",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 1,
+    "text": "Breadth First Search (BFS) is started on a binary tree beginning from the root vertex. There is a vertex $t$ at a distance four from the root. If $t$ is the $n^{\\text{th}}$ vertex in this BFS traversal, then the maximum possible value of $n$ is __________",
+    "options": [],
+    "answer": [
+      "31"
+    ],
+    "natRange": [
+      31,
+      31
+    ],
+    "explanation": "The supplied answer key accepts 31. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39563",
+    "gateoverflowUrl": "https://gateoverflow.in/39563",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 17
+  },
+  {
+    "id": "gate-2016-set-2-cs-18",
+    "subject": "programming-data-structures",
+    "topic": "C Programming",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 1,
+    "text": "The value printed by the following program is _______.\n\n```c\n      void f (int * p, int m) { \n           m = m + 5; \n          *p = *p + m; \n           return; \n      }  \n      void main () { \n       int i=5, j=10; \n\n       f (&i, j); \n       printf (\"%d\", i+j); \n     }\n```",
+    "options": [],
+    "answer": [
+      "30"
+    ],
+    "natRange": [
+      30,
+      30
+    ],
+    "explanation": "The supplied answer key accepts 30. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39565",
+    "gateoverflowUrl": "https://gateoverflow.in/39565",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 18
+  },
+  {
+    "id": "gate-2016-set-2-cs-19",
+    "subject": "engineering-mathematics",
+    "topic": "Discrete Mathematics",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 1,
+    "text": "Consider the following expressions:\n\ni. $false$\nii. $Q$\niii. $true$\niv. $P\\vee Q$\nv. $\\neg Q\\vee P$\n\nThe number of expressions given above that are logically implied by $P \\wedge (P \\Rightarrow Q)$ is ___________.",
+    "options": [],
+    "answer": [
+      "4"
+    ],
+    "natRange": [
+      4,
+      4
+    ],
+    "explanation": "The supplied answer key accepts 4. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39568",
+    "gateoverflowUrl": "https://gateoverflow.in/39568",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 19
+  },
+  {
+    "id": "gate-2016-set-2-cs-20",
+    "subject": "dbms",
+    "topic": "Normalization",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 1,
+    "text": "B+ Trees are considered BALANCED because.",
+    "options": [
+      "The lengths of the paths from the root to all leaf nodes are all equal.",
+      "The lengths of the paths from the root to all leaf nodes differ from each other by at most $1$.",
+      "The number of children of any two non-leaf sibling nodes differ by at most $1$.",
+      "The number of records in any two leaf nodes differ by at most $1$."
+    ],
+    "answer": [
+      "0"
+    ],
+    "explanation": "The supplied answer key marks option A. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39569",
+    "gateoverflowUrl": "https://gateoverflow.in/39569",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 20
+  },
+  {
+    "id": "gate-2016-set-2-cs-21",
+    "subject": "algorithms",
+    "topic": "Complexity",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 1,
+    "text": "The Floyd-Warshall algorithm for all-pair shortest paths computation is based on",
+    "options": [
+      "Greedy paradigm.",
+      "Divide-and-conquer paradigm.",
+      "Dynamic Programming paradigm.",
+      "Neither Greedy nor Divide-and-Conquer nor Dynamic Programming paradigm."
+    ],
+    "answer": [
+      "2"
+    ],
+    "explanation": "The supplied answer key marks option C. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39570",
+    "gateoverflowUrl": "https://gateoverflow.in/39570",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 21
+  },
+  {
+    "id": "gate-2016-set-2-cs-22",
+    "subject": "engineering-mathematics",
+    "topic": "Calculus",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 1,
+    "text": "Let $f(x)$ be a polynomial and $g(x)=f'(x)$ be its derivative. If the degree of $(f(x)+f(-x))$ is $10$, then the degree of $(g(x) - g(-x))$ is __________.",
+    "options": [],
+    "answer": [
+      "9"
+    ],
+    "natRange": [
+      9,
+      9
+    ],
+    "explanation": "The supplied answer key accepts 9. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39571",
+    "gateoverflowUrl": "https://gateoverflow.in/39571",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 22
+  },
+  {
+    "id": "gate-2016-set-2-cs-23",
+    "subject": "computer-networks",
+    "topic": "Transport Layer",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 1,
+    "text": "Identify the correct sequence in which the following packets are transmitted on the network by a host when a browser requests a webpage from a remote server, assuming that the host has just been restarted.",
+    "options": [
+      "HTTP GET request, DNS query, TCP SYN",
+      "DNS query, HTTP GET request, TCP SYN",
+      "DNS query, TCP SYN, HTTP GET request.",
+      "TCP SYN, DNS query, HTTP GET request."
+    ],
+    "answer": [
+      "2"
+    ],
+    "explanation": "The supplied answer key marks option C. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39572",
+    "gateoverflowUrl": "https://gateoverflow.in/39572",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 23
+  },
+  {
+    "id": "gate-2016-set-2-cs-24",
+    "subject": "theory-of-computation",
+    "topic": "Automata",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 1,
+    "text": "Consider the following types of languages: $L_{1}$: Regular, $L_{2}$: Context-free, $L_{3}$: Recursive, $L_{4}$: Recursively enumerable. Which of the following is/are TRUE ?\n\nI. $\\overline{L_{3}} \\cup L_{4}$ is recursively enumerable.\nII. $\\overline{L_{2}} \\cup L_{3}$ is recursive.\nIII. $L^{*} _{1} \\cap L_{2}$ is context-free.\nIV. $L_{1} \\cup \\overline{L_{2}}$ is context-free.",
+    "options": [
+      "I only.",
+      "I and III only.",
+      "I and IV only.",
+      "I, II and III only."
+    ],
+    "answer": [
+      "3"
+    ],
+    "explanation": "The supplied answer key marks option D. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39574",
+    "gateoverflowUrl": "https://gateoverflow.in/39574",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 24
+  },
+  {
+    "id": "gate-2016-set-2-cs-25",
+    "subject": "digital-logic",
+    "topic": "Combinational Circuits",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 1,
+    "text": "Consider an eight-bit ripple-carry adder for computing the sum of $A$ and $B$, where $A$ and $B$ are integers represented in $2$'s complement form. If the decimal value of $A$ is one, the decimal value of $B$ that leads to the longest latency for the sum to stabilize is ___________",
+    "options": [],
+    "answer": [
+      "-1"
+    ],
+    "natRange": [
+      -1,
+      -1
+    ],
+    "explanation": "The supplied answer key accepts -1. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39575",
+    "gateoverflowUrl": "https://gateoverflow.in/39575",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 25
+  },
+  {
+    "id": "gate-2016-set-2-cs-26",
+    "subject": "operating-systems",
+    "topic": "Process Scheduling",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 2,
+    "text": "Consider a non-negative counting semaphore $S$. The operation $P(S)$ decrements $S$, and $V(S)$ increments $S$. During an execution, $20$ $P(S)$ operations and $12$ $V(S)$ operations are issued in some order. The largest initial value of $S$ for which at least one $P(S)$ operation will remain blocked is _______",
+    "options": [],
+    "answer": [
+      "7"
+    ],
+    "natRange": [
+      7,
+      7
+    ],
+    "explanation": "The supplied answer key accepts 7. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39576",
+    "gateoverflowUrl": "https://gateoverflow.in/39576",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 26
+  },
+  {
+    "id": "gate-2016-set-2-cs-27",
+    "subject": "computer-networks",
+    "topic": "Network Layer",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 2,
+    "text": "Consider a $128 \\times 10^3$ bits/second satellite communication link with one way propagation delay of $150$ milliseconds. Selective retransmission (repeat) protocol is used on this link to send data with a frame size of $1$ kilobyte. Neglect the transmission time of acknowledgement. The minimum number of bits required for the sequence number field to achieve $100 \\%$ utilization is ________.",
+    "options": [],
+    "answer": [
+      "4"
+    ],
+    "natRange": [
+      4,
+      4
+    ],
+    "explanation": "The supplied answer key accepts 4. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39577",
+    "gateoverflowUrl": "https://gateoverflow.in/39577",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 27
+  },
+  {
+    "id": "gate-2016-set-2-cs-28",
+    "subject": "programming-data-structures",
+    "topic": "C Programming",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 2,
+    "text": "The following function computes $X^{Y}$ for positive integers $X$ and $Y$.\n\n```c\nint exp (int X, int Y) { \n     int res =1, a = X, b = Y;\n   \n     while (b != 0) { \n         if (b % 2 == 0) {a = a * a; b = b/2; } \n         else         {res = res * a; b = b - 1; } \n     } \n     return res; \n}\n```\n\nWhich one of the following conditions is TRUE before every iteration of the loop?",
+    "options": [
+      "$X^{Y} = a^{b}$",
+      "$(res * a)^{Y} = (res * X)^{b}$",
+      "$X^{Y} = res * a^{b}$",
+      "$X^{Y} = (res * a)^{b}$"
+    ],
+    "answer": [
+      "2"
+    ],
+    "explanation": "The supplied answer key marks option C. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39578",
+    "gateoverflowUrl": "https://gateoverflow.in/39578",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 28
+  },
+  {
+    "id": "gate-2016-set-2-cs-29",
+    "subject": "computer-organization",
+    "topic": "Processor Performance",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 2,
+    "text": "Consider a $3 \\ \\text{GHz}$ (gigahertz) processor with a three stage pipeline and stage latencies $\\large\\tau_1,\\tau_2$ and $\\large\\tau_3$ such that $\\large\\tau_1 =\\dfrac{3 \\tau_2}{4}=2\\tau_3$. If the longest pipeline stage is split into two pipeline stages of equal latency , the new frequency is __________ $\\text{GHz}$, ignoring delays in the pipeline registers.",
+    "options": [],
+    "answer": [
+      "4"
+    ],
+    "natRange": [
+      4,
+      4
+    ],
+    "explanation": "The supplied answer key accepts 4. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39580",
+    "gateoverflowUrl": "https://gateoverflow.in/39580",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 29
+  },
+  {
+    "id": "gate-2016-set-2-cs-30",
+    "subject": "algorithms",
+    "topic": "Complexity",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 2,
+    "text": "The given diagram shows the flowchart for a recursive function $A(n)$. Assume that all statements, except for the recursive calls, have $O(1)$ time complexity. If the worst case time complexity of this function is $O(n^{\\alpha})$, then the least possible value (accurate up to two decimal positions) of $\\alpha$ is ________.\n\nFlow chart for Recursive Function $A(n)$.\n\n![Question diagram](/questions/gate-cse-2016-set-2/diagram-02.png)",
+    "options": [],
+    "answer": [
+      "2.32"
+    ],
+    "natRange": [
+      2.32,
+      2.33
+    ],
+    "explanation": "The supplied answer key accepts 2.32 to 2.33 (inclusive). A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39581",
+    "gateoverflowUrl": "https://gateoverflow.in/39581",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 30
+  },
+  {
+    "id": "gate-2016-set-2-cs-31",
+    "subject": "programming-data-structures",
+    "topic": "Data Structure Operations",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 2,
+    "text": "A complete binary min-heap is made by including each integer in $[1, 1023]$ exactly once. The depth of a node in the heap is the length of the path from the root of the heap to that node. Thus, the root is at depth $0$. The maximum depth at which integer $9$ can appear is _________.",
+    "options": [],
+    "answer": [
+      "8"
+    ],
+    "natRange": [
+      8,
+      8
+    ],
+    "explanation": "The supplied answer key accepts 8. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39585",
+    "gateoverflowUrl": "https://gateoverflow.in/39585",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 31
+  },
+  {
+    "id": "gate-2016-set-2-cs-32",
+    "subject": "programming-data-structures",
+    "topic": "Data Structure Operations",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 2,
+    "text": "The number of ways in which the numbers $1, 2, 3, 4, 5, 6, 7$ can be inserted in an empty binary search tree, such that the resulting tree has height $6$, is _________. Note: The height of a tree with a single node is $0$.",
+    "options": [],
+    "answer": [
+      "64"
+    ],
+    "natRange": [
+      64,
+      64
+    ],
+    "explanation": "The supplied answer key accepts 64. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39586",
+    "gateoverflowUrl": "https://gateoverflow.in/39586",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 32
+  },
+  {
+    "id": "gate-2016-set-2-cs-33",
+    "subject": "algorithms",
+    "topic": "Complexity",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 2,
+    "text": "Let $A_{1}, A_{2}, A_{3}$ and $A_{4}$ be four matrices of dimensions $10 \\times 5, 5 \\times 20, 20 \\times 10$ and $10 \\times 5$, respectively. The minimum number of scalar multiplications required to find the product $A_{1}A_{2}A_{3}A_{4}$ using the basic matrix multiplication method is _________.",
+    "options": [],
+    "answer": [
+      "1500"
+    ],
+    "natRange": [
+      1500,
+      1500
+    ],
+    "explanation": "The supplied answer key accepts 1500. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39587",
+    "gateoverflowUrl": "https://gateoverflow.in/39587",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 33
+  },
+  {
+    "id": "gate-2016-set-2-cs-34",
+    "subject": "engineering-mathematics",
+    "topic": "Discrete Mathematics",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 2,
+    "text": "The value of the expression $13^{99}\\pmod{17}$ in the range $0$ to $16$, is ________.",
+    "options": [],
+    "answer": [
+      "4"
+    ],
+    "natRange": [
+      4,
+      4
+    ],
+    "explanation": "The supplied answer key accepts 4. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39588",
+    "gateoverflowUrl": "https://gateoverflow.in/39588",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 34
+  },
+  {
+    "id": "gate-2016-set-2-cs-35",
+    "subject": "computer-networks",
+    "topic": "Network Layer",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 2,
+    "text": "A network has a data transmission bandwidth of $20 \\times 10^{6}$ bits per second. It uses CSMA/CD in the MAC layer. The maximum signal propagation time from one node to another node is $40$ microseconds. The minimum size of a frame in the network is __________ bytes.",
+    "options": [],
+    "answer": [
+      "200"
+    ],
+    "natRange": [
+      200,
+      200
+    ],
+    "explanation": "The supplied answer key accepts 200. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39589",
+    "gateoverflowUrl": "https://gateoverflow.in/39589",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 35
+  },
+  {
+    "id": "gate-2016-set-2-cs-36",
+    "subject": "dbms",
+    "topic": "Normalization",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 2,
+    "text": "Consider the following database schedule with two transactions $T_{1}$ and $T_{2}$.\n\n$S= r_{2}\\left(X\\right); r_{1}\\left(X\\right); r_{2} \\left(Y\\right); w_{1} \\left(X\\right); r_{1} \\left(Y\\right); w_{2} \\left(X\\right); a_{1}; a_{2}$\n\nWhere $r_{i} (Z)$ denotes a read operation by transaction $T_{i}$ on a variable $Z$, $w_{i}(Z)$ denotes a write operation by $T_{i}$ on a variable $Z$ and $a_{i}$ denotes an abort by transaction $T_{i}$.\n\nWhich one of the following statements about the above schedule is TRUE?",
+    "options": [
+      "$S$ is non-recoverable.",
+      "$S$ is recoverable, but has a cascading abort.",
+      "$S$ does not have a cascading abort.",
+      "$S$ is strict."
+    ],
+    "answer": [
+      "2"
+    ],
+    "explanation": "The supplied answer key marks option C. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39590",
+    "gateoverflowUrl": "https://gateoverflow.in/39590",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 36
+  },
+  {
+    "id": "gate-2016-set-2-cs-37",
+    "subject": "theory-of-computation",
+    "topic": "Automata",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 2,
+    "text": "Consider the following two statements:\n\nI. If all states of an NFA are accepting states then the language accepted by the NFA is $\\Sigma_{}^{*}$.\nII. There exists a regular language $A$ such that for all languages $B$, $A \\cap B$ is regular.\n\nWhich one of the following is CORRECT?",
+    "options": [
+      "Only I is true",
+      "Only II is true",
+      "Both I and II are true",
+      "Both I and II are false"
+    ],
+    "answer": [
+      "1"
+    ],
+    "explanation": "The supplied answer key marks option B. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39591",
+    "gateoverflowUrl": "https://gateoverflow.in/39591",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 37
+  },
+  {
+    "id": "gate-2016-set-2-cs-38",
+    "subject": "computer-organization",
+    "topic": "Processor Performance",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 2,
+    "text": "A file system uses an in-memory cache to cache disk blocks. The miss rate of the cache is shown in the figure. The latency to read a block from the cache is $1$ ms and to read a block from the disk is $10$ ms. Assume that the cost of checking whether a block exists in the cache is negligible. Available cache sizes are in multiples of $10$ MB.\n\n![Question diagram](/questions/gate-cse-2016-set-2/diagram-03.png)\n\nThe smallest cache size required to ensure an average read latency of less than $6$ ms is _________ MB.",
+    "options": [],
+    "answer": [
+      "30"
+    ],
+    "natRange": [
+      30,
+      30
+    ],
+    "explanation": "The supplied answer key accepts 30. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39592",
+    "gateoverflowUrl": "https://gateoverflow.in/39592",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 38
+  },
+  {
+    "id": "gate-2016-set-2-cs-39",
+    "subject": "computer-networks",
+    "topic": "Network Layer",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 2,
+    "text": "For the $\\text{IEEE 802.11 MAC}$ protocol for wireless communication, which of the following statements is/are TRUE?\n\nI. At least three non-overlapping channels are available for transmissions.\nII. The RTS-CTS mechanism is used for collision detection.\nIII. Unicast frames are ACKed.",
+    "options": [
+      "All I, II, and III",
+      "I and III only",
+      "II and III only",
+      "II only"
+    ],
+    "answer": [
+      "1"
+    ],
+    "explanation": "The supplied answer key marks option B. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39593",
+    "gateoverflowUrl": "https://gateoverflow.in/39593",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 39
+  },
+  {
+    "id": "gate-2016-set-2-cs-40",
+    "subject": "compiler-design",
+    "topic": "Code Optimization",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 2,
+    "text": "Which one of the following grammars is free from left recursion?",
+    "options": [
+      "$S \\rightarrow AB$\n$A \\rightarrow Aa \\mid b$\n$B \\rightarrow c$",
+      "$S \\rightarrow Ab \\mid Bb \\mid c$\n$A \\rightarrow Bd \\mid \\epsilon$\n$B \\rightarrow e$",
+      "$S \\rightarrow Aa \\mid B$\n$A \\rightarrow Bb \\mid Sc \\mid \\epsilon$\n$B \\rightarrow d$",
+      "$S \\rightarrow Aa \\mid Bb \\mid c$\n$A \\rightarrow Bd \\mid \\epsilon$\n$B \\rightarrow Ae \\mid \\epsilon$"
+    ],
+    "answer": [
+      "1"
+    ],
+    "explanation": "The supplied answer key marks option B. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39594",
+    "gateoverflowUrl": "https://gateoverflow.in/39594",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 40
+  },
+  {
+    "id": "gate-2016-set-2-cs-41",
+    "subject": "engineering-mathematics",
+    "topic": "Discrete Mathematics",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 2,
+    "text": "Consider a set $U$ of $23$ different compounds in a chemistry lab. There is a subset $S$ of $U$ of $9$ compounds, each of which reacts with exactly $3$ compounds of $U$. Consider the following statements:\n\nI. Each compound in U \\ S reacts with an odd number of compounds.\nII. At least one compound in U \\ S reacts with an odd number of compounds.\nIII. Each compound in U \\ S reacts with an even number of compounds.\n\nWhich one of the above statements is ALWAYS TRUE?",
+    "options": [
+      "Only I",
+      "Only II",
+      "Only III",
+      "None."
+    ],
+    "answer": [
+      "1"
+    ],
+    "explanation": "The supplied answer key marks option B. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39595",
+    "gateoverflowUrl": "https://gateoverflow.in/39595",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 41
+  },
+  {
+    "id": "gate-2016-set-2-cs-42",
+    "subject": "theory-of-computation",
+    "topic": "Automata",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 2,
+    "text": "Consider the following languages.\n\n•. $L_{1} = \\left\\{\\left\\langle M \\right\\rangle \\mid M \\text{ takes at least 2016 steps on some input} \\right\\}$,\n•. $L_{2} = \\left\\{\\left\\langle M \\right\\rangle \\mid M \\text { takes at least 2016 steps on all inputs} \\right\\}$ and\n•. $L_{3} = \\left\\{\\left\\langle M \\right\\rangle \\mid M \\ \\text {accepts }\\epsilon\\right\\}$,\n\nwhere for each Turing machine $M, \\left\\langle M \\right\\rangle$ denotes a specific encoding of $M$. Which one of the following is TRUE?",
+    "options": [
+      "$L_{1}$ is recursive and $L_{2}, L_{3}$ are not recursive",
+      "$L_{2}$ is recursive and $L_{1}, L_{3}$ are not recursive",
+      "$L_{1}, L_{2}$ are recursive and $L_{3}$ is not recursive",
+      "$L_{1}, L_{2}, L_{3}$ are recursive"
+    ],
+    "answer": [
+      "2"
+    ],
+    "explanation": "The supplied answer key marks option C. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39596",
+    "gateoverflowUrl": "https://gateoverflow.in/39596",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 42
+  },
+  {
+    "id": "gate-2016-set-2-cs-43",
+    "subject": "programming-data-structures",
+    "topic": "Data Structure Operations",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 2,
+    "text": "Consider the following New-order strategy for traversing a binary tree:\n\n•. Visit the root;\n•. Visit the right subtree using New-order;\n•. Visit the left subtree using New-order;\n\nThe New-order traversal of the expression tree corresponding to the reverse polish expression\n\n```c\n3 4 * 5 - 2 ^ 6 7 * 1 + -\n```\n\nis given by:",
+    "options": [
+      "$+ - 1 \\ 6 \\ 7 * 2 \\wedge 5 \\ - \\ 3 \\ 4 \\ *$",
+      "$- + 1 * 6 \\ 7 \\wedge 2 - 5 * 3 \\ 4$",
+      "$- + 1 * 7 \\ 6 \\wedge 2 \\ - \\ 5 \\ * \\ 4 \\ 3$",
+      "$1 \\ 7 \\ 6 * + \\ 2 \\ 5 \\ 4 \\ 3 \\ * \\ - \\wedge -$"
+    ],
+    "answer": [
+      "2"
+    ],
+    "explanation": "The supplied answer key marks option C. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39597",
+    "gateoverflowUrl": "https://gateoverflow.in/39597",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 43
+  },
+  {
+    "id": "gate-2016-set-2-cs-44",
+    "subject": "compiler-design",
+    "topic": "Code Optimization",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 2,
+    "text": "A student wrote two context-free grammars G1 and G2 for generating a single C-like array declaration. The dimension of the array is at least one. For example,\n\n```c\n                int a[10] [3];\n```\n\nThe grammars use D as the start symbol, and use six terminal symbols int ; id [ ] num.\n$\\begin{array}{l|l} \\text{Grammar } \\textbf{G1} & \\text{Grammar } \\textbf{G2} \\\\\\hline \\text{D} \\rightarrow \\textbf{int L;} & \\text{D} \\rightarrow \\textbf{int L;}\\\\ \\text{L} \\rightarrow \\textbf{id [E} & \\text{L} \\rightarrow \\textbf{id E}\\\\ \\text{E} \\rightarrow \\textbf{num ]} & \\text{E} \\rightarrow \\textbf{E [num]}\\\\ \\text{E} \\rightarrow \\textbf{num ] [E} & \\text{E} \\rightarrow \\textbf{[num]}\\\\ \\end{array}$Which of the grammars correctly generate the declaration mentioned above?",
+    "options": [
+      "Both G1 and G2",
+      "Only G1",
+      "Only G2",
+      "Neither G1 nor G2"
+    ],
+    "answer": [
+      "0"
+    ],
+    "explanation": "The supplied answer key marks option A. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39598",
+    "gateoverflowUrl": "https://gateoverflow.in/39598",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 44
+  },
+  {
+    "id": "gate-2016-set-2-cs-45",
+    "subject": "operating-systems",
+    "topic": "Process Scheduling",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 2,
+    "text": "Consider the following two-process synchronization solution.\n$\\begin{array}{|l|l|}\\hline \\text{PROCESS 0 } & \\text{Process 1 }\\\\ \\\\ \\text{Entry: loop while (turn == 1); } & \\text{Entry: loop while (turn == 0);} \\\\ \\quad\\text{(critical section)} &\\quad \\text{ (critical section)} \\\\ \\text{Exit: turn = 1;} & \\text{Exit turn = 0; }\\\\ \\\\\\hline \\end{array}$\n\nThe shared variable turn is initialized to zero. Which one of the following is TRUE?",
+    "options": [
+      "This is a correct two- process synchronization solution.",
+      "This solution violates mutual exclusion requirement.",
+      "This solution violates progress requirement.",
+      "This solution violates bounded wait requirement."
+    ],
+    "answer": [
+      "2"
+    ],
+    "explanation": "The supplied answer key marks option C. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39600",
+    "gateoverflowUrl": "https://gateoverflow.in/39600",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 45
+  },
+  {
+    "id": "gate-2016-set-2-cs-46",
+    "subject": "computer-organization",
+    "topic": "Instructions",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 2,
+    "text": "Consider a processor with $64$ registers and an instruction set of size twelve. Each instruction has five distinct fields, namely, opcode, two source register identifiers, one destination register identifier, and twelve-bit immediate value. Each instruction must be stored in memory in a byte-aligned fashion. If a program has $100$ instructions, the amount of memory (in bytes) consumed by the program text is _________.",
+    "options": [],
+    "answer": [
+      "500"
+    ],
+    "natRange": [
+      500,
+      500
+    ],
+    "explanation": "The supplied answer key accepts 500. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39601",
+    "gateoverflowUrl": "https://gateoverflow.in/39601",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 46
+  },
+  {
+    "id": "gate-2016-set-2-cs-47",
+    "subject": "programming-data-structures",
+    "topic": "C Programming",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 2,
+    "text": "Consider the following program:\n\n```c\nint f (int * p, int n) \n{ \n    if (n <= 1) return 0; \n    else return max (f (p+1, n-1), p[0] - p[1]); \n}\n int main () \n{\n    int a[] = {3, 5, 2, 6, 4}; \n    printf(\" %d\", f(a, 5)); \n}\n```\n\nNote: $\\max (x, y)$ returns the maximum of $x$ and $y$.\n\nThe value printed by this program is ________.",
+    "options": [],
+    "answer": [
+      "3"
+    ],
+    "natRange": [
+      3,
+      3
+    ],
+    "explanation": "The supplied answer key accepts 3. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39602",
+    "gateoverflowUrl": "https://gateoverflow.in/39602",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 47
+  },
+  {
+    "id": "gate-2016-set-2-cs-48",
+    "subject": "engineering-mathematics",
+    "topic": "Discrete Mathematics",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 2,
+    "text": "A binary relation $R$ on $\\mathbb{N} \\times \\mathbb{N}$ is defined as follows: $(a, b) R(c, d)$ if $a \\leq c$ or $b \\leq d$. Consider the following propositions:\n\n•. $P:$ $R$ is reflexive.\n•. $Q:$ $R$ is transitive.\n\nWhich one of the following statements is TRUE?",
+    "options": [
+      "Both $P$ and $Q$ are true.",
+      "$P$ is true and $Q$ is false.",
+      "$P$ is false and $Q$ is true.",
+      "Both $P$ and $Q$ are false."
+    ],
+    "answer": [
+      "1"
+    ],
+    "explanation": "The supplied answer key marks option B. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39603",
+    "gateoverflowUrl": "https://gateoverflow.in/39603",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 48
+  },
+  {
+    "id": "gate-2016-set-2-cs-49",
+    "subject": "dbms",
+    "topic": "Normalization",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 2,
+    "text": "Consider the following database table named water_schemes:\n$\\overset{\\text{Water\\_schemes}}{\\begin{array}{|c|c|c|}\\hline \\textbf{scheme\\_no}& \\textbf{district\\_name}& \\textbf{capacity} \\\\\\hline 1& \\text{Ajmer}& 20 \\\\ \\hline 1& \\text{Bikaner}& 10 \\\\ \\hline 2& \\text{Bikaner}& 10 \\\\\\hline 3& \\text{Bikaner}&20 \\\\\\hline 1& \\text{Churu}& 10 \\\\\\hline 2& \\text{Churu}& 20 \\\\\\hline 1& \\text{Dungargarh}& 10 \\\\\\hline \\end{array}}$\n\nThe number of tuples returned by the following SQL query is _________.\n\n```c\nwith total (name, capacity) as \n    select district_name, sum (capacity) \n    from water_schemes\n    group by district_name \nwith total_avg (capacity) as \n   select avg (capacity) \n   from total \nselect name \n   from total, total_avg \n   where total.capacity ≥ total_avg.capacity\n```",
+    "options": [],
+    "answer": [
+      "2"
+    ],
+    "natRange": [
+      2,
+      2
+    ],
+    "explanation": "The supplied answer key accepts 2. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39604",
+    "gateoverflowUrl": "https://gateoverflow.in/39604",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 49
+  },
+  {
+    "id": "gate-2016-set-2-cs-50",
+    "subject": "theory-of-computation",
+    "topic": "Automata",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 2,
+    "text": "Consider the following languages:\n\n•. $L_{1}=\\left\\{a^{n}b^{m}c^{n+m}:m, n\\geq 1\\right\\}$\n•. $L_{2}=\\left\\{a^{n}b^{n}c^{2n} :n\\geq 1\\right\\}$\n\nWhich one of the following is TRUE?",
+    "options": [
+      "Both $L_{1}$ and $L_{2}$ are context-free.",
+      "$L_{1}$ is context-free while $L_{2}$ is not context-free.",
+      "$L_{2}$ is context-free while $L_{1}$ is not context-free.",
+      "Neither $L_{1}$ nor $L_{2}$ is context-free."
+    ],
+    "answer": [
+      "1"
+    ],
+    "explanation": "The supplied answer key marks option B. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39605",
+    "gateoverflowUrl": "https://gateoverflow.in/39605",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 50
+  },
+  {
+    "id": "gate-2016-set-2-cs-51",
+    "subject": "engineering-mathematics",
+    "topic": "Discrete Mathematics",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 2,
+    "text": "Which one of the following well-formed formulae in predicate calculus is NOT valid ?",
+    "options": [
+      "$(\\forall _{x} p(x) \\implies \\forall _{x} q(x)) \\implies (\\exists _{x} \\neg p(x) \\vee \\forall _{x} q(x))$",
+      "$(\\exists x p(x) \\vee \\exists x q (x)) \\implies \\exists x (p(x) \\vee q (x))$",
+      "$\\exists x (p(x) \\wedge q(x)) \\implies (\\exists x p(x) \\wedge \\exists x q(x))$",
+      "$\\forall x (p(x) \\vee q(x)) \\implies (\\forall x p(x) \\vee \\forall x q(x))$"
+    ],
+    "answer": [
+      "3"
+    ],
+    "explanation": "The supplied answer key marks option D. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39618",
+    "gateoverflowUrl": "https://gateoverflow.in/39618",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 51
+  },
+  {
+    "id": "gate-2016-set-2-cs-52",
+    "subject": "algorithms",
+    "topic": "Complexity",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "MCQ",
+    "marks": 2,
+    "text": "In an adjacency list representation of an undirected simple graph $G=(V, E)$, each edge $(u, v)$ has two adjacency list entries: $[v]$ in the adjacency list of $u$, and $[u]$ in the adjacency list of $v$. These are called twins of each other. A twin pointer is a pointer from an adjacency list entry to its twin. If $|E|=m$ and $|V|=n$, and the memory size is not a constraint, what is the time complexity of the most efficient algorithm to set the twin pointer in each entry in each adjacency list?",
+    "options": [
+      "$\\Theta\\left(n^{2}\\right)$",
+      "$\\Theta\\left(n+m\\right)$",
+      "$\\Theta\\left(m^{2}\\right)$",
+      "$\\Theta\\left(n^{4}\\right)$"
+    ],
+    "answer": [
+      "1"
+    ],
+    "explanation": "The supplied answer key marks option B. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39620",
+    "gateoverflowUrl": "https://gateoverflow.in/39620",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 52
+  },
+  {
+    "id": "gate-2016-set-2-cs-53",
+    "subject": "computer-organization",
+    "topic": "Processor Performance",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 2,
+    "text": "The width of the physical address on a machine is $40$ bits. The width of the tag field in a $512$ KB $8$-way set associative cache is ________ bits.",
+    "options": [],
+    "answer": [
+      "24"
+    ],
+    "natRange": [
+      24,
+      24
+    ],
+    "explanation": "The supplied answer key accepts 24. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39622",
+    "gateoverflowUrl": "https://gateoverflow.in/39622",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 53
+  },
+  {
+    "id": "gate-2016-set-2-cs-54",
+    "subject": "operating-systems",
+    "topic": "Process Scheduling",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 2,
+    "text": "Consider the following processes, with the arrival time and the length of the CPU burst given in milliseconds. The scheduling algorithm used is preemptive shortest remaining-time first.$\\small \\begin{array}{|c|c|c|} \\hline \\textbf{Process} & \\textbf{Arrival Time} & \\textbf{Burst Time}\\\\\\hline \\text{$P_1$} & 0 & 10 \\\\\\hline \\text{$P_2$} & 3 & 6 \\\\\\hline \\text{$P_3$} & 7 & 1 \\\\\\hline \\text{$P_4$} & 8 & 3 \\\\\\hline \\end{array}$The average turn around time of these processes is ___________ milliseconds.",
+    "options": [],
+    "answer": [
+      "8.25"
+    ],
+    "natRange": [
+      8.25,
+      8.25
+    ],
+    "explanation": "The supplied answer key accepts 8.25. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39625",
+    "gateoverflowUrl": "https://gateoverflow.in/39625",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 54
+  },
+  {
+    "id": "gate-2016-set-2-cs-55",
+    "subject": "computer-organization",
+    "topic": "Processor Performance",
+    "year": 2016,
+    "session": "Set 2",
+    "type": "NAT",
+    "marks": 2,
+    "text": "Suppose the functions $F$ and $G$ can be computed in $5$ and $3$ nanoseconds by functional units $U_{F}$ and $U_{G}$, respectively. Given two instances of $U_{F}$ and two instances of $U_{G}$, it is required to implement the computation $F(G(X_{i}))$ for $1 \\leq i \\leq 10$. Ignoring all other delays, the minimum time required to complete this computation is ____________ nanoseconds.",
+    "options": [],
+    "answer": [
+      "28"
+    ],
+    "natRange": [
+      28,
+      28
+    ],
+    "explanation": "The supplied answer key accepts 28. A worked explanation was not included in the supplied file; use the discussion link for details.",
+    "source": "imported",
+    "sourceUrl": "https://gateoverflow.in/39627",
+    "gateoverflowUrl": "https://gateoverflow.in/39627",
+    "published": true,
+    "paperSection": "Computer Science",
+    "originalNumber": 55
+  }
+]

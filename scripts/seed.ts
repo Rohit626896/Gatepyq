@@ -1,3 +1,3 @@
-import { demoQuestions } from '../src/lib/questions/catalog';
+import { localQuestions } from '../src/lib/questions/library';
 import { runImport } from './import-questions';
-await runImport(demoQuestions,process.argv.includes('--apply'));
+await runImport(localQuestions,process.argv.includes('--apply'));
