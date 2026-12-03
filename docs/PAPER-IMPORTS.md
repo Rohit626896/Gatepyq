@@ -43,6 +43,10 @@ This reads local files without running page scripts or downloading website conte
 
 Review the subject/topic assignments and compare every key, option and shared passage with the supplied paper. The category/tag mappings are heuristics. After content review, `--publish` explicitly produces records with `published: true`; it does not upload anything. `--out-dir` selects a separate output directory. Keep the original saved HTML and companion folder together for later comparison.
 
+Question content preserves display equations, emphasis, underlined schema keys, subscripts, inline code and code-block indentation. HTML tables use a `:::question-table` block containing validated JSON cells with `text`, `header`, `rowSpan` and `colSpan`, plus a table-level `bordered` flag. This keeps merged headers and side-by-side programs intact; do not flatten these blocks into Markdown table rows. The renderer also accepts existing Markdown tables. Table text is escaped and only the supported inline formatting tags are rendered.
+
+Deploy the matching renderer before publishing content that uses the structured table format. Import commands insert missing IDs; they do not overwrite existing question bodies. Correct existing bodies with a reviewed content-only update that preserves IDs, answer keys, numbering and student progress. Automated rendering checks verify content structure and mathematics; exact PDF appearance must also be compared visually against the original PDFs.
+
 Use one JSON array per paper in `content/papers/`, for example `gate-cse-2023-set-1.json`. Follow the current real records in `src/lib/questions/data/gate-cse-2025-set-2.json` and [the database field guide](../supabase/README.md). A consistent session name such as `Set 1` is required across files; ambiguous aliases that produce the same paper ID are rejected.
 
 Important fields:

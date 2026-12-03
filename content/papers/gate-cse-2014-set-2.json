@@ -59,7 +59,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Match the columns.\n\n$\\begin{array}{ll|ll}\\hline &\\textbf{Column 1} & & \\textbf{Column 2 } \\\\\\hline 1.& \\text{eradicate} &P. &\\text{misrepresent}\\\\\\hline 2.&\\text{distort} &Q.& \\text{soak completely}\\\\\\hline 3.&\\text{saturate} &R.& \\text{use}\\\\\\hline 4.&\\text{utilize} &S.& \\text{destroy utterly}\\\\\\hline \\end{array}$",
+    "text": "Match the columns.\n\n$$\\begin{array}{ll|ll}\\hline &\\textbf{Column 1} & & \\textbf{Column 2 } \\\\\\hline 1.& \\text{eradicate} &P. &\\text{misrepresent}\\\\\\hline 2.&\\text{distort} &Q.& \\text{soak completely}\\\\\\hline 3.&\\text{saturate} &R.& \\text{use}\\\\\\hline 4.&\\text{utilize} &S.& \\text{destroy utterly}\\\\\\hline \\end{array}$$",
     "options": [
       "$\\text{1:S, 2:P, 3:Q, 4:R}$",
       "$\\text{1:P, 2:Q, 3:R, 4:S}$",
@@ -341,7 +341,7 @@
     "session": "Set 2",
     "type": "NAT",
     "marks": 1,
-    "text": "If the matrix $A$ is such that $A= \\begin{bmatrix} 2\\\\ −4\\\\7\\end{bmatrix}\\begin{bmatrix}1& 9& 5\\end{bmatrix}$ then the determinant of $A$ is equal to ______.",
+    "text": "If the matrix $A$ is such that $$A= \\begin{bmatrix} 2\\\\ −4\\\\7\\end{bmatrix}\\begin{bmatrix}1& 9& 5\\end{bmatrix}$$ then the determinant of $A$ is equal to ______.",
     "options": [],
     "answer": [
       "0"
@@ -571,7 +571,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Which one of the following correctly determines the solution of the recurrence relation with $T(1) = 1$?\n\n$T(n)= 2T\\left(\\frac {n} {2}\\right) + \\log n$",
+    "text": "Which one of the following correctly determines the solution of the recurrence relation with $T(1) = 1$?\n\n$$T(n)= 2T\\left(\\frac {n} {2}\\right) + \\log n$$",
     "options": [
       "$\\Theta(n)$",
       "$\\Theta(n\\log n)$",
@@ -701,7 +701,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Which one of the following is NOT performed during compilation?",
+    "text": "Which one of the following is **NOT** performed during compilation?",
     "options": [
       "Dynamic memory allocation",
       "Type checking",
@@ -803,7 +803,7 @@
     "session": "Set 2",
     "type": "NAT",
     "marks": 1,
-    "text": "Given an instance of the STUDENTS relation as shown as below $\\begin{array}{|c|c|c|c|c|} \\hline \\textbf {StudentID} & \\textbf{StudentName} & \\textbf{StudentEmail} & \\textbf{StudentAge} & \\textbf{CPI} \\\\\\hline \\text{2345} & \\text{Shankar} & \\text{shankar@math} & \\text{X} & \\text{9.4}\\\\\\hline\\text{1287} & \\text{Swati} & \\text{swati@ee} & \\text{19} & \\text{9.5}\\\\\\hline\\text{7853} & \\text{Shankar} & \\text{shankar@cse} & \\text{19} & \\text{9.4} \\\\\\hline \\text{9876} & \\text{Swati} & \\text{swati@mech} & \\text{18} & \\text{9.3} \\\\\\hline \\text{8765} & \\text{Ganesh} & \\text{ganesh@civil} & \\text{19} & \\text{8.7} \\\\\\hline \\end{array}$ For $(\\text{StudentName, StudentAge})$ to be a key for this instance, the value $X$ should NOT be equal to______.",
+    "text": "Given an instance of the STUDENTS relation as shown as below $$\\begin{array}{|c|c|c|c|c|} \\hline \\textbf {StudentID} & \\textbf{StudentName} & \\textbf{StudentEmail} & \\textbf{StudentAge} & \\textbf{CPI} \\\\\\hline \\text{2345} & \\text{Shankar} & \\text{shankar@math} & \\text{X} & \\text{9.4}\\\\\\hline\\text{1287} & \\text{Swati} & \\text{swati@ee} & \\text{19} & \\text{9.5}\\\\\\hline\\text{7853} & \\text{Shankar} & \\text{shankar@cse} & \\text{19} & \\text{9.4} \\\\\\hline \\text{9876} & \\text{Swati} & \\text{swati@mech} & \\text{18} & \\text{9.3} \\\\\\hline \\text{8765} & \\text{Ganesh} & \\text{ganesh@civil} & \\text{19} & \\text{8.7} \\\\\\hline \\end{array}$$ For $(\\text{StudentName, StudentAge})$ to be a key for this instance, the value $X$ should NOT be equal to______.",
     "options": [],
     "answer": [
       "19"
@@ -983,12 +983,12 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following schedule S of transactions $T1, T2, T3, T4:$\n${\\begin{array}{|l|l|l|l|}\\hline \\textbf{T1}& \\textbf{T2}& \\textbf{T3}& \\textbf{T4} \\\\\\hline & \\text{Reads(X)} \\\\ && \\text{Writes(X)} \\\\ && \\text{Commit} \\\\ \\text{Writes(X)} \\\\ \\text{Commit}& \\\\ & \\text{Writes(Y) } \\\\ & \\text{Reads(Z)} \\\\ & \\text{Commit} \\\\ &&& \\text{Reads(X)} \\\\ &&& \\text{Reads(Y)} \\\\ & &&\\text{Commit} \\\\\\hline \\end{array}}$\nWhich one of the following statements is CORRECT?",
+    "text": "Consider the following schedule **S** of transactions $T1, T2, T3, T4:$\n$${\\begin{array}{|l|l|l|l|}\\hline \\textbf{T1}& \\textbf{T2}& \\textbf{T3}& \\textbf{T4} \\\\\\hline & \\text{Reads(X)} \\\\ && \\text{Writes(X)} \\\\ && \\text{Commit} \\\\ \\text{Writes(X)} \\\\ \\text{Commit}& \\\\ & \\text{Writes(Y) } \\\\ & \\text{Reads(Z)} \\\\ & \\text{Commit} \\\\ &&& \\text{Reads(X)} \\\\ &&& \\text{Reads(Y)} \\\\ & &&\\text{Commit} \\\\\\hline \\end{array}}$$\nWhich one of the following statements is CORRECT?",
     "options": [
-      "S is conflict-serializable but not recoverable",
-      "S is not conflict-serializable but is recoverable",
-      "S is both conflict-serializable and recoverable",
-      "S is neither conflict-serializable not is it recoverable"
+      "**S** is conflict-serializable but not recoverable",
+      "**S** is not conflict-serializable but is recoverable",
+      "**S** is both conflict-serializable and recoverable",
+      "**S** is neither conflict-serializable not is it recoverable"
     ],
     "answer": [
       "2"
@@ -1035,7 +1035,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the procedure below for the Producer-Consumer problem which uses semaphores:\n\n```c\nsemaphore n = 0; \nsemaphore s = 1;\n```\n\n```c\nvoid producer() \n{ \n    while(true) \n    { \n        produce(); \n        semWait(s); \n        addToBuffer(); \n        semSignal(s); \n        semSignal(n); \n    } \n}\n```\n\n```c\nvoid consumer() \n{ \n    while(true) \n    { \n        semWait(s); \n        semWait(n); \n        removeFromBuffer(); \n        semSignal(s); \n        consume(); \n    } \n}\n```\n\nWhich one of the following is TRUE?",
+    "text": "Consider the procedure below for the *Producer-Consumer *problem which uses semaphores:\n\n```c\nsemaphore n = 0; \nsemaphore s = 1;\n```\n\n```c\nvoid producer() \n{ \n    while(true) \n    { \n        produce(); \n        semWait(s); \n        addToBuffer(); \n        semSignal(s); \n        semSignal(n); \n    } \n}\n```\n\n```c\nvoid consumer() \n{ \n    while(true) \n    { \n        semWait(s); \n        semWait(n); \n        removeFromBuffer(); \n        semSignal(s); \n        consume(); \n    } \n}\n```\n\nWhich one of the following is **TRUE**?",
     "options": [
       "The producer will be able to add an item to the buffer, but the consumer can never consume it.",
       "The consumer will remove no more than one item from the buffer.",
@@ -1061,7 +1061,7 @@
     "session": "Set 2",
     "type": "NAT",
     "marks": 2,
-    "text": "Three processes $A$, $B$ and $C$ each execute a loop of $100$ iterations. In each iteration of the loop, a process performs a single computation that requires $t_c$ CPU milliseconds and then initiates a single I/O operation that lasts for $t_{io}$ milliseconds. It is assumed that the computer where the processes execute has sufficient number of I/O devices and the OS of the computer assigns different I/O devices to each process. Also, the scheduling overhead of the OS is negligible. The processes have the following characteristics:\n\n$\\begin{array}{|c|c|c|} \\hline \\textbf{Process id} & \\textbf{$t_c$} & \\textbf{$t_{io}$} \\\\\\hline \\textbf{A} & \\text{100 ms} & \\text{500 ms} \\\\\\hline \\textbf{B} & \\text{350 ms} & \\text{500 ms}\\\\\\hline \\textbf{C} & \\text{200 ms} & \\text{500 ms} \\\\\\hline \\end{array}$\n\nThe processes $A$, $B$, and $C$ are started at times $0$, $5$ and $10$ milliseconds respectively, in a pure time sharing system (round robin scheduling) that uses a time slice of $50$ milliseconds. The time in milliseconds at which process C would complete its first I/O operation is ___________.",
+    "text": "Three processes $A$, $B$ and $C$ each execute a loop of $100$ iterations. In each iteration of the loop, a process performs a single computation that requires $t_c$ CPU milliseconds and then initiates a single I/O operation that lasts for $t_{io}$ milliseconds. It is assumed that the computer where the processes execute has sufficient number of I/O devices and the OS of the computer assigns different I/O devices to each process. Also, the scheduling overhead of the OS is negligible. The processes have the following characteristics:\n\n$$\\begin{array}{|c|c|c|} \\hline \\textbf{Process id} & \\textbf{$t_c$} & \\textbf{$t_{io}$} \\\\\\hline \\textbf{A} & \\text{100 ms} & \\text{500 ms} \\\\\\hline \\textbf{B} & \\text{350 ms} & \\text{500 ms}\\\\\\hline \\textbf{C} & \\text{200 ms} & \\text{500 ms} \\\\\\hline \\end{array}$$\n\nThe processes $A$, $B$, and $C$ are started at times $0$, $5$ and $10$ milliseconds respectively, in a pure time sharing system (round robin scheduling) that uses a time slice of $50$ milliseconds. The time in milliseconds at which process C would ***complete*** its first I/O operation is ___________.",
     "options": [],
     "answer": [
       "1000"
@@ -1086,7 +1086,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "A computer has twenty physical page frames which contain pages numbered $101$ through $120$. Now a program accesses the pages numbered $\\text{1, 2, ..., 100}$ in that order, and repeats the access sequence THRICE. Which one of the following page replacement policies experiences the same number of page faults as the optimal page replacement policy for this program?",
+    "text": "A computer has twenty physical page frames which contain pages numbered $101$ through $120$. Now a program accesses the pages numbered $\\text{1, 2, ..., 100}$ in that order, and repeats the access sequence **THRICE**. Which one of the following page replacement policies experiences the same number of page faults as the optimal page replacement policy for this program?",
     "options": [
       "Least-recently-used",
       "First-in-first-out",
@@ -1112,12 +1112,12 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "For a C program accessing $\\mathbf{X[i] [j] [k]}$, the following intermediate code is generated by a compiler. Assume that the size of an integer is $32$ bits and the size of a character is $8$ bits.\n\n```c\nt0 = i ∗ 1024 \nt1 = j ∗ 32\nt2 = k ∗ 4 \nt3 = t1 + t0 \nt4 = t3 + t2 \nt5 = X[t4]\n```\n\nWhich one of the following statements about the source code for the C program is CORRECT?",
+    "text": "For a C program accessing $\\mathbf{X[i] [j] [k]}$, the following intermediate code is generated by a compiler. Assume that the size of an **integer** is $32$ bits and the size of a **character** is $8$ bits.\n\n```c\nt0 = i ∗ 1024 \nt1 = j ∗ 32\nt2 = k ∗ 4 \nt3 = t1 + t0 \nt4 = t3 + t2 \nt5 = X[t4]\n```\n\nWhich one of the following statements about the source code for the C program is CORRECT?",
     "options": [
-      "$\\mathbf{X}$ is declared as \"int $\\mathbf{X[32] [32] [8]}$”.",
-      "$\\mathbf{X}$ is declared as \"int $\\mathbf{X[4] [1024] [32]}$”.",
-      "$\\mathbf{X}$ is declared as \"char $\\mathbf{X[4] [32] [8]}$”.",
-      "$\\mathbf{X}$ is declared as \"char $\\mathbf{X[32] [16] [2]}$”."
+      "$\\mathbf{X}$ is declared as **\"int **$\\mathbf{X[32] [32] [8]}$**”**.",
+      "$\\mathbf{X}$ is declared as **\"int **$\\mathbf{X[4] [1024] [32]}$**”**.",
+      "$\\mathbf{X}$ is declared as **\"char** $\\mathbf{X[4] [32] [8]}$**”**.",
+      "$\\mathbf{X}$ is declared as **\"char **$\\mathbf{X[32] [16] [2]}$**”**."
     ],
     "answer": [
       "0"
@@ -1138,7 +1138,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "Let $\\langle M \\rangle$ be the encoding of a Turing machine as a string over $\\Sigma=\\left\\{0,1\\right\\}$. Let $L=\\left\\{\\langle M \\rangle \\mid M \\text{ is a Turing machine}\\\\\\text{ that accepts a string of length 2014} \\right\\}.$ Then $L$ is:",
+    "text": "Let $\\langle M \\rangle$ be the encoding of a Turing machine as a string over $\\Sigma=\\left\\{0,1\\right\\}$. Let $$L=\\left\\{\\langle M \\rangle \\mid M \\text{ is a Turing machine}\\\\\\text{ that accepts a string of length 2014} \\right\\}.$$ Then $L$ is:",
     "options": [
       "decidable and recursively enumerable",
       "undecidable but recursively enumerable",
@@ -1190,7 +1190,7 @@
     "session": "Set 2",
     "type": "NAT",
     "marks": 2,
-    "text": "Consider two strings $A$ = \"qpqrr\" and $B$ = \"pqprqrp\". Let $x$ be the length of the longest common subsequence (not necessarily contiguous) between $A$ and $B$ and let $y$ be the number of such longest common subsequences between $A$ and $B$. Then $x +10y=$ ___.",
+    "text": "Consider two strings $A$ = *\"qpqrr\"* and $B$ = *\"pqprqrp\"*. Let $x$ be the length of the longest common subsequence *(not necessarily contiguous) *between $A$ and $B$ and let $y$ be the number of such longest common subsequences between $A$ and $B$. Then $x +10y=$ ___.",
     "options": [],
     "answer": [
       "34"
@@ -1290,7 +1290,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "Suppose a stack implementation supports an instruction $\\text{REVERSE}$, which reverses the order of elements on the stack, in addition to the $\\text{PUSH}$ and $\\text{POP}$ instructions. Which one of the following statements is $\\text{TRUE}$ (with respect to this modified stack)?",
+    "text": "Suppose a stack implementation supports an instruction $\\text{REVERSE}$, which reverses the order of elements on the stack, in addition to the $\\text{PUSH}$ and $\\text{POP}$ instructions. Which one of the following statements is $\\text{TRUE}$ (*with respect to this modified stack*)?",
     "options": [
       "A queue cannot be implemented using this stack.",
       "A queue can be implemented where $\\text{ENQUEUE}$ takes a single instruction and $\\text{DEQUEUE}$ takes a sequence of two instructions.",
@@ -1316,10 +1316,10 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the C function given below.\n\n```c\nint f(int j)\n{ \n    static int i = 50; \n    int k; \n    if (i == j) \n    { \n        printf(\"something\"); \n        k = f(i); \n        return 0; \n    } \n    else return 0; \n}\n```\n\nWhich one of the following is TRUE?",
+    "text": "Consider the C function given below.\n\n```c\nint f(int j)\n{ \n    static int i = 50; \n    int k; \n    if (i == j) \n    { \n        printf(\"something\"); \n        k = f(i); \n        return 0; \n    } \n    else return 0; \n}\n```\n\nWhich one of the following is **TRUE**?",
     "options": [
       "The function returns $0$ for all values of $j$.",
-      "The function prints the string something for all values of $j$.",
+      "The function prints the string **something** for all values of $j$.",
       "The function returns $0$ when $j = 50$.",
       "The function will exhaust the runtime stack or run into an infinite loop when $j = 50$."
     ],
@@ -1420,7 +1420,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "In the Newton-Raphson method, an initial guess of $x_0= 2$ is made and the sequence $x_0,x_1,x_2\\:\\dots$ is obtained for the function\n\n$0.75x^3-2x^2-2x+4=0$\n\nConsider the statements\n\nI. $x_3\\:=\\:0$\nII. The method converges to a solution in a finite number of iterations.\n\nWhich of the following is TRUE?",
+    "text": "In the Newton-Raphson method, an initial guess of $x_0= 2$ is made and the sequence $x_0,x_1,x_2\\:\\dots$ is obtained for the function\n\n$$0.75x^3-2x^2-2x+4=0$$\n\nConsider the statements\n\nI. $x_3\\:=\\:0$\nII. The method converges to a solution in a finite number of iterations.\n\nWhich of the following is TRUE?",
     "options": [
       "Only I",
       "Only II",

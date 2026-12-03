@@ -423,7 +423,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "The hexadecimal representation of (657)8 is:",
+    "text": "The hexadecimal representation of (657)<sub>8</sub> is:",
     "options": [
       "$\\text{1AF}$",
       "$\\text{D78}$",
@@ -657,7 +657,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "In a network of LANs connected by bridges, packets are sent from one LAN to another through intermediate bridges. Since more than one path may exist between two LANs, packets may have to be routed through multiple bridges. Why is the spanning tree algorithm used for bridge-routing?",
+    "text": "In a network of LANs connected by bridges, packets are sent from one LAN to another through intermediate bridges. Since more than one path may exist between two LANs, packets may have to be routed through multiple bridges. Why is the *spanning tree algorithm* used for bridge-routing?",
     "options": [
       "For shortest path routing between LANs",
       "For avoiding loops in the routing paths",
@@ -1177,7 +1177,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the set $H$ of all $3 * 3$ matrices of the type $\\left( \\begin{array}{ccc} a & f & e \\\\ 0 & b & d \\\\ 0 & 0 & c \\end{array} \\right)$ where $a,b,c,d,e$ and $f$ are real numbers and $abc ≠ 0.$ Under the matrix multiplication operation, the set $H$ is:",
+    "text": "Consider the set $H$ of all $3 * 3$ matrices of the type $$\\left( \\begin{array}{ccc} a & f & e \\\\ 0 & b & d \\\\ 0 & 0 & c \\end{array} \\right)$$ where $a,b,c,d,e$ and $f$ are real numbers and $abc ≠ 0.$ Under the matrix multiplication operation, the set $H$ is:",
     "options": [
       "a group",
       "a monoid but not a group",
@@ -1229,7 +1229,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following system of linear equations : $2x_1 - x_2 + 3x_3 = 1$ $3x_1 + 2x_2 + 5x_3 = 2$ $-x_1+4x_2+x_3 = 3$ The system of equations has",
+    "text": "Consider the following system of linear equations : $$2x_1 - x_2 + 3x_3 = 1$$ $$3x_1 + 2x_2 + 5x_3 = 2$$ $$-x_1+4x_2+x_3 = 3$$ The system of equations has",
     "options": [
       "no solution",
       "a unique solution",
@@ -1255,7 +1255,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "What are the eigenvalues of the following $2\\times 2$ matrix? $\\left( \\begin{array}{cc} 2 & -1\\\\ -4 & 5\\end{array}\\right)$",
+    "text": "What are the eigenvalues of the following $2\\times 2$ matrix? $$\\left( \\begin{array}{cc} 2 & -1\\\\ -4 & 5\\end{array}\\right)$$",
     "options": [
       "$-1$ and $1$",
       "$1$ and $6$",
@@ -1489,7 +1489,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the grammar:\n\n$E \\rightarrow E + n \\mid E \\times n \\mid n$\n\nFor a sentence $n + n \\times n$, the handles in the right-sentential form of the reduction are:",
+    "text": "Consider the grammar:\n\n$$E \\rightarrow E + n \\mid E \\times n \\mid n$$\n\nFor a sentence $n + n \\times n$, the handles in the right-sentential form of the reduction are:",
     "options": [
       "$n, E + n$ and $E + n \\times n$",
       "$n, E + n$ and $E + E \\times n$",
@@ -1515,7 +1515,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the grammar:\n\n$S \\rightarrow (S) \\mid a$\n\nLet the number of states in SLR (1), LR(1) and LALR(1) parsers for the grammar be $n_1, n_2$ and $n_3$ respectively. The following relationship holds good:",
+    "text": "Consider the grammar:\n\n$$S \\rightarrow (S) \\mid a$$\n\nLet the number of states in SLR (1), LR(1) and LALR(1) parsers for the grammar be $n_1, n_2$ and $n_3$ respectively. The following relationship holds good:",
     "options": [
       "$n_1 < n_2 < n_3$",
       "$n_1 = n_3 < n_2$",
@@ -1671,7 +1671,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Match each of the high level language statements given on the left hand side with the most natural addressing mode from those listed on the right hand side.$\\begin{array}{clcl} \\text{(1)} &\\text{$A[I] = B[J]$} & \\qquad\\text{(a)} &\\text{Indirect addressing} \\\\ \\text{(2)} &\\text{while }(^*A\\text{++}); & \\qquad\\text{(b)} & \\text{Indexed addressing} \\\\ \\text{(3)} & \\text{int temp = }*x & \\qquad\\text{(c)} &\\text{Auto increment} \\\\ \\end{array}$",
+    "text": "Match each of the high level language statements given on the left hand side with the most natural addressing mode from those listed on the right hand side.$$\\begin{array}{clcl} \\text{(1)} &\\text{$A[I] = B[J]$} & \\qquad\\text{(a)} &\\text{Indirect addressing} \\\\ \\text{(2)} &\\text{while }(^*A\\text{++}); & \\qquad\\text{(b)} & \\text{Indexed addressing} \\\\ \\text{(3)} & \\text{int temp = }*x & \\qquad\\text{(c)} &\\text{Auto increment} \\\\ \\end{array}$$",
     "options": [
       "$(1, c), (2, b), (3, a)$",
       "$(1, c), (2, c), (3, b)$",
@@ -1827,7 +1827,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "```c\nConsider the following code fragment:\nif (fork() == 0)\n{\n   a = a + 5;\n   printf(\"%d, %p n\", a, &a);\n}\nelse\n{\n   a = a - 5;\n   printf (\"%d, %p n\", a,& a);\n}\n```\n\nLet $u,v$ be the values printed by the parent process and $x,y$ be the values printed by the child process. Which one of the following is TRUE?",
+    "text": "```c\nConsider the following code fragment:\nif (fork() == 0)\n{\n   a = a + 5;\n   printf(\"%d, %p n\", a, &a);\n}\nelse\n{\n   a = a - 5;\n   printf (\"%d, %p n\", a,& a);\n}\n```\n\nLet $u,v$ be the values printed by the parent process and $x,y$ be the values printed by the child process. Which one of the following is **TRUE**?",
     "options": [
       "$u = x + 10 \\text{ and } v = y$",
       "$u = x + 10 \\text{ and } v != y$",
@@ -1931,7 +1931,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "The following table has two attributes $A$ and $C$ where $A$ is the primary key and $C$ is the foreign key referencing $A$ with on-delete cascade.\n$\\begin{array}{|c|c|} \\hline \\textbf {A} & \\textbf {C} \\\\\\hline \\text {2} & \\text{4} \\\\\\hline \\text{3} & \\text{4} \\\\\\hline \\text{4} & \\text{3} \\\\\\hline \\text{5} & \\text{2} \\\\\\hline \\text {7} & \\text{2} \\\\\\hline \\text{9} & \\text{5} \\\\\\hline \\text{6} & \\text{4} \\\\\\hline \\end{array}$\n\nThe set of all tuples that must be additionally deleted to preserve referential integrity when the tuple $(2, 4)$ is deleted is:",
+    "text": "The following table has two attributes $A$ and $C$ where $A$ is the primary key and $C$ is the foreign key referencing $A$ with on-delete cascade.\n$$\\begin{array}{|c|c|} \\hline \\textbf {A} & \\textbf {C} \\\\\\hline \\text {2} & \\text{4} \\\\\\hline \\text{3} & \\text{4} \\\\\\hline \\text{4} & \\text{3} \\\\\\hline \\text{5} & \\text{2} \\\\\\hline \\text {7} & \\text{2} \\\\\\hline \\text{9} & \\text{5} \\\\\\hline \\text{6} & \\text{4} \\\\\\hline \\end{array}$$\n\nThe set of all tuples that must be additionally deleted to preserve referential integrity when the tuple $(2, 4)$ is deleted is:",
     "options": [
       "$(3, 4)$ and $(6, 4)$",
       "$(5, 2)$ and $(7, 2)$",
@@ -1957,7 +1957,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "The relation book (title, price) contains the titles and prices of different books. Assuming that no two books have the same price, what does the following SQL query list?\n\n```sql\nselect title\nfrom book as B\nwhere (select count(*)\n    from book as T\n    where T.price>B.price) < 5\n```",
+    "text": "The relation **book** (<u>title</u>, price) contains the titles and prices of different books. Assuming that no two books have the same price, what does the following SQL query list?\n\n```sql\nselect title\nfrom book as B\nwhere (select count(*)\n    from book as T\n    where T.price>B.price) < 5\n```",
     "options": [
       "Titles of the four most expensive books",
       "Title of the fifth most inexpensive book",
@@ -2035,7 +2035,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following data path of a $\\text{CPU}.$\n\n![Question diagram](/questions/gate-cse-2005-main/diagram-16.png)\n\nThe $\\text{ALU},$ the bus and all the registers in the data path are of identical size. All operations including incrementation of the $\\text{PC}$ and the $\\text{GPRs}$ are to be carried out in the $\\text{ALU}.$ Two clock cycles are needed for memory read operation – the first one for loading address in the $\\text{MAR}$ and the next one for loading data from the memory bus into the $\\text{MDR}.$\n\nThe instruction \"call Rn, sub” is a two word instruction. Assuming that $\\text{PC}$ is incremented during the fetch cycle of the first word of the instruction, its register transfer interpretation is\n\n$\\text{Rn} \\leftarrow \\text{PC} + 1$;\n\n$\\text{PC} \\leftarrow \\text{M[PC]}$;\n\nThe minimum number of CPU clock cycles needed during the execution cycle of this instruction is:",
+    "text": "Consider the following data path of a $\\text{CPU}.$\n\n![Question diagram](/questions/gate-cse-2005-main/diagram-16.png)\n\nThe $\\text{ALU},$ the bus and all the registers in the data path are of identical size. All operations including incrementation of the $\\text{PC}$ and the $\\text{GPRs}$ are to be carried out in the $\\text{ALU}.$ Two clock cycles are needed for memory read operation – the first one for loading address in the $\\text{MAR}$ and the next one for loading data from the memory bus into the $\\text{MDR}.$\n\nThe instruction \"call Rn, sub” is a two word instruction. Assuming that $\\text{PC}$ is incremented during the fetch cycle of the first word of the instruction, its register transfer interpretation is\n\n$\\text{Rn} \\leftarrow \\text{PC} + 1$;\n\n$\\text{PC} \\leftarrow \\text{M[PC]}$;\n\nThe minimum number of **CPU **clock cycles needed during the execution cycle of this instruction is:",
     "options": [
       "$2$",
       "$3$",
@@ -2087,7 +2087,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "```c\ndouble foo(int n)\n{\n    int i;\n    double sum;\n    if(n == 0)\n    {\n        return 1.0;\n    }\n    else\n    {\n        sum = 0.0;\n        for(i = 0; i < n; i++)\n        {\n            sum += foo(i);\n        }\n        return sum;\n    }\n\n}\n```\n\nSuppose we modify the above function $foo()$ and stores the value of $foo(i) \\ 0 \\leq i < n$, as and when they are computed. With this modification the time complexity for function $foo()$ is significantly reduced. The space complexity of the modified function would be:",
+    "text": "```c\ndouble foo(int n)\n{\n    int i;\n    double sum;\n    if(n == 0)\n    {\n        return 1.0;\n    }\n    else\n    {\n        sum = 0.0;\n        for(i = 0; i < n; i++)\n        {\n            sum += foo(i);\n        }\n        return sum;\n    }\n\n}\n```\n\nSuppose we modify the above function $foo()$* *and stores the value of $foo(i) \\ 0 \\leq i < n$, as and when they are computed. With this modification the time complexity for function* *$foo()$ is significantly reduced. The space complexity of the modified function would be:",
     "options": [
       "$O(1)$",
       "$O(n)$",
@@ -2165,12 +2165,12 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Statement for Linked Answer Questions 83a & 83b:\n\nConsider the following expression grammar. The semantic rules for expression evaluation are stated next to each grammar production. $\\begin{array}{l|l} E\\rightarrow number & E.val = {number.val} \\\\\\qquad \\mid \\ E \\ \\ ‘+\\text{'} \\ E & E^{(1)}.val = E^{(2)}.val + E^{(3)}.val \\\\\\qquad \\mid \\ E \\ \\ ‘\\times\\text{'} \\ E & E^{(1)}.val = E^{(2)}.val \\times E^{(3)}.val \\end{array}$\n\nThe above grammar and the semantic rules are fed to a yaac tool (which is an LALR(1) parser generator) for parsing and evaluating arithmetic expressions. Which one of the following is true about the action of yaac for the given grammar?",
+    "text": "**Statement for Linked Answer Questions 83a & 83b:**\n\nConsider the following expression grammar. The semantic rules for expression evaluation are stated next to each grammar production. $$\\begin{array}{l|l} E\\rightarrow number & E.val = {number.val} \\\\\\qquad \\mid \\ E \\ \\ ‘+\\text{'} \\ E & E^{(1)}.val = E^{(2)}.val + E^{(3)}.val \\\\\\qquad \\mid \\ E \\ \\ ‘\\times\\text{'} \\ E & E^{(1)}.val = E^{(2)}.val \\times E^{(3)}.val \\end{array}$$\n\nThe above grammar and the semantic rules are fed to a *yaac* tool (which is an LALR(1) parser generator) for parsing and evaluating arithmetic expressions. Which one of the following is true about the action of *yaac* for the given grammar?",
     "options": [
-      "It detects recursion and eliminates recursion",
-      "It detects reduce-reduce conflict, and resolves",
-      "It detects shift-reduce conflict, and resolves the conflict in favor of a shift over a reduce action",
-      "It detects shift-reduce conflict, and resolves the conflict in favor of a reduce over a shift action"
+      "It detects *recursion* and eliminates recursion",
+      "It detects *reduce-reduce* conflict, and resolves",
+      "It detects *shift-reduce* conflict, and resolves the conflict in favor of a *shift *over a *reduce* action",
+      "It detects *shift-reduce* conflict, and resolves the conflict in favor of a *reduce *over a *shift* action"
     ],
     "answer": [
       "2"
@@ -2191,7 +2191,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following expression grammar. The semantic rules for expression evaluation are stated next to each grammar production.$\\begin{array}{l|l} E\\rightarrow number & E.val = {number.val} \\\\\\qquad \\mid \\ E \\ \\ ‘+\\text{'} \\ E & E^{(1)}.val = E^{(2)}.val + E^{(3)}.val \\\\\\qquad \\mid \\ E \\ \\ ‘\\times\\text{'} \\ E & E^{(1)}.val = E^{(2)}.val \\times E^{(3)}.val \\end{array}$\n\nAssume the conflicts of this question are resolved using yacc tool and an LALR(1) parser is generated for parsing arithmetic expressions as per the given grammar. Consider an expression $3 \\times 2 + 1$. What precedence and associativity properties does the generated parser realize?",
+    "text": "Consider the following expression grammar. The semantic rules for expression evaluation are stated next to each grammar production.$$\\begin{array}{l|l} E\\rightarrow number & E.val = {number.val} \\\\\\qquad \\mid \\ E \\ \\ ‘+\\text{'} \\ E & E^{(1)}.val = E^{(2)}.val + E^{(3)}.val \\\\\\qquad \\mid \\ E \\ \\ ‘\\times\\text{'} \\ E & E^{(1)}.val = E^{(2)}.val \\times E^{(3)}.val \\end{array}$$\n\nAssume the conflicts of this question are resolved using yacc tool and an LALR(1) parser is generated for parsing arithmetic expressions as per the given grammar. Consider an expression $3 \\times 2 + 1$. What precedence and associativity properties does the generated parser realize?",
     "options": [
       "Equal precedence and left associativity; expression is evaluated to $7$",
       "Equal precedence and right associativity; expression is evaluated to $9$",
@@ -2217,7 +2217,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "We are given $9$ tasks $T_1, T_2, \\dots, T_9$. The execution of each task requires one unit of time. We can execute one task at a time. Each task $T_i$ has a profit $P_i$ and a deadline $d_i$. Profit $P_i$ is earned if the task is completed before the end of the $d_i^{th}$ unit of time.\n\n$\\begin{array}{|l|l|l|l|l|l|l|l|l|}\\hline \\textbf{Task} & \\text{$T_1$ } & \\text{$T_2$}& \\text{$T_3$} & \\text{$T_4$} & \\text{$T_5$} & \\text{$T_6$} & \\text{$T_7$} & \\text{$T_8$} & \\text{$T_9$} \\\\\\hline \\textbf{Profit} & \\text{$15$ } & \\text{$20$}& \\text{$30$} & \\text{$18$} & \\text{$18$} & \\text{$10$} & \\text{$23$} & \\text{$16$} & \\text{$25$} \\\\\\hline \\textbf{Deadline} & \\text{$7$} & \\text{$2$} & \\text{$5$} & \\text{$3$} & \\text{$4$} & \\text{$5$} & \\text{$2$} & \\text{$7$} & \\text{$3$} \\\\\\hline \\end{array}$\n\nAre all tasks completed in the schedule that gives maximum profit?",
+    "text": "We are given $9$ tasks $T_1, T_2, \\dots, T_9$. The execution of each task requires one unit of time. We can execute one task at a time. Each task $T_i$ has a profit $P_i$ and a deadline $d_i$. Profit $P_i$ is earned if the task is completed before the end of the $d_i^{th}$ unit of time.\n\n$$\\begin{array}{|l|l|l|l|l|l|l|l|l|}\\hline \\textbf{Task} & \\text{$T_1$ } & \\text{$T_2$}& \\text{$T_3$} & \\text{$T_4$} & \\text{$T_5$} & \\text{$T_6$} & \\text{$T_7$} & \\text{$T_8$} & \\text{$T_9$} \\\\\\hline \\textbf{Profit} & \\text{$15$ } & \\text{$20$}& \\text{$30$} & \\text{$18$} & \\text{$18$} & \\text{$10$} & \\text{$23$} & \\text{$16$} & \\text{$25$} \\\\\\hline \\textbf{Deadline} & \\text{$7$} & \\text{$2$} & \\text{$5$} & \\text{$3$} & \\text{$4$} & \\text{$5$} & \\text{$2$} & \\text{$7$} & \\text{$3$} \\\\\\hline \\end{array}$$\n\nAre all tasks completed in the schedule that gives maximum profit?",
     "options": [
       "All tasks are completed",
       "$T_1$ and $T_6$ are left out",
@@ -2243,7 +2243,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "We are given $9$ tasks $T_1, T_2, \\dots, T_9$. The execution of each task requires one unit of time. We can execute one task at a time. Each task $T_i$ has a profit $P_i$ and a deadline $d_i$. Profit $P_i$ is earned if the task is completed before the end of the $d_i^{th}$ unit of time.\n\n$\\begin{array}{|l|l|l|l|l|l|l|l|l|}\\hline \\textbf{Task} & \\text{$T_1$ } & \\text{$T_2$}& \\text{$T_3$} & \\text{$T_4$} & \\text{$T_5$} & \\text{$T_6$} & \\text{$T_7$} & \\text{$T_8$} & \\text{$T_9$} \\\\\\hline \\textbf{Profit} & \\text{$15$ } & \\text{$20$}& \\text{$30$} & \\text{$18$} & \\text{$18$} & \\text{$10$} & \\text{$23$} & \\text{$16$} & \\text{$25$} \\\\\\hline \\textbf{Deadline} & \\text{$7$} & \\text{$2$} & \\text{$5$} & \\text{$3$} & \\text{$4$} & \\text{$5$} & \\text{$2$} & \\text{$7$} & \\text{$3$} \\\\\\hline \\end{array}$\n\nWhat is the maximum profit earned?",
+    "text": "We are given $9$ tasks $T_1, T_2, \\dots, T_9$. The execution of each task requires one unit of time. We can execute one task at a time. Each task $T_i$ has a profit $P_i$ and a deadline $d_i$. Profit $P_i$ is earned if the task is completed before the end of the $d_i^{th}$ unit of time.\n\n$$\\begin{array}{|l|l|l|l|l|l|l|l|l|}\\hline \\textbf{Task} & \\text{$T_1$ } & \\text{$T_2$}& \\text{$T_3$} & \\text{$T_4$} & \\text{$T_5$} & \\text{$T_6$} & \\text{$T_7$} & \\text{$T_8$} & \\text{$T_9$} \\\\\\hline \\textbf{Profit} & \\text{$15$ } & \\text{$20$}& \\text{$30$} & \\text{$18$} & \\text{$18$} & \\text{$10$} & \\text{$23$} & \\text{$16$} & \\text{$25$} \\\\\\hline \\textbf{Deadline} & \\text{$7$} & \\text{$2$} & \\text{$5$} & \\text{$3$} & \\text{$4$} & \\text{$5$} & \\text{$2$} & \\text{$7$} & \\text{$3$} \\\\\\hline \\end{array}$$\n\nWhat is the maximum profit earned?",
     "options": [
       "$147$",
       "$165$",

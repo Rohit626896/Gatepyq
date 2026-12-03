@@ -293,7 +293,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Match the following:$\\begin{array}{|ll|ll|}\\hline P. & \\text{static char var ;} & \\text{i.} & \\text{Sequence of memory locations to store addresses} \\\\\\hline Q. & \\text{m = malloc(10); m =NULL ;} & \\text{ii.} & \\text{A variable located in data section of memory} \\\\\\hline R. & \\text{char *ptr[10] ;} & \\text{iii.} & \\text{Request to allocate a CPU register to store data} \\\\\\hline S. & \\text{ register int varl;} & \\text{iv.} & \\text{A lost memory which cannot be freed} \\\\\\hline\\end{array}$",
+    "text": "Match the following:$$\\begin{array}{|ll|ll|}\\hline P. & \\text{static char var ;} & \\text{i.} & \\text{Sequence of memory locations to store addresses} \\\\\\hline Q. & \\text{m = malloc(10); m =NULL ;} & \\text{ii.} & \\text{A variable located in data section of memory} \\\\\\hline R. & \\text{char *ptr[10] ;} & \\text{iii.} & \\text{Request to allocate a CPU register to store data} \\\\\\hline S. & \\text{ register int varl;} & \\text{iv.} & \\text{A lost memory which cannot be freed} \\\\\\hline\\end{array}$$",
     "options": [
       "P-ii; Q-iv; R-i; S-iii",
       "P-ii; Q-i; R-iv; S-iii",
@@ -319,7 +319,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Match the algorithms with their time complexities:\n\n$\\begin{array}{|l|l|}\\hline \\textbf{Algorithms} & \\textbf{Time Complexity} \\\\\\hline \\text{P. Tower of Hanoi with $n$ disks} & \\text{i. $\\Theta (n^2)$} \\\\\\hline \\text{Q. Binary Search given $n$ sorted numbers} & \\text{ii. $\\Theta (n \\log n)$} \\\\\\hline \\text{R. Heap sort given $n$ numbers at the worst case} & \\text{iii. $\\Theta (2^n)$} \\\\\\hline \\text{S. Addition of two $n\\times n$ matrices} & \\text{iv. $\\Theta (\\log n)$} \\\\\\hline \\end{array}$",
+    "text": "Match the algorithms with their time complexities:\n\n$$\\begin{array}{|l|l|}\\hline \\textbf{Algorithms} & \\textbf{Time Complexity} \\\\\\hline \\text{P. Tower of Hanoi with $n$ disks} & \\text{i. $\\Theta (n^2)$} \\\\\\hline \\text{Q. Binary Search given $n$ sorted numbers} & \\text{ii. $\\Theta (n \\log n)$} \\\\\\hline \\text{R. Heap sort given $n$ numbers at the worst case} & \\text{iii. $\\Theta (2^n)$} \\\\\\hline \\text{S. Addition of two $n\\times n$ matrices} & \\text{iv. $\\Theta (\\log n)$} \\\\\\hline \\end{array}$$",
     "options": [
       "$P\\rightarrow (iii) \\quad Q \\rightarrow(iv) \\quad r \\rightarrow(i) \\quad S \\rightarrow(ii)$",
       "$P\\rightarrow (iv) \\quad Q \\rightarrow(iii) \\quad r \\rightarrow(i) \\quad S\\rightarrow(ii)$",
@@ -371,7 +371,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Match the following according to input (from the left column) to the compiler phase (in the right column) that processes it:\n$\\begin{array}{|l|l|}\\hline \\text{P. Syntax tree} & \\text{i. Code generator} \\\\\\hline \\text{Q. Character stream} & \\text{ii. Syntax analyser} \\\\\\hline \\text{R. Intermediate representation} & \\text{iii. Semantic analyser} \\\\\\hline \\text{S. Token stream} & \\text{iv. Lexical analyser} \\\\\\hline \\end{array}$",
+    "text": "Match the following according to input (from the left column) to the compiler phase (in the right column) that processes it:\n$$\\begin{array}{|l|l|}\\hline \\text{P. Syntax tree} & \\text{i. Code generator} \\\\\\hline \\text{Q. Character stream} & \\text{ii. Syntax analyser} \\\\\\hline \\text{R. Intermediate representation} & \\text{iii. Semantic analyser} \\\\\\hline \\text{S. Token stream} & \\text{iv. Lexical analyser} \\\\\\hline \\end{array}$$",
     "options": [
       "$\\text{P-ii; Q-iii; R-iv; S-i}$",
       "$\\text{P-ii; Q-i; R-iii; S-iv}$",
@@ -527,7 +527,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Let $p, q, r$ denote the statements ”It is raining”, “It is cold”, and “It is pleasant”, respectively. Then the statement “It is not raining and it is pleasant, and it is not pleasant only if it is raining and it is cold” is represented by",
+    "text": "Let $p, q, r$ denote the statements ”*It is raining*”, “*It is cold*”, and “*It is pleasant*”*, *respectively. Then the statement “*It is not raining and it is pleasant, and it is not pleasant only if it is raining and it is cold*” is represented by",
     "options": [
       "$(\\neg p \\wedge r) \\wedge (\\neg r \\rightarrow (p \\wedge q))$",
       "$(\\neg p \\wedge r) \\wedge ((p \\wedge q) \\rightarrow \\neg r)$",
@@ -735,7 +735,7 @@
     "session": "Set 2",
     "type": "NAT",
     "marks": 1,
-    "text": "Consider the following tables $T1$ and $T2.$\n\n$\\overset{T1}{\\begin{array}{|c|c|c|} \\hline \\textbf {P} & \\textbf {Q} \\\\\\hline \\text {2} & \\text{2 }\\\\\\hline \\text{3} & \\text{8} \\\\\\hline \\text{7} & \\text{3} \\\\\\hline \\text{5} & \\text{8} \\\\\\hline \\text{6 } &\\text{9} \\\\\\hline \\text{8} & \\text{5} \\\\\\hline \\text{9} & \\text{8} \\\\\\hline \\end{array}} \\qquad \\overset{T2}{\\begin{array}{|c|c|c|} \\hline \\textbf {R} & \\textbf {S} \\\\\\hline \\text {2} & \\text{2 }\\\\\\hline \\text{8} & \\text{3} \\\\\\hline \\text{3} & \\text{2} \\\\\\hline \\text{9} & \\text{7} \\\\\\hline \\text{5 } &\\text{7} \\\\\\hline \\text{7} & \\text{2} \\\\\\hline \\end{array}}$\n\nIn table $T1$ P is the primary key and Q is the foreign key referencing R in table $T2$ with on-delete cascade and on-update cascade. In table $T2,$ R is the primary key and S is the foreign key referencing P in table $T1$ with on-delete set NULL and on-update cascade. In order to delete record $\\langle 3, 8 \\rangle$ from the table $T1,$ the number of additional records that need to be deleted from table $T1$ is _______",
+    "text": "Consider the following tables $T1$ and $T2.$\n\n$$\\overset{T1}{\\begin{array}{|c|c|c|} \\hline \\textbf {P} & \\textbf {Q} \\\\\\hline \\text {2} & \\text{2 }\\\\\\hline \\text{3} & \\text{8} \\\\\\hline \\text{7} & \\text{3} \\\\\\hline \\text{5} & \\text{8} \\\\\\hline \\text{6 } &\\text{9} \\\\\\hline \\text{8} & \\text{5} \\\\\\hline \\text{9} & \\text{8} \\\\\\hline \\end{array}} \\qquad \\overset{T2}{\\begin{array}{|c|c|c|} \\hline \\textbf {R} & \\textbf {S} \\\\\\hline \\text {2} & \\text{2 }\\\\\\hline \\text{8} & \\text{3} \\\\\\hline \\text{3} & \\text{2} \\\\\\hline \\text{9} & \\text{7} \\\\\\hline \\text{5 } &\\text{7} \\\\\\hline \\text{7} & \\text{2} \\\\\\hline \\end{array}}$$\n\nIn table $T1$ **P** is the primary key and **Q** is the foreign key referencing **R** in table $T2$ with on-delete cascade and on-update cascade. In table $T2,$ **R **is the primary key and **S** is the foreign key referencing **P ** in table $T1$ with on-delete set NULL and on-update cascade. In order to delete record $\\langle 3, 8 \\rangle$ from the table $T1,$ the number of additional records that need to be deleted from table $T1$ is _______",
     "options": [],
     "answer": [
       "0"
@@ -962,7 +962,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "Given $f(w, x, y, z) = \\Sigma_m(0,1, 2, 3, 7, 8, 10) + \\Sigma_d(5, 6, 11, 15)$; where $d$ represents the 'don't-care' condition in Karnaugh maps. Which of the following is a minimum product-of-sums (POS) form of $f(w, x, y, z)$?",
+    "text": "Given $f(w, x, y, z) = \\Sigma_m(0,1, 2, 3, 7, 8, 10) + \\Sigma_d(5, 6, 11, 15)$; where $d$ represents the '*don't-care*' condition in Karnaugh maps. Which of the following is a minimum product-of-sums (POS) form of $f(w, x, y, z)$?",
     "options": [
       "$f=(\\bar{w}+\\bar{z}) (\\bar{x}+z)$",
       "$f=(\\bar{w}+z) (x+z)$",
@@ -1014,7 +1014,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the recurrence function\n\n$T(n) = \\begin{cases} 2T(\\sqrt{n})+1, & n>2 \\\\ 2, & 0 < n \\leq 2 \\end{cases}$\n\nThen $T(n)$ in terms of $\\Theta$ notation is",
+    "text": "Consider the recurrence function\n\n$$T(n) = \\begin{cases} 2T(\\sqrt{n})+1, & n>2 \\\\ 2, & 0 < n \\leq 2 \\end{cases}$$\n\nThen $T(n)$ in terms of $\\Theta$ notation is",
     "options": [
       "$\\Theta(\\log \\log n)$",
       "$\\Theta( \\log n)$",
@@ -1092,7 +1092,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "A system shares $9$ tape drives. The current allocation and maximum requirement of tape drives for that processes are shown below:\n\n$\\begin{array}{|c|c|} \\hline \\textbf{Process} & \\textbf{Current Allocation} & \\textbf{Maximum Requirement} \\\\\\hline \\text{P1} & 3 & 7 \\\\\\hline \\text{P2} & 1 & 6 \\\\\\hline \\text{P3} & 3 & 5 \\\\\\hline \\end{array}$\n\nWhich of the following best describes current state of the system?",
+    "text": "A system shares $9$ tape drives. The current allocation and maximum requirement of tape drives for that processes are shown below:\n\n$$\\begin{array}{|c|c|} \\hline \\textbf{Process} & \\textbf{Current Allocation} & \\textbf{Maximum Requirement} \\\\\\hline \\text{P1} & 3 & 7 \\\\\\hline \\text{P2} & 1 & 6 \\\\\\hline \\text{P3} & 3 & 5 \\\\\\hline \\end{array}$$\n\nWhich of the following best describes current state of the system?",
     "options": [
       "Safe, Deadlocked",
       "Safe, Not Deadlocked",
@@ -1248,7 +1248,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "Let $\\delta$ denote the transition function and $\\widehat{\\delta}$ denote the extended transition function of the $\\epsilon$-NFA whose transition table is given below:\n$\\begin{array}{|c|c|c|c|}\\hline \\delta & \\text{$\\epsilon$} & \\text{$a$} & \\text{$b$} \\\\\\hline \\llap{$\\to$}{ q_0} & \\text{$\\{q_2\\}$} & \\text{$\\{q_1\\}$} & \\text{$\\{q_0\\}$} \\\\\\hline \\text{$q_1$} & \\text{$\\{q_2\\}$} & \\text{$\\{q_2\\}$} & \\text{$\\{q_3\\}$} \\\\\\hline \\text{$q_2$} & \\text{$\\{q_0\\}$} & \\text{$\\emptyset$} & \\text{$\\emptyset$} \\\\\\hline \\quad\\text{$q_3$}\\quad & \\text{$\\emptyset$} & \\text{$\\emptyset$} & \\text{$\\{q_2\\}$} \\\\\\hline \\end{array}$\nThen $\\widehat{\\delta}(q_2, aba)$ is",
+    "text": "Let $\\delta$ denote the transition function and $\\widehat{\\delta}$ denote the extended transition function of the $\\epsilon$-NFA whose transition table is given below:\n$$\\begin{array}{|c|c|c|c|}\\hline \\delta & \\text{$\\epsilon$} & \\text{$a$} & \\text{$b$} \\\\\\hline \\llap{$\\to$}{ q_0} & \\text{$\\{q_2\\}$} & \\text{$\\{q_1\\}$} & \\text{$\\{q_0\\}$} \\\\\\hline \\text{$q_1$} & \\text{$\\{q_2\\}$} & \\text{$\\{q_2\\}$} & \\text{$\\{q_3\\}$} \\\\\\hline \\text{$q_2$} & \\text{$\\{q_0\\}$} & \\text{$\\emptyset$} & \\text{$\\emptyset$} \\\\\\hline \\quad\\text{$q_3$}\\quad & \\text{$\\emptyset$} & \\text{$\\emptyset$} & \\text{$\\{q_2\\}$} \\\\\\hline \\end{array}$$\nThen $\\widehat{\\delta}(q_2, aba)$ is",
     "options": [
       "$\\emptyset$",
       "$\\{q_0, q_1, q_3\\}$",
@@ -1402,7 +1402,7 @@
     "session": "Set 2",
     "type": "NAT",
     "marks": 2,
-    "text": "The read access times and the hit ratios for different caches in a memory hierarchy are as given below: $\\begin{array}{|l|c|c|} \\hline \\text {Cache} & \\text{Read access time (in nanoseconds)}& \\text{Hit ratio} \\\\\\hline \\text{I-cache} & \\text{2} & \\text{0.8} \\\\\\hline \\text{D-cache} & \\text{2} & \\text{0.9}\\\\\\hline \\text{L2-cache} & \\text{8} & \\text{0.9} \\\\\\hline \\end{array}$ The read access time of main memory in $90\\;\\text{nanoseconds}$. Assume that the caches use the referred-word-first read policy and the write-back policy. Assume that all the caches are direct mapped caches. Assume that the dirty bit is always $0$ for all the blocks in the caches. In execution of a program, $60\\%$ of memory reads are for instruction fetch and $40\\%$ are for memory operand fetch. The average read access time in nanoseconds (up to $2$ decimal places) is _________",
+    "text": "The read access times and the hit ratios for different caches in a memory hierarchy are as given below: $$\\begin{array}{|l|c|c|} \\hline \\text {Cache} & \\text{Read access time (in nanoseconds)}& \\text{Hit ratio} \\\\\\hline \\text{I-cache} & \\text{2} & \\text{0.8} \\\\\\hline \\text{D-cache} & \\text{2} & \\text{0.9}\\\\\\hline \\text{L2-cache} & \\text{8} & \\text{0.9} \\\\\\hline \\end{array}$$ The read access time of main memory in $90\\;\\text{nanoseconds}$. Assume that the caches use the referred-word-first read policy and the write-back policy. Assume that all the caches are direct mapped caches. Assume that the dirty bit is always $0$ for all the blocks in the caches. In execution of a program, $60\\%$ of memory reads are for instruction fetch and $40\\%$ are for memory operand fetch. The average read access time in nanoseconds (up to $2$ decimal places) is _________",
     "options": [],
     "answer": [
       "4.7"
@@ -1427,7 +1427,7 @@
     "session": "Set 2",
     "type": "NAT",
     "marks": 2,
-    "text": "Consider the following database table named $\\text{top\\_scorer}$.\n\n$\\overset{\\text{top\\_scorer}}{\\begin{array}{|c|c|c|}\\hline\\\\ \\textbf{player}& \\textbf{country}& \\textbf{goals} \\\\\\hline \\text{Klose}& \\text{Germany}& 16\\\\ \\hline \\text{Ronaldo}& \\text{Brazil}& 15 \\\\ \\hline \\text{G Muller}& \\text{Germany}& 14 \\\\\\hline \\text{Fontaine}& \\text{France}& 13 \\\\\\hline \\text{Pele}& \\text{Brazil}& 12 \\\\\\hline \\text{Klinsmann}& \\text{Germany}& 11 \\\\\\hline \\text{Kocsis}& \\text{Hungary}& 11 \\\\\\hline \\text{Batistuta}& \\text{Argentina}&10 \\\\\\hline \\text{Cubillas}& \\text{Peru}&10 \\\\\\hline \\text{Lato}& \\text{Poland}& 10 \\\\\\hline \\text{Lineker}& \\text{England}& 10 \\\\\\hline \\text{T Muller}& \\text{Germany}& 10 \\\\\\hline \\text{Rahn}& \\text{Germany}& 10 \\\\\\hline \\end{array}}$\n\nConsider the following SQL query:\n\n```sql\nSELECT ta.player FROM top_scorer AS ta\nWHERE ta.goals >ALL (SELECT tb.goals\n    FROM top_scorer AS tb\n    WHERE tb.country = 'Spain')\nAND ta.goals > ANY (SELECT tc.goals\n    FROM top_scorer AS tc\n    WHERE tc.country='Germany')\n```\n\nThe number of tuples returned by the above SQL query is ______",
+    "text": "Consider the following database table named $\\text{top\\_scorer}$.\n\n$$\\overset{\\text{top\\_scorer}}{\\begin{array}{|c|c|c|}\\hline\\\\ \\textbf{player}& \\textbf{country}& \\textbf{goals} \\\\\\hline \\text{Klose}& \\text{Germany}& 16\\\\ \\hline \\text{Ronaldo}& \\text{Brazil}& 15 \\\\ \\hline \\text{G Muller}& \\text{Germany}& 14 \\\\\\hline \\text{Fontaine}& \\text{France}& 13 \\\\\\hline \\text{Pele}& \\text{Brazil}& 12 \\\\\\hline \\text{Klinsmann}& \\text{Germany}& 11 \\\\\\hline \\text{Kocsis}& \\text{Hungary}& 11 \\\\\\hline \\text{Batistuta}& \\text{Argentina}&10 \\\\\\hline \\text{Cubillas}& \\text{Peru}&10 \\\\\\hline \\text{Lato}& \\text{Poland}& 10 \\\\\\hline \\text{Lineker}& \\text{England}& 10 \\\\\\hline \\text{T Muller}& \\text{Germany}& 10 \\\\\\hline \\text{Rahn}& \\text{Germany}& 10 \\\\\\hline \\end{array}}$$\n\nConsider the following SQL query:\n\n```sql\nSELECT ta.player FROM top_scorer AS ta\nWHERE ta.goals >ALL (SELECT tb.goals\n    FROM top_scorer AS tb\n    WHERE tb.country = 'Spain')\nAND ta.goals > ANY (SELECT tc.goals\n    FROM top_scorer AS tc\n    WHERE tc.country='Germany')\n```\n\nThe number of tuples returned by the above SQL query is ______",
     "options": [],
     "answer": [
       "7"
@@ -1527,7 +1527,7 @@
     "session": "Set 2",
     "type": "NAT",
     "marks": 2,
-    "text": "A message is made up entirely of characters from the set $X=\\{P, Q, R, S, T\\}$. The table of probabilities for each of the characters is shown below:$\\begin{array}{|c|c|}\\hline \\textbf{Character} & \\textbf{Probability } \\\\\\hline \\text{$P$} & \\text{$0.22$} \\\\ \\text{$Q$} & \\text{$0.34$} \\\\ \\text{$R$} & \\text{$0.17$} \\\\ \\text{$S$} & \\text{$0.19$} \\\\ \\text{$T$} & \\text{$0.08$} \\\\ \\hline\\text{Total} & \\text{$1.00$} \\\\\\hline \\end{array}$If a message of $100$ characters over $X$ is encoded using Huffman coding, then the expected length of the encoded message in bits is ______.",
+    "text": "A message is made up entirely of characters from the set $X=\\{P, Q, R, S, T\\}$. The table of probabilities for each of the characters is shown below:$$\\begin{array}{|c|c|}\\hline \\textbf{Character} & \\textbf{Probability } \\\\\\hline \\text{$P$} & \\text{$0.22$} \\\\ \\text{$Q$} & \\text{$0.34$} \\\\ \\text{$R$} & \\text{$0.17$} \\\\ \\text{$S$} & \\text{$0.19$} \\\\ \\text{$T$} & \\text{$0.08$} \\\\ \\hline\\text{Total} & \\text{$1.00$} \\\\\\hline \\end{array}$$If a message of $100$ characters over $X$ is encoded using Huffman coding, then the expected length of the encoded message in bits is ______.",
     "options": [],
     "answer": [
       "225"
@@ -1552,7 +1552,7 @@
     "session": "Set 2",
     "type": "NAT",
     "marks": 2,
-    "text": "Consider the set of process with arrival time (in milliseonds), CPU burst time (in millisecods) and priority ($0$ is the highest priority) shown below. None of the process have I/O burst time$\\small \\begin{array}{|c|c|c|c|} \\hline \\textbf{Process} & \\textbf{Arrival Time} & \\textbf{Burst Time} & \\textbf{Priority} \\\\\\hline \\text{$P_1$} & 0 & 11 & 2 \\\\\\hline \\text{$P_2$} & 5 & 28 & 0 \\\\\\hline \\text{$P_3$} & 12 & 2 & 3 \\\\\\hline \\text{$P_4$} & 2 & 10 & 1\\\\\\hline \\text{$P_5$} & 9 & 16 & 4 \\\\\\hline \\end{array}$The average waiting time (in milli seconds) of all the process using premtive priority scheduling algorithm is ______",
+    "text": "Consider the set of process with arrival time (in milliseonds), CPU burst time (in millisecods) and priority ($0$ is the highest priority) shown below. None of the process have I/O burst time$$\\small \\begin{array}{|c|c|c|c|} \\hline \\textbf{Process} & \\textbf{Arrival Time} & \\textbf{Burst Time} & \\textbf{Priority} \\\\\\hline \\text{$P_1$} & 0 & 11 & 2 \\\\\\hline \\text{$P_2$} & 5 & 28 & 0 \\\\\\hline \\text{$P_3$} & 12 & 2 & 3 \\\\\\hline \\text{$P_4$} & 2 & 10 & 1\\\\\\hline \\text{$P_5$} & 9 & 16 & 4 \\\\\\hline \\end{array}$$The average waiting time (in milli seconds) of all the process using premtive priority scheduling algorithm is ______",
     "options": [],
     "answer": [
       "29"

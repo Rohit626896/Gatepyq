@@ -33,7 +33,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "For positive non-zero real variables $x$ and $y$, if\n$\\ln \\left(\\frac{x+y}{2}\\right)=\\frac{1}{2}[\\ln (x)+\\ln (y)]$\nthen, the value of $\\frac{x}{y}+\\frac{y}{x}$ is",
+    "text": "For positive non-zero real variables $x$ and $y$, if\n$$\\ln \\left(\\frac{x+y}{2}\\right)=\\frac{1}{2}[\\ln (x)+\\ln (y)]$$\nthen, the value of $\\frac{x}{y}+\\frac{y}{x}$ is",
     "options": [
       "$1$",
       "$1 / 2$",
@@ -85,7 +85,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Two wizards try to create a spell using all the four elements, water, air, fire, and earth. For this, they decide to mix all these elements in all possible orders. They also decide to work independently. After trying all possible combination of elements, they conclude that the spell does not work.\n\nHow many attempts does each wizard make before coming to this conclusion, independently?",
+    "text": "Two wizards try to create a spell using all the four elements, *water, air, fire*, and *earth*. For this, they decide to mix all these elements in all possible orders. They also decide to work independently. After trying all possible combination of elements, they conclude that the spell does not work.\n\nHow many attempts does each wizard make before coming to this conclusion, independently?",
     "options": [
       "$24$",
       "$48$",
@@ -267,7 +267,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Consider a computer with a $4 \\mathrm{MHz}$ processor. Its $\\text{DMA}$ controller can transfer $8$ bytes in $1$ cycle from a device to main memory through cycle stealing at regular intervals. Which one of the following is the data transfer rate (in bits per second) of the $\\text{DMA}$ controller if $1 \\%$ of the processor cycles are used for $\\text{DMA}$?",
+    "text": "Consider a computer with a $4 \\mathrm{MHz}$ processor. Its $\\text{DMA}$ controller can transfer $8$ bytes in $1$ cycle from a device to main memory through cycle stealing at regular intervals. Which one of the following is the data transfer rate *(in bits per second)* of the $\\text{DMA}$ controller if $1 \\%$ of the processor cycles are used for $\\text{DMA}$?",
     "options": [
       "$2,56,000$",
       "$3,200$",
@@ -293,7 +293,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Let $p$ and $q$ be the following propositions:\n\n$p$ : Fail grade can be given.\n$q$ : Student scores more than $50 \\%$ marks.\n\nConsider the statement: \"Fail grade cannot be given when student scores more than $50 \\%$ marks.\"\n\nWhich one of the following is the CORRECT representation of the above statement in propositional logic?",
+    "text": "Let $p$ and $q$ be the following propositions:\n\n$p$ : Fail grade can be given.\n$q$ : Student scores more than $50 \\%$ marks.\n\nConsider the statement: \"*Fail grade cannot be given when student scores more than $50 \\%$ marks.*\"\n\nWhich one of the following is the CORRECT representation of the above statement in propositional logic?",
     "options": [
       "$q \\rightarrow \\neg p$",
       "$q \\rightarrow p$",
@@ -319,7 +319,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Consider the following $\\text{C}$ program. Assume parameters to a function are evaluated from right to left.\n\n```c\n#include <stdio.h>\n \nint g(int p) { printf(\"%d\", p); return p; }\nint h(int q) { printf(\"%d\", q); return q; }\n \nvoid f(int x, int y) {\n    g(x);\n    h(y);\n}\n \nint main() {\n    f(g(10), h(20));\n}\n```\n\nWhich one of the following options is the CORRECT output of the above $\\text{C}$ program?",
+    "text": "Consider the following $\\text{C}$ program. Assume parameters to a function are evaluated from* right to left.*\n\n```c\n#include <stdio.h>\n \nint g(int p) { printf(\"%d\", p); return p; }\nint h(int q) { printf(\"%d\", q); return q; }\n \nvoid f(int x, int y) {\n    g(x);\n    h(y);\n}\n \nint main() {\n    f(g(10), h(20));\n}\n```\n\nWhich one of the following options is the CORRECT output of the above $\\text{C}$ program?",
     "options": [
       "$20101020$",
       "$10202010$",
@@ -345,7 +345,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "The format of a single-precision floating-point number as per the $\\text{IEEE 754}$ standard is:$\\begin{array}{|l|l|l|}\\hline \\textbf{Sign} & \\textbf{Exponent} & \\textbf{Mantissa} \\\\\\hline \\text{(1 bit)} & \\text{(8 bits)} & \\text{(23 bits)} \\\\\\hline \\end{array}$\n\nChoose the largest floating-point number among the following options.",
+    "text": "The format of a single-precision floating-point number as per the $\\text{IEEE 754}$ standard is:$$\\begin{array}{|l|l|l|}\\hline \\textbf{Sign} & \\textbf{Exponent} & \\textbf{Mantissa} \\\\\\hline \\text{(1 bit)} & \\text{(8 bits)} & \\text{(23 bits)} \\\\\\hline \\end{array}$$\n\nChoose the largest floating-point number among the following options.",
     "options": [
       "$\\begin{array}{|l|l|l|}\\hline \\textbf{Sign} & \\textbf{Exponent} & \\textbf{Mantissa} \\\\\\hline \\text{0} & \\text{01111111} & \\text{11111111111111111111111} \\\\\\hline \\end{array}$",
       "$\\begin{array}{|l|l|l|}\\hline \\textbf{Sign} & \\textbf{Exponent} & \\textbf{Mantissa} \\\\\\hline \\text{0} & \\text{11111110} & \\text{11111111111111111111111} \\\\\\hline \\end{array}$",
@@ -371,7 +371,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Let $\\text{T(n)}$ be the recurrence relation defined as follows:\n\n$\\begin{array}{l} T(0)=1, \\\\ T(1)=2, \\text { and } \\\\ T(n)=5 T(n-1)-6 T(n-2) \\text { for } n \\geq 2 \\end{array}$\n\nWhich one of the following statements is TRUE?",
+    "text": "Let $\\text{T(n)}$ be the recurrence relation defined as follows:\n\n$$\\begin{array}{l} T(0)=1, \\\\ T(1)=2, \\text { and } \\\\ T(n)=5 T(n-1)-6 T(n-2) \\text { for } n \\geq 2 \\end{array}$$\n\nWhich one of the following statements is TRUE?",
     "options": [
       "$T(n)=\\Theta\\left(2^{n}\\right)$",
       "$T(n)=\\Theta\\left(n 2^{n}\\right)$",
@@ -397,7 +397,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Let $f(x)$ be a continuous function from $\\mathbb{R}$ to $\\mathbb{R}$ such that\n\n$f(x)=1-f(2-x)$\nWhich one of the following options is the CORRECT value of $\\int_{0}^{2} f(x) d x$ ?",
+    "text": "Let $f(x)$ be a continuous function from $\\mathbb{R}$ to $\\mathbb{R}$ such that\n\n$$f(x)=1-f(2-x)$$\nWhich one of the following options is the CORRECT value of $\\int_{0}^{2} f(x) d x$ ?",
     "options": [
       "$0$",
       "$1$",
@@ -423,7 +423,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Let $\\text{A}$ be the adjacency matrix of a simple undirected graph $\\text{G}$. Suppose $\\text{A}$ is its own inverse. Which one of the following statements is always TRUE?",
+    "text": "Let $\\text{A}$ be the adjacency matrix of a simple undirected graph $\\text{G}$. Suppose $\\text{A}$ is its own inverse. Which one of the following statements is *always *TRUE?",
     "options": [
       "$\\text{G}$ is a cycle",
       "$\\text{G}$ is a perfect matching",
@@ -527,7 +527,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Consider the following two sets:\n\n$\\begin{array}{|ll|ll|}\\hline & \\textbf{Set X} & & \\textbf{Set Y} \\\\\\hline \\text{ P.} & \\text{Lexical Analyzer } & \\text{1.}& \\text{Abstract Syntax Tree} \\\\\\hline \\text{ Q.}& \\text{Syntax Analyzer} & \\text{2.} & \\text{Token} \\\\\\hline \\text{ R.} & \\text{Intermediate Code Generator} &\\text{3.} & \\text{Parse Tree} \\\\\\hline \\text{ S.} & \\text{Code Optimizer} &\\text{4.} & \\text{Constant Folding} \\\\\\hline \\end{array}$\nWhich one of the following options is the CORRECT match from Set $\\boldsymbol{X}$ to Set $\\boldsymbol{Y}$?",
+    "text": "Consider the following two sets:\n\n$$\\begin{array}{|ll|ll|}\\hline & \\textbf{Set X} & & \\textbf{Set Y} \\\\\\hline \\text{ P.} & \\text{Lexical Analyzer } & \\text{1.}& \\text{Abstract Syntax Tree} \\\\\\hline \\text{ Q.}& \\text{Syntax Analyzer} & \\text{2.} & \\text{Token} \\\\\\hline \\text{ R.} & \\text{Intermediate Code Generator} &\\text{3.} & \\text{Parse Tree} \\\\\\hline \\text{ S.} & \\text{Code Optimizer} &\\text{4.} & \\text{Constant Folding} \\\\\\hline \\end{array}$$\nWhich one of the following options is the CORRECT match from ***Set $\\boldsymbol{X}$ to Set $\\boldsymbol{Y}$***?",
     "options": [
       "$\\mathrm{P}-4 ; \\mathrm{Q}-1 ; \\mathrm{R}-3 ; \\mathrm{S}-2$",
       "$\\mathrm{P}-2 ; \\mathrm{Q}-3 ; \\mathrm{R}-1 ; \\mathrm{S}-4$",
@@ -633,7 +633,7 @@
     "session": "Set 2",
     "type": "MSQ",
     "marks": 1,
-    "text": "Consider a process $\\text{P}$ running on a $\\text{CPU}$. Which one or more of the following events will always trigger a context switch by the $\\text{OS}$ that results in process $\\mathrm{P}$ moving to a non-running state (e.g., ready, blocked)?",
+    "text": "Consider a process $\\text{P}$ running on a $\\text{CPU}$. Which one or more of the following events will *always *trigger a context switch by the $\\text{OS}$ that results in process $\\mathrm{P}$ moving to a non-running state (e.g., ready, blocked)?",
     "options": [
       "$\\text{P}$ makes a blocking system call to read a block of data from the disk",
       "$\\text{P}$ tries to access a page that is in the swap space, triggering a page fault",
@@ -717,9 +717,9 @@
     "marks": 1,
     "text": "Which of the following statements about $\\text{IPv4}$ fragmentation is/are TRUE?",
     "options": [
-      "The fragmentation of an $\\text{IP}$ datagram is performed only at the source of the datagram",
+      "The fragmentation of an $\\text{IP}$ datagram is performed *only *at the source of the datagram",
       "The fragmentation of an $\\text{IP}$ datagram is performed at any $\\text{IP}$ router which finds that the size of the datagram to be transmitted exceeds the $\\text{MTU}$",
-      "The reassembly of fragments is performed only at the destination of the datagram",
+      "The reassembly of fragments is performed *only *at the destination of the datagram",
       "The reassembly of fragments is performed at all intermediate routers along the path from the source to the destination"
     ],
     "answer": [
@@ -796,7 +796,7 @@
     "session": "Set 2",
     "type": "MSQ",
     "marks": 1,
-    "text": "An instruction format has the following structure:\n\nInstruction Number: Opcode destination reg, source reg-$1$, source reg-$2$\n\nConsider the following sequence of instructions to be executed in a pipelined processor:\n\n$\\text{I 1: DIV R3, R1, R2}$\n\n$\\text{I 2: SUB R5, R3, R4}$\n\n$\\text{I 3: ADD R3, R5, R6}$\n\n$\\text{I 4: MUL R7, R3, R8}$\n\nWhich of the following statements is/are TRUE?",
+    "text": "An instruction format has the following structure:\n\nInstruction Number: *Opcode destination reg, source reg-$1$, source reg-$2$*\n\nConsider the following sequence of instructions to be executed in a pipelined processor:\n\n$\\text{I 1: DIV R3, R1, R2}$\n\n$\\text{I 2: SUB R5, R3, R4}$\n\n$\\text{I 3: ADD R3, R5, R6}$\n\n$\\text{I 4: MUL R7, R3, R8}$\n\nWhich of the following statements is/are TRUE?",
     "options": [
       "There is a RAW dependency on $\\text{R 3}$ between $\\text{I 1}$ and $\\text{I 2}$",
       "There is a WAR dependency on $\\text{R 3}$ between $\\text{I 1}$ and $\\text{I 3}$",
@@ -822,7 +822,7 @@
     "session": "Set 2",
     "type": "MSQ",
     "marks": 1,
-    "text": "Which of the following fields of an $\\text{IP}$ header is/are always modified by any router before it forwards the $\\text{IP}$ packet?",
+    "text": "Which of the following fields of an $\\text{IP}$ header is/are *always *modified by any router before it forwards the $\\text{IP}$ packet?",
     "options": [
       "Source $\\text{IP}$ Address",
       "Protocol",
@@ -851,10 +851,10 @@
     "marks": 1,
     "text": "Consider the following $\\mathrm{C}$ function definition.\n\n```c\nint fX(char *a) {\n \nchar *b =  a;\n \nwhile (*b)\n \n    b++;\n \nreturn b - a; }\n```\n\nWhich of the following statements is/are TRUE?",
     "options": [
-      "The function call fX(\"abcd\") will always return a value",
-      "Assuming a character array c is declared as char c[]= \"abcd\" in main (), the function call fX(c) will always return a value",
+      "The function call <code>fX(\"abcd\")</code> will always return a value",
+      "Assuming a character array <code>c</code> is declared as <code>char c[]= \"abcd\"</code> in <code>main ()</code>, the function call <code>fX(c)</code> will always return a value",
       "The code of the function will not compile",
-      "Assuming a character pointer c is declared as char *c=\"abcd\" in main (), the function call fX(c) will always return a value"
+      "Assuming a character pointer c is declared as <code>char *c=\"abcd\"</code> in <code>main (),</code> the function call <code>fX(c) </code>will always return a value"
     ],
     "answer": [
       "0",
@@ -877,7 +877,7 @@
     "session": "Set 2",
     "type": "NAT",
     "marks": 1,
-    "text": "Let $\\text{P}$ be the partial order defined on the set $\\{1,2,3,4\\}$ as follows $P=\\{(x, x) \\mid x \\in\\{1,2,3,4\\}\\} \\cup\\{(1,2),(3,2),(3,4)\\}$ The number of total orders on $\\{1,2,3,4\\}$ that contain $\\text{P}$ is __________.",
+    "text": "Let $\\text{P}$ be the partial order defined on the set $\\{1,2,3,4\\}$ as follows $$P=\\{(x, x) \\mid x \\in\\{1,2,3,4\\}\\} \\cup\\{(1,2),(3,2),(3,4)\\}$$ The number of total orders on $\\{1,2,3,4\\}$ that contain $\\text{P}$ is __________.",
     "options": [],
     "answer": [
       "5"
@@ -1031,7 +1031,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following context-free grammar where the start symbol is $\\text{S}$ and the set of terminals is $\\{a, b, c, d\\}$.\n$\\begin{array}{l} S \\rightarrow A a A b \\mid B b B a \\\\ A \\rightarrow c S \\mid \\epsilon \\\\ B \\rightarrow d S \\mid \\epsilon \\end{array}$\nThe following is a partially-filled $\\text{LL}(1)$ parsing table.\n\n$\\begin{array}{|c|c|c|c|c|c|c|}\\hline &a&b&c&d&\\$ \\\\ \\hline S &S\\rightarrow AaAb &S\\rightarrow BbBa &\\text{(1)} & \\text{(2)} & \\\\ \\hline A & A \\rightarrow \\varepsilon &\\text{(3)} & A\\rightarrow cS& & \\\\ \\hline B & \\text{(4)} &{B \\rightarrow \\varepsilon} & &B\\rightarrow dS& \\\\ \\hline \\end{array}$\n\nWhich one of the following options represents the CORRECT combination for the numbered cells in the parsing table?\n\nNote: In the options, \"blank\" denotes that the corresponding cell is empty.",
+    "text": "Consider the following context-free grammar where the start symbol is $\\text{S}$ and the set of terminals is $\\{a, b, c, d\\}$.\n$$\\begin{array}{l} S \\rightarrow A a A b \\mid B b B a \\\\ A \\rightarrow c S \\mid \\epsilon \\\\ B \\rightarrow d S \\mid \\epsilon \\end{array}$$\nThe following is a partially-filled $\\text{LL}(1)$ parsing table.\n\n$\\begin{array}{|c|c|c|c|c|c|c|}\\hline &a&b&c&d&\\$ \\\\ \\hline S &S\\rightarrow AaAb &S\\rightarrow BbBa &\\text{(1)} & \\text{(2)} & \\\\ \\hline A & A \\rightarrow \\varepsilon &\\text{(3)} & A\\rightarrow cS& & \\\\ \\hline B & \\text{(4)} &{B \\rightarrow \\varepsilon} & &B\\rightarrow dS& \\\\ \\hline \\end{array}$\n\nWhich one of the following options represents the CORRECT combination for the numbered cells in the parsing table?\n\n*Note: In the options, \"blank\" denotes that the corresponding cell is empty.*",
     "options": [
       "$(1)$ $S \\rightarrow A a A b$ $(2)$ $S \\rightarrow B b B a$ $(3)$ $A \\rightarrow \\epsilon$ $(4)$ $B \\rightarrow \\epsilon$",
       "$(1)$ $S \\rightarrow B b B a$ $(2)$ $S \\rightarrow A a A b$ $(3)$ $A \\rightarrow \\epsilon$ $(4)$ $B \\rightarrow \\epsilon$",
@@ -1083,7 +1083,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider an array $\\mathrm{X}$ that contains $\\mathrm{n}$ positive integers. A subarray of $\\mathrm{X}$ is defined to be a sequence of array locations with consecutive indices.\n\nThe $\\mathrm{C}$ code snippet given below has been written to compute the length of the longest subarray of $\\mathrm{X}$ that contains at most two distinct integers. The code has two missing expressions labelled $\\text{(P)}$ and $\\text{(Q)}$.\n\n```c\nint first=0, second=0, len1=0, len2=0, maxlen=0;\nfor (int i=0; i < n; i++) {\n    if (X[i] == first) {\n        len2++; len1++;\n    } else if (X[i] == second) {\n        len2++;\n        len1 = (P); \n \n        second = first;\n    } else {\n        len2 = (Q);\n        \n        len1 = 1; second = first;\n    }\n    if (len2 > maxlen) {\n        maxlen = len2;\n    }\n    first = X[i];\n}\n```\n\nWhich one of the following options gives the CORRECT missing expressions?\n\n(Hint: At the end of the $i$-th iteration, the value of $len 1$ is the length of the longest subarray ending with $\\mathrm{X}[i]$ that contains all equal values, and $len 2$ is the length of the longest subarray ending with $\\mathrm{X}[i]$ that contains at most two distinct values.)",
+    "text": "Consider an array $\\mathrm{X}$ that contains $\\mathrm{n}$ positive integers. A subarray of $\\mathrm{X}$ is defined to be a sequence of array locations with consecutive indices.\n\nThe $\\mathrm{C}$ code snippet given below has been written to compute the length of the longest subarray of $\\mathrm{X}$ that contains at most two distinct integers. The code has two missing expressions labelled $\\text{(P)}$ and $\\text{(Q)}$.\n\n```c\nint first=0, second=0, len1=0, len2=0, maxlen=0;\nfor (int i=0; i < n; i++) {\n    if (X[i] == first) {\n        len2++; len1++;\n    } else if (X[i] == second) {\n        len2++;\n        len1 = (P); \n \n        second = first;\n    } else {\n        len2 = (Q);\n        \n        len1 = 1; second = first;\n    }\n    if (len2 > maxlen) {\n        maxlen = len2;\n    }\n    first = X[i];\n}\n```\n\nWhich one of the following options gives the CORRECT missing expressions?\n\n(**Hint:** At the end of the $i$-th iteration, the value of $len 1$ is the length of the longest subarray ending with $\\mathrm{X}[i]$ that contains all equal values, and $len 2$ is the length of the longest subarray ending with $\\mathrm{X}[i]$ that contains at most two distinct values.)",
     "options": [
       "$\\text{(P) } \\text{len} 1+1$ $\\text{(Q) } \\text{len} 2+1$",
       "$\\text {(P) } 1$ $\\text{(Q) } \\text{len} 1+1$",
@@ -1109,7 +1109,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following expression: $x[i]=(p+r) *-s[i]+u / w$. The following sequence shows the list of triples representing the given expression, with entries missing for triples $(1), (3)$, and $(6)$.\n\n$\\begin{array}{|c|c|c|c|} \\hline(0) & + & p & r \\\\ \\hline(1) & & & \\\\ \\hline(2) & \\text{uminus} & (1) & \\\\ \\hline(3) & & & \\\\ \\hline(4) & / & u & w \\\\ \\hline(5) & + & (3) & (4) \\\\ \\hline(6) & & & \\\\ \\hline(7) & = & (6) & (5) \\\\ \\hline \\end{array}$\nWhich one of the following options fills in the missing entries CORRECTLY?",
+    "text": "Consider the following expression: $x[i]=(p+r) *-s[i]+u / w$. The following sequence shows the list of triples representing the given expression, with entries missing for triples $(1), (3)$, and $(6)$.\n\n$$\\begin{array}{|c|c|c|c|} \\hline(0) & + & p & r \\\\ \\hline(1) & & & \\\\ \\hline(2) & \\text{uminus} & (1) & \\\\ \\hline(3) & & & \\\\ \\hline(4) & / & u & w \\\\ \\hline(5) & + & (3) & (4) \\\\ \\hline(6) & & & \\\\ \\hline(7) & = & (6) & (5) \\\\ \\hline \\end{array}$$\nWhich one of the following options fills in the missing entries CORRECTLY?",
     "options": [
       "$(1)$ $\\text{=}$$\\text{[ ] s } i \\quad(3)$ $\\text{*}$ $(0)(2)$ $\\quad(6)$$\\text{[ ]=}$ $\\textit{x }i$",
       "$(1)$ $\\text{[ ]}$$=\\text{s } i \\quad(3)-(0)(2) \\quad(6) =$$\\text{[ ]}$ $\\textit{x }(5)$",
@@ -1241,7 +1241,7 @@
     "session": "Set 2",
     "type": "MSQ",
     "marks": 2,
-    "text": "Let $\\mathrm{S} 1$ and $\\mathrm{S} 2$ be two stacks. $\\mathrm{S} 1$ has capacity of $4$ elements. $\\mathrm{S} 2$ has capacity of $2$ elements. $\\text{S1}$ already has $4$ elements: $100,200,300$, and $400$, whereas $\\text{S2}$ is empty, as shown below.$\\underset{\\Large{\\text{Stack S1}}}{\\begin{array}{|l|} \\hline 400\\text{(Top)} \\\\\\hline 300 \\\\\\hline 200 \\\\\\hline 100 \\\\\\hline \\end{array}}\\quad \\qquad \\underset{\\Large{\\text{Stack S2}}}{\\begin{array}{|l|} \\hline &&& \\\\\\hline &&& \\\\\\hline \\end{array}}$\n\nOnly the following three operations are available:\n\n•. PushToS2: Pop the top element from S1 and push it on S2.\n•. PushToS1: Pop the top element from S2 and push it on S1.\n•. GenerateOutput: Pop the top element from S1 and output it to the user.\n\nNote that the pop operation is not allowed on an empty stack and the push operation is not allowed on a full stack.\n\nWhich of the following output sequences can be generated by using the above operations?",
+    "text": "Let $\\mathrm{S} 1$ and $\\mathrm{S} 2$ be two stacks. $\\mathrm{S} 1$ has capacity of $4$ elements. $\\mathrm{S} 2$ has capacity of $2$ elements. $\\text{S1}$ already has $4$ elements: $100,200,300$, and $400$, whereas $\\text{S2}$ is empty, as shown below.$$\\underset{\\Large{\\text{Stack S1}}}{\\begin{array}{|l|} \\hline 400\\text{(Top)} \\\\\\hline 300 \\\\\\hline 200 \\\\\\hline 100 \\\\\\hline \\end{array}}\\quad \\qquad \\underset{\\Large{\\text{Stack S2}}}{\\begin{array}{|l|} \\hline &&& \\\\\\hline &&& \\\\\\hline \\end{array}}$$\n\nOnly the following three operations are available:\n\n•. PushToS2: Pop the top element from S1 and push it on S2.\n•. PushToS1: Pop the top element from S2 and push it on S1.\n•. GenerateOutput: Pop the top element from S1 and output it to the user.\n\nNote that the pop operation is not allowed on an empty stack and the push operation is not allowed on a full stack.\n\nWhich of the following output sequences can be generated by using the above operations?",
     "options": [
       "$100,200,400,300$",
       "$200,300,400,100$",
@@ -1269,7 +1269,7 @@
     "session": "Set 2",
     "type": "MSQ",
     "marks": 2,
-    "text": "Which of the following is/are EQUAL to $224$ in radix - $5$ (i.e., base - $5$) notation?",
+    "text": "Which of the following is/are EQUAL to $224$ in radix - $5$ (*i.e*., base - $5$) notation?",
     "options": [
       "$64$ in radix -10",
       "$100$ in radix -8",
@@ -1297,7 +1297,7 @@
     "session": "Set 2",
     "type": "MSQ",
     "marks": 2,
-    "text": "Consider $4$-variable functions $f 1, f 2, f 3, f 4$ expressed in sum-of-minterms form as given below.\n$\\begin{array}{l} f 1=\\sum(0,2,3,5,7,8,11,13) \\\\ f 2=\\sum(1,3,5,7,11,13,15) \\\\ f 3=\\sum(0,1,4,11) \\\\ f 4=\\sum(0,2,6,13) \\end{array}$\n\n![Question diagram](/questions/gate-cse-2024-set-2/diagram-05.png)\n\nWith respect to the circuit given above, which of the following options is/are CORRECT?",
+    "text": "Consider $4$-variable functions $f 1, f 2, f 3, f 4$ expressed in sum-of-minterms form as given below.\n$$\\begin{array}{l} f 1=\\sum(0,2,3,5,7,8,11,13) \\\\ f 2=\\sum(1,3,5,7,11,13,15) \\\\ f 3=\\sum(0,1,4,11) \\\\ f 4=\\sum(0,2,6,13) \\end{array}$$\n\n![Question diagram](/questions/gate-cse-2024-set-2/diagram-05.png)\n\nWith respect to the circuit given above, which of the following options is/are CORRECT?",
     "options": [
       "$\\boldsymbol{Y}=\\sum(0,1,2,11,13)$",
       "$\\boldsymbol{Y}=\\Pi(3,4,5,6,7,8,9,10,12,14,15)$",
@@ -1324,7 +1324,7 @@
     "session": "Set 2",
     "type": "MSQ",
     "marks": 2,
-    "text": "Let $\\text{G}$ be an undirected connected graph in which every edge has a positive integer weight. Suppose that every spanning tree in $\\text{G}$ has even weight. Which of the following statements is/are TRUE for every such graph $\\text{G}$?",
+    "text": "Let $\\text{G}$ be an undirected connected graph in which every edge has a positive integer weight. Suppose that every spanning tree in $\\text{G}$ has *even *weight. Which of the following statements is/are TRUE for *every *such graph $\\text{G}$?",
     "options": [
       "All edges in $\\text{G}$ have even weight",
       "All edges in $\\text{G}$ have even weight $\\mathbf{O R}$ all edges in $\\text{G}$ have odd weight",
@@ -1350,7 +1350,7 @@
     "session": "Set 2",
     "type": "MSQ",
     "marks": 2,
-    "text": "Consider a context-free grammar $\\text{G}$ with the following $3$ rules.\n\n$S \\rightarrow a S, S \\rightarrow a S b S , S \\rightarrow c$ Let $w \\in L(G)$. Let $n_{a}(w), n_{b}(w), n_{c}(w)$ denote the number of times $a, b, c$ occur in $w$, respectively. Which of the following statements is/are TRUE?",
+    "text": "Consider a context-free grammar $\\text{G}$ with the following $3$ rules.\n\n$$S \\rightarrow a S, S \\rightarrow a S b S , S \\rightarrow c$$ Let $w \\in L(G)$. Let $n_{a}(w), n_{b}(w), n_{c}(w)$ denote the number of times $a, b, c$ occur in $w$, respectively. Which of the following statements is/are TRUE?",
     "options": [
       "$n_{a}(w)>n_{b}(w)$",
       "$n_{a}(w)>n_{c}(w)-2$",
@@ -1402,7 +1402,7 @@
     "session": "Set 2",
     "type": "NAT",
     "marks": 2,
-    "text": "Consider a $\\text{TCP}$ connection operating at a point of time with the congestion window of size $12$ $\\text{MSS}$ (Maximum Segment Size), when a timeout occurs due to packet loss. Assuming that all the segments transmitted in the next two $\\text{RTTs}$ (Round Trip Time) are acknowledged correctly, the congestion window size (in $MSS$) during the third $\\text{RTT}$ will be __________.",
+    "text": "Consider a $\\text{TCP}$ connection operating at a point of time with the congestion window of size $12$ $\\text{MSS}$ (Maximum Segment Size), when a timeout occurs due to packet loss. Assuming that all the segments transmitted in the next two $\\text{RTTs}$ (Round Trip Time) are acknowledged correctly, the congestion window size (*in $MSS$*) during the third $\\text{RTT}$ will be __________.",
     "options": [],
     "answer": [
       "4"
@@ -1427,7 +1427,7 @@
     "session": "Set 2",
     "type": "NAT",
     "marks": 2,
-    "text": "Consider an Ethernet segment with a transmission speed of $10^{8} \\mathrm{bits} / \\mathrm{sec}$ and a maximum segment length of $500$ meters. If the speed of propagation of the signal in the medium is $2 \\times 10^{8} \\mathrm{~meters} / \\mathrm{sec}$, then the minimum frame size (in bits) required for collision detection is ___________.",
+    "text": "Consider an Ethernet segment with a transmission speed of $10^{8} \\mathrm{bits} / \\mathrm{sec}$ and a maximum segment length of $500$ meters. If the speed of propagation of the signal in the medium is $2 \\times 10^{8} \\mathrm{~meters} / \\mathrm{sec}$, then the minimum frame size (*in bits*) required for collision detection is ___________.",
     "options": [],
     "answer": [
       "500"
@@ -1577,7 +1577,7 @@
     "session": "Set 2",
     "type": "NAT",
     "marks": 2,
-    "text": "A processor uses a $32$-bit instruction format and supports byte-addressable memory access. The $\\text{ISA}$ of the processor has $150$ distinct instructions. The instructions are equally divided into two types, namely $\\text{R}$-type and $\\text{I}$-type, whose formats are shown below. R - type Instruction Format: $\\begin{array}{|l|l|l|l|l|} \\hline OPCODE & UNUSED & DST Register & SRC Register1 & SRC Register 2 \\\\ \\hline \\end{array}$ I - type Instruction Format: $\\begin{array}{|l|l|l|l|} \\hline OPCODE & DST Register & SRC Register & \\# Immediate value/address \\\\ \\hline \\end{array}$ In the $\\text{OPCODE}$, $1$ bit is used to distinguish between $\\text{I}$-type and $\\text{R}$-type instructions and the remaining bits indicate the operation. The processor has $50$ architectural registers, and all register fields in the instructions are of equal size. Let $\\text{X}$ be the number of bits used to encode the $\\text{UNUSED}$ field, $\\text{Y}$ be the number of bits used to encode the $\\text{OPCODE}$ field, and $\\text{Z}$ be the number of bits used to encode the immediate value/address field. The value of $\\text{X+2Y+Z}$ is __________.",
+    "text": "A processor uses a $32$-bit instruction format and supports byte-addressable memory access. The $\\text{ISA}$ of the processor has $150$ distinct instructions. The instructions are equally divided into two types, namely $\\text{R}$-type and $\\text{I}$-type, whose formats are shown below. R - type Instruction Format: $$\\begin{array}{|l|l|l|l|l|} \\hline OPCODE & UNUSED & DST Register & SRC Register1 & SRC Register 2 \\\\ \\hline \\end{array}$$ I - type Instruction Format: $$\\begin{array}{|l|l|l|l|} \\hline OPCODE & DST Register & SRC Register & \\# Immediate value/address \\\\ \\hline \\end{array}$$ In the $\\text{OPCODE}$, $1$ bit is used to distinguish between $\\text{I}$-type and $\\text{R}$-type instructions and the remaining bits indicate the operation. The processor has $50$ architectural registers, and all register fields in the instructions are of equal size. Let $\\text{X}$ be the number of bits used to encode the $\\text{UNUSED}$ field, $\\text{Y}$ be the number of bits used to encode the $\\text{OPCODE}$ field, and $\\text{Z}$ be the number of bits used to encode the immediate value/address field. The value of $\\text{X+2Y+Z}$ is __________.",
     "options": [],
     "answer": [
       "34"
@@ -1677,7 +1677,7 @@
     "session": "Set 2",
     "type": "NAT",
     "marks": 2,
-    "text": "Consider the following augmented grammar, which is to be parsed with a $\\text{SLR}$ parser. The set of terminals is $\\{a, b, c, d, \\#, @\\}$ $\\begin{array}{l} S^{\\prime} \\rightarrow S \\\\ S \\rightarrow S S|A a| b A c|B c| b B a \\\\ A \\rightarrow d \\# \\\\ B \\rightarrow @ \\end{array}$ Let $I_{0}=\\operatorname{CLOSURE}\\left(\\left\\{S^{\\prime} \\rightarrow \\bullet S\\right\\}\\right)$. The number of items in the set $\\operatorname{GOTO}\\left(I_{0}, S\\right)$ is __________.",
+    "text": "Consider the following augmented grammar, which is to be parsed with a $\\text{SLR}$ parser. The set of terminals is $\\{a, b, c, d, \\#, @\\}$ $$\\begin{array}{l} S^{\\prime} \\rightarrow S \\\\ S \\rightarrow S S|A a| b A c|B c| b B a \\\\ A \\rightarrow d \\# \\\\ B \\rightarrow @ \\end{array}$$ Let $I_{0}=\\operatorname{CLOSURE}\\left(\\left\\{S^{\\prime} \\rightarrow \\bullet S\\right\\}\\right)$. The number of items in the set $\\operatorname{GOTO}\\left(I_{0}, S\\right)$ is __________.",
     "options": [],
     "answer": [
       "9"

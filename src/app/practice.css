@@ -1,3 +1,14 @@
+/* Source tables retain merged cells and side-by-side code without stacking columns. */
+.rich-text .source-table-scroll{max-width:100%;overflow-x:auto;margin-block:12px}
+.rich-text .source-table{width:max-content;max-width:none;min-width:0;border-collapse:collapse;table-layout:auto;color:inherit;font-size:inherit}
+.rich-text .source-table :is(td,th){vertical-align:top;text-align:left;padding:7px 12px;border:0;overflow-wrap:normal;font-weight:400}
+.rich-text .source-table-bordered :is(td,th){border:1px solid var(--muted)}
+.rich-text .source-table th{font-weight:600;background:transparent}
+.rich-text .source-table .rich-text{font-size:inherit;line-height:inherit}
+.rich-text .source-table td pre,.rich-text .source-table th pre{white-space:pre;overflow-wrap:normal;margin:0;overflow-x:visible;background:transparent;border:0;padding:0}
+.rich-text p code{font-family:var(--font-mono,monospace);font-size:.95em}
+.rich-text .source-table .rich-text>p{white-space:pre-line;overflow-wrap:normal}
+.rich-text .katex-display{overflow-x:auto;overflow-y:hidden;max-width:100%;padding-block:3px}
 /* A single reading card, with plain answer rows rather than a stack of option cards. */
 .question-meta{flex-wrap:wrap}.paper-question-label{color:var(--primary);font-size:10px;border-left:1px solid var(--line);padding-left:9px}.rich-text>p{white-space:pre-line}.rich-text figure img{background:#fff;padding:10px;border:1px solid var(--line)}.answer-option .rich-text figure img{max-height:180px;max-width:240px;object-fit:contain}.answer-option .rich-text figure{margin:4px 0}.rich-text .math{white-space:normal}
 .refined-question-card{padding:27px 30px;border-radius:16px;border-color:var(--line);box-shadow:0 5px 20px #11081e05;background:var(--surface)}

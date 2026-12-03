@@ -319,7 +319,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Nobody knows yet if $P=NP$. Consider the language $L$ defined as follows.$L = \\begin{cases} (0+1)^* & \\text{ if } P = NP \\\\ \\phi & otherwise \\end{cases}$Which of the following statements is true?",
+    "text": "Nobody knows yet if $P=NP$. Consider the language $L$ defined as follows.$$L = \\begin{cases} (0+1)^* & \\text{ if } P = NP \\\\ \\phi & otherwise \\end{cases}$$Which of the following statements is true?",
     "options": [
       "$L$ is recursive",
       "$L$ is recursively enumerable but not recursive",
@@ -709,7 +709,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Which of the following functionality must be implemented by a transport protocol over and above the network protocol?",
+    "text": "Which of the following functionality *must *be implemented by a transport protocol over and above the network protocol?",
     "options": [
       "Recovery from packet losses",
       "Detection of duplicate packets",
@@ -761,7 +761,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Consider the following SQL query\n\nSelect distinct $a_1, a_2, …, a_n$\n\nfrom $r_1, r_2, …, r_m$\n\nwhere P\n\nFor an arbitrary predicate P, this query is equivalent to which of the following relational algebra expressions?",
+    "text": "Consider the following SQL query\n\n**Select distinct **$a_1, a_2, …, a_n$\n\n**from **$r_1, r_2, …, r_m$\n\n**where **P\n\nFor an arbitrary predicate P, this query is equivalent to which of the following relational algebra expressions?",
     "options": [
       "$\\Pi_{a_1, a_2, … a_n} \\sigma_p \\left(r_1 \\times r_2 \\times \\dots \\times r_m\\right)$",
       "$\\Pi_{a_1, a_2, … a_n} \\sigma_p \\left(r_1 \\bowtie r_2 \\bowtie \\dots \\bowtie r_m \\right)$",
@@ -787,12 +787,12 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Let $(S, \\leq)$ be a partial order with two minimal elements a and b, and a maximum element c. Let P: S $\\to$ {True, False} be a predicate defined on S. Suppose that P(a) = True, P(b) = False and P(x) $\\implies$ P(y) for all $x, y \\in S$ satisfying $x \\leq y$, where $\\implies$ stands for logical implication. Which of the following statements CANNOT be true?",
+    "text": "Let $(S, \\leq)$ be a partial order with two minimal elements a and b, and a maximum element c. Let P: S $\\to$ {**True, False**} be a predicate defined on S. Suppose that P(a) = **True**, P(b) = **False** and P(x) $\\implies$ P(y) for all $x, y \\in S$ satisfying $x \\leq y$, where $\\implies$ stands for logical implication. Which of the following statements CANNOT be true?",
     "options": [
-      "P(x) = True for all x $\\in$ S such that x ≠ b",
-      "P(x) = False for all x $\\in$ S such that x ≠ a and x ≠ c",
-      "P(x) = False for all x $\\in$ S such that b ≤ x and x ≠ c",
-      "P(x) = False for all x $\\in$ S such that a ≤ x and b ≤ x"
+      "P(x) = **True** for all x $\\in$ S such that x ≠ b",
+      "P(x) = **False** for all x $\\in$ S such that x ≠ a and x ≠ c",
+      "P(x) = **False** for all x $\\in$ S such that b ≤ x and x ≠ c",
+      "P(x) = **False** for all x $\\in$ S such that a ≤ x and b ≤ x"
     ],
     "answer": [
       "3"
@@ -969,7 +969,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the set $\\{a, b, c\\}$ with binary operators $+$ and $*$ defined as follows:\n\n$\\begin{array}{|c|c|c|c|} \\hline \\textbf{+} & \\textbf{a}& \\textbf{b} &\\textbf{c}\\\\\\hline \\textbf{a} & \\text{b}& \\text{a} & \\text{c} \\\\\\hline \\textbf{b} & \\text{a}& \\text{b} & \\text{c}\\\\\\hline \\textbf{c} & \\text{a}& \\text{c} & \\text{b}\\\\\\hline \\end{array}\\qquad \\begin{array}{|c|c|c|c|} \\hline \\textbf{*} & \\textbf{a}& \\textbf{b} &\\textbf{c}\\\\\\hline \\textbf{a} & \\text{a}& \\text{b} & \\text{c} \\\\\\hline \\textbf{b} & \\text{b}& \\text{c} & \\text{a}\\\\\\hline \\textbf{c} & \\text{c}& \\text{c} & \\text{b}\\\\\\hline \\end{array}$\n\nFor example, $a + c = c, c + a = a, c * b = c$ and $b * c = a$.\n\nGiven the following set of equations:\n\n•. $(a * x) + (a * y) = c$\n•. $(b * x) + (c * y) = c$\n\nThe number of solution(s) (i.e., pair(s) $(x, y)$ that satisfy the equations) is",
+    "text": "Consider the set $\\{a, b, c\\}$ with binary operators $+$ and $*$ defined as follows:\n\n$$\\begin{array}{|c|c|c|c|} \\hline \\textbf{+} & \\textbf{a}& \\textbf{b} &\\textbf{c}\\\\\\hline \\textbf{a} & \\text{b}& \\text{a} & \\text{c} \\\\\\hline \\textbf{b} & \\text{a}& \\text{b} & \\text{c}\\\\\\hline \\textbf{c} & \\text{a}& \\text{c} & \\text{b}\\\\\\hline \\end{array}\\qquad \\begin{array}{|c|c|c|c|} \\hline \\textbf{*} & \\textbf{a}& \\textbf{b} &\\textbf{c}\\\\\\hline \\textbf{a} & \\text{a}& \\text{b} & \\text{c} \\\\\\hline \\textbf{b} & \\text{b}& \\text{c} & \\text{a}\\\\\\hline \\textbf{c} & \\text{c}& \\text{c} & \\text{b}\\\\\\hline \\end{array}$$\n\nFor example, $a + c = c, c + a = a, c * b = c$ and $b * c = a$.\n\nGiven the following set of equations:\n\n•. $(a * x) + (a * y) = c$\n•. $(b * x) + (c * y) = c$\n\nThe number of solution(s) (i.e., pair(s) $(x, y)$ that satisfy the equations) is",
     "options": [
       "$0$",
       "$1$",
@@ -1047,7 +1047,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following system of linear equations $\\left( \\begin{array}{ccc} 2 & 1 & -4 \\\\ 4 & 3 & -12 \\\\ 1 & 2 & -8 \\end{array} \\right) \\left( \\begin{array}{ccc} x \\\\ y \\\\ z \\end{array} \\right) = \\left( \\begin{array}{ccc} \\alpha \\\\ 5 \\\\ 7 \\end{array} \\right)$ Notice that the second and the third columns of the coefficient matrix are linearly dependent. For how many values of $\\alpha$, does this system of equations have infinitely many solutions?",
+    "text": "Consider the following system of linear equations $$\\left( \\begin{array}{ccc} 2 & 1 & -4 \\\\ 4 & 3 & -12 \\\\ 1 & 2 & -8 \\end{array} \\right) \\left( \\begin{array}{ccc} x \\\\ y \\\\ z \\end{array} \\right) = \\left( \\begin{array}{ccc} \\alpha \\\\ 5 \\\\ 7 \\end{array} \\right)$$ Notice that the second and the third columns of the coefficient matrix are linearly dependent. For how many values of $\\alpha$, does this system of equations have infinitely many solutions?",
     "options": [
       "$0$",
       "$1$",
@@ -1099,7 +1099,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "A $\\text{1-input}$, $\\text{2-output}$ synchronous sequential circuit behaves as follows:\n\nLet $z_k, n_k$ denote the number of $0’s$ and $1’s$ respectively in initial $k$ bits of the input\n\n$(z_k+n_k=k)$. The circuit outputs $00$ until one of the following conditions holds.\n\n•. $z_k-n_k=2$. In this case, the output at the k-th and all subsequent clock ticks is $10$.\n•. $n_k-z_k=2$. In this case, the output at the k-th and all subsequent clock ticks is $01$.\n\nWhat is the minimum number of states required in the state transition graph of the above circuit?",
+    "text": "A $\\text{1-input}$, $\\text{2-output}$ synchronous sequential circuit behaves as follows:\n\nLet $z_k, n_k$ denote the number of $0’s$ and $1’s$ respectively in initial *$k$ *bits of the input\n\n$(z_k+n_k=k)$. The circuit outputs $00$ until one of the following conditions holds.\n\n•. $z_k-n_k=2$. In this case, the output at the k-th and all subsequent clock ticks is $10$.\n•. $n_k-z_k=2$. In this case, the output at the *k*-th and all subsequent clock ticks is $01$.\n\nWhat is the minimum number of states required in the state transition graph of the above circuit?",
     "options": [
       "$5$",
       "$6$",
@@ -1203,7 +1203,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following assembly language program for a hypothetical processor $A, B,$ and $C$ are $8-$bit registers. The meanings of various instructions are shown as comments.\n$\\small \\begin{array}{lllll} & \\text{MOV B, \\#0} & & \\text{;} & B \\leftarrow 0 \\\\ & \\text{MOV C, \\#8} & & \\text{;} & C \\leftarrow 8 \\\\ \\text{Z:} & \\text{CMP C, \\#0} & & \\text{;} & \\text{compare C with 0} \\\\ & \\text{JZ X} & & \\text{;} & \\text{jump to X if zero flag is set} \\\\ & \\text{SUB C, \\#1} & & \\text{;} & C \\leftarrow C-1 \\\\ & \\text{RRC A, \\#1} & & \\text{;} & \\text{right rotate A through carry by one bit. Thus:} \\\\ & & & \\text{;} & \\text{If the initial values of A and the carry flag are } a_7\\dots a_0 \\text{ and} \\\\ & & & \\text{;} & c_0 \\text{ respectively, their values after the execution of this} \\\\ & & & \\text{;} & \\text{instruction will be } c_0a_7\\dots a_1 \\text{ and } a_0 \\text{ respectively.} \\\\ & \\text{JC Y} & & \\text{;} & \\text{jump to Y if carry flag is set} \\\\ & \\text{JMP Z} & & \\text{;} & \\text{jump to Z} \\\\ \\text{Y:} & \\text{ADD B, \\#1} & & \\text{;} & B \\leftarrow B+1 \\\\ & \\text{JMP Z} & & \\text{;} & \\text{jump to Z} \\\\ \\text{X:} & & & \\text{;} & \\end{array}$\nIf the initial value of register A is A0 the value of register B after the program execution will be",
+    "text": "Consider the following assembly language program for a hypothetical processor $A, B,$ and $C$ are $8-$bit registers. The meanings of various instructions are shown as comments.\n$$\\small \\begin{array}{lllll} & \\text{MOV B, \\#0} & & \\text{;} & B \\leftarrow 0 \\\\ & \\text{MOV C, \\#8} & & \\text{;} & C \\leftarrow 8 \\\\ \\text{Z:} & \\text{CMP C, \\#0} & & \\text{;} & \\text{compare C with 0} \\\\ & \\text{JZ X} & & \\text{;} & \\text{jump to X if zero flag is set} \\\\ & \\text{SUB C, \\#1} & & \\text{;} & C \\leftarrow C-1 \\\\ & \\text{RRC A, \\#1} & & \\text{;} & \\text{right rotate A through carry by one bit. Thus:} \\\\ & & & \\text{;} & \\text{If the initial values of A and the carry flag are } a_7\\dots a_0 \\text{ and} \\\\ & & & \\text{;} & c_0 \\text{ respectively, their values after the execution of this} \\\\ & & & \\text{;} & \\text{instruction will be } c_0a_7\\dots a_1 \\text{ and } a_0 \\text{ respectively.} \\\\ & \\text{JC Y} & & \\text{;} & \\text{jump to Y if carry flag is set} \\\\ & \\text{JMP Z} & & \\text{;} & \\text{jump to Z} \\\\ \\text{Y:} & \\text{ADD B, \\#1} & & \\text{;} & B \\leftarrow B+1 \\\\ & \\text{JMP Z} & & \\text{;} & \\text{jump to Z} \\\\ \\text{X:} & & & \\text{;} & \\end{array}$$\nIf the initial value of register A is A0 the value of register B after the program execution will be",
     "options": [
       "the number of $0$ bits in $A_0$",
       "the number of $1$ bits in $A_0$",
@@ -1307,7 +1307,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider two languages $L_1$ and $L_2$ each on the alphabet $\\Sigma$. Let $f : \\Sigma^* \\to \\Sigma^*$ be a polynomial time computable bijection such that $(\\forall x) [ x\\in L_1$ iff $f(x) \\in L_2]$. Further, let $f^{-1}$ be also polynomial time computable.\n\nWhich of the following CANNOT be true?",
+    "text": "Consider two languages $L_1$ and $L_2$ each on the alphabet $\\Sigma$. Let $f : \\Sigma^* \\to \\Sigma^*$ be a polynomial time computable bijection such that $(\\forall x) [ x\\in L_1$ iff $f(x) \\in L_2]$. Further, let $f^{-1}$ be also polynomial time computable.\n\nWhich of the following **CANNOT** be true?",
     "options": [
       "$L_1$ $\\in P$ and $L_2$ is finite",
       "$L_1$ $\\in NP$ and $L_2$ $\\in P$",
@@ -1333,7 +1333,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "A single tape Turing Machine $M$ has two states $q0$ and $q1$, of which $q0$ is the starting state. The tape alphabet of $M$ is $\\{0, 1, B\\}$ and its input alphabet is $\\{0, 1\\}$. The symbol $B$ is the blank symbol used to indicate end of an input string. The transition function of $M$ is described in the following table.\n\n$\\begin{array}{|l|l|l|l|}\\hline \\text{} & \\text{$0$} & \\text{$1$} & \\text{$B$} \\\\\\hline \\text{$q0$} & \\text{$q1, 1, R$} & \\text{$q1, 1, R$} & \\text{$Halt$} \\\\\\hline \\text{$q1$} & \\text{$q1, 1, R$} & \\text{$q0, 1, L$} & \\text{$q0, B, L$} \\\\\\hline \\end{array}$\n\nThe table is interpreted as illustrated below.\n\nThe entry $(q1, 1, R)$ in row $q0$ and column $1$ signifies that if $M$ is in state $q0$ and reads $1$ on the current page square, then it writes $1$ on the same tape square, moves its tape head one position to the right and transitions to state $q1$.\n\nWhich of the following statements is true about $M$?",
+    "text": "A single tape Turing Machine $M$ has two states $q0$ and $q1$, of which $q0$ is the starting state. The tape alphabet of $M$ is $\\{0, 1, B\\}$ and its input alphabet is $\\{0, 1\\}$. The symbol $B$ is the blank symbol used to indicate end of an input string. The transition function of $M$ is described in the following table.\n\n$$\\begin{array}{|l|l|l|l|}\\hline \\text{} & \\text{$0$} & \\text{$1$} & \\text{$B$} \\\\\\hline \\text{$q0$} & \\text{$q1, 1, R$} & \\text{$q1, 1, R$} & \\text{$Halt$} \\\\\\hline \\text{$q1$} & \\text{$q1, 1, R$} & \\text{$q0, 1, L$} & \\text{$q0, B, L$} \\\\\\hline \\end{array}$$\n\nThe table is interpreted as illustrated below.\n\nThe entry $(q1, 1, R)$ in row $q0$ and column $1$ signifies that if $M$ is in state $q0$ and reads $1$ on the current page square, then it writes $1$ on the same tape square, moves its tape head one position to the right and transitions to state $q1$.\n\nWhich of the following statements is true about $M$?",
     "options": [
       "$M$ does not halt on any string in $(0+1)^+$",
       "$M$ does not halt on any string in $(00+1)^*$",
@@ -1385,7 +1385,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the NFA $M$ shown below.\n\n![Question diagram](/questions/gate-cse-2003-main/diagram-08.png)\n\nLet the language accepted by $M$ be $L$. Let $L_1$ be the language accepted by the NFA $M_1$ obtained by changing the accepting state of $M$ to a non-accepting state and by changing the non-accepting states of $M$ to accepting states. Which of the following statements is true?",
+    "text": "Consider the NFA $M$ shown below.\n\n![Question diagram](/questions/gate-cse-2003-main/diagram-08.png)\n\nLet the language accepted by $M$ be $L$*. *Let $L_1$* *be the language accepted by the NFA $M_1$ obtained by changing the accepting state of $M$ to a non-accepting state and by changing the non-accepting states of $M$ to accepting states. Which of the following statements is true?",
     "options": [
       "$L_1 = \\{0,1\\}^*-L$",
       "$L_1 = \\{0,1\\}^*$",
@@ -1463,7 +1463,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the translation scheme shown below.\n\n•. $S \\rightarrow T\\;R$\n•. $R \\rightarrow + T \\{\\text{print}(‘+’);\\} R\\mid \\varepsilon$\n•. $T \\rightarrow$ num $\\{\\text{print}$(num.val)$;\\}$\n\nHere num is a token that represents an integer and num.val represents the corresponding integer value. For an input string ‘$9 + 5 + 2$’, this translation scheme will print",
+    "text": "Consider the translation scheme shown below.\n\n•. $S \\rightarrow T\\;R$\n•. $R \\rightarrow + T \\{\\text{print}(‘+’);\\} R\\mid \\varepsilon$\n•. $T \\rightarrow$ **num **$\\{\\text{print}$(**num.**val)$;\\}$\n\nHere **num** is a token that represents an integer and **num**.val represents the corresponding integer value. For an input string ‘$9 + 5 + 2$’, this translation scheme will print",
     "options": [
       "$9 + 5 + 2$",
       "$9 \\ 5 + 2 +$",
@@ -1489,7 +1489,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the syntax directed definition shown below.$\\begin{array}{ll} S \\rightarrow \\mathbf{ id :=} E&\\qquad \\{gen(\\mathbf{ id}.place = E.place;);\\}\\\\ E \\rightarrow E_1 + E_2 &\\qquad \\{t = newtemp();\\\\ &\\qquad gen(t = E_1.place + E_2.place;);\\\\ &\\qquad E.place = t;\\}\\\\ E \\rightarrow id&\\qquad \\{E.place = \\mathbf{id}.place;\\} \\end{array}$\n\nHere, $gen$ is a function that generates the output code, and $newtemp$ is a function that returns the name of a new temporary variable on every call. Assume that $t_i'$s are the temporary variable names generated by $newtemp$. For the statement $\\text{‘}X : = Y + Z\\text{'},$ the $3$-address code sequence generated by this definition is",
+    "text": "Consider the syntax directed definition shown below.$$\\begin{array}{ll} S \\rightarrow \\mathbf{ id :=} E&\\qquad \\{gen(\\mathbf{ id}.place = E.place;);\\}\\\\ E \\rightarrow E_1 + E_2 &\\qquad \\{t = newtemp();\\\\ &\\qquad gen(t = E_1.place + E_2.place;);\\\\ &\\qquad E.place = t;\\}\\\\ E \\rightarrow id&\\qquad \\{E.place = \\mathbf{id}.place;\\} \\end{array}$$\n\nHere, $gen$ is a function that generates the output code, and $newtemp$ is a function that returns the name of a new temporary variable on every call. Assume that $t_i'$s are the temporary variable names generated by $newtemp$. For the statement $\\text{‘}X : = Y + Z\\text{'},$ the $3$-address code sequence generated by this definition is",
     "options": [
       "$X = Y + Z$",
       "$t_1 = Y+Z; X=t_1$",
@@ -1619,7 +1619,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Let S be a stack of size $n \\geq1$. Starting with the empty stack, suppose we push the first n natural numbers in sequence, and then perform $n$ pop operations. Assume that Push and Pop operations take $X$ seconds each, and $Y$ seconds elapse between the end of one such stack operation and the start of the next operation. For $m \\geq1$, define the stack-life of $m$ as the time elapsed from the end of $Push(m)$ to the start of the pop operation that removes $m$ from S. The average stack-life of an element of this stack is",
+    "text": "Let **S **be a stack of size $n \\geq1$. Starting with the empty stack, suppose we push the first *n* natural numbers in sequence, and then perform $n$* *pop operations. Assume that Push and Pop operations take $X$ seconds each, and $Y$ seconds elapse between the end of one such stack operation and the start of the next operation. For $m \\geq1$, define the stack-life of *$m$ *as the time elapsed from the end of $Push(m)$ to the start of the pop operation that removes *$m$ *from **S**. The average stack-life of an element of this stack is",
     "options": [
       "$n(X+Y)$",
       "$3Y+2X$",
@@ -1697,7 +1697,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Let $G =(V,E)$ be an undirected graph with a subgraph $G_1 = (V_1, E_1)$. Weights are assigned to edges of $G$ as follows.\n\n$w(e) = \\begin{cases} 0 \\text{, if } e \\in E_1 \\\\1 \\text{, otherwise} \\end{cases}$\n\nA single-source shortest path algorithm is executed on the weighted graph $(V,E,w)$ with an arbitrary vertex $v_1$ of $V_1$ as the source. Which of the following can always be inferred from the path costs computed?",
+    "text": "Let $G =(V,E)$ be an undirected graph with a subgraph $G_1 = (V_1, E_1)$. Weights are assigned to edges of $G$* *as follows.\n\n$$w(e) = \\begin{cases} 0 \\text{, if } e \\in E_1 \\\\1 \\text{, otherwise} \\end{cases}$$\n\nA single-source shortest path algorithm is executed on the weighted graph $(V,E,w)$ with an arbitrary vertex $v_1$ of $V_1$ as the source. Which of the following can always be inferred from the path costs computed?",
     "options": [
       "The number of edges in the shortest paths from $v_1$ to all vertices of $G$",
       "$G_1$ is connected",
@@ -1775,11 +1775,11 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Let $G= (V,E)$ be a directed graph with $n$ vertices. A path from $v_i$ to $v_j$ in $G$ is a sequence of vertices ($v_{i},v_{i+1}, \\dots , v_j$) such that $(v_k, v_{k+1}) \\in E$ for all $k$ in $i$ through $j-1$. A simple path is a path in which no vertex appears more than once.\n\nLet $A$ be an $n \\times n$ array initialized as follows:\n\n$A[j,k] = \\begin{cases} 1 \\text {, if } (j,k) \\in E \\\\ 0 \\text{, otherwise} \\end{cases}$\n\nConsider the following algorithm:\n\n```c\nfor i=1 to n\n    for j=1 to n\n        for k=1 to n\n            A[j,k] = max(A[j,k], A[j,i] + A[i,k]);\n```\n\nWhich of the following statements is necessarily true for all $j$ and $k$ after termination of the above algorithm?",
+    "text": "Let $G= (V,E)$* *be a directed graph with $n$* *vertices. A path from $v_i$ to $v_j$ in $G$ is a sequence of vertices ($v_{i},v_{i+1}, \\dots , v_j$) such that $(v_k, v_{k+1}) \\in E$ for all $k$ in $i$ through $j-1$. A simple path is a path in which no vertex appears more than once.\n\nLet $A$* *be an $n \\times n$ array initialized as follows:\n\n$$A[j,k] = \\begin{cases} 1 \\text {, if } (j,k) \\in E \\\\ 0 \\text{, otherwise} \\end{cases}$$\n\nConsider the following algorithm:\n\n```c\nfor i=1 to n\n    for j=1 to n\n        for k=1 to n\n            A[j,k] = max(A[j,k], A[j,i] + A[i,k]);\n```\n\nWhich of the following statements is necessarily true for all $j$* *and $k$* *after termination of the above algorithm?",
     "options": [
       "$A[j,k] \\leq n$",
-      "If $A[j,j] \\geq n-1$ then $G$ has a Hamiltonian cycle",
-      "If there exists a path from $j$ to $k$, $A[j,k]$ contains the longest path length from $j$ to $k$",
+      "If $A[j,j] \\geq n-1$ then $G$* *has a Hamiltonian cycle",
+      "If there exists a path from $j$* *to $k$*, *$A[j,k]$* *contains the longest path length from $j$ to $k$",
       "If there exists a path from $j$ to $k$, every simple path from $j$ to $k$ contains at most $A[j,k]$ edges"
     ],
     "answer": [
@@ -1905,7 +1905,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "A uni-processor computer system only has two processes, both of which alternate $10$ $\\text{ms}$ CPU bursts with $90$ $\\text{ms}$ I/O bursts. Both the processes were created at nearly the same time. The I/O of both processes can proceed in parallel. Which of the following scheduling strategies will result in the least CPU utilization (over a long period of time) for this system?",
+    "text": "A uni-processor computer system only has two processes, both of which alternate $10$ $\\text{ms}$ CPU bursts with $90$ $\\text{ms}$ I/O bursts. Both the processes were created at nearly the same time. The I/O of both processes can proceed in parallel. Which of the following scheduling strategies will result in the *least *CPU utilization (over a long period of time) for this system?",
     "options": [
       "First come first served scheduling",
       "Shortest remaining time first scheduling",
@@ -1983,7 +1983,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Suppose we want to synchronize two concurrent processes $P$ and $Q$ using binary semaphores $S$ and $T$. The code for the processes $P$ and $Q$ is shown below.\n\n| Process P: | Process Q: |\n| --- | --- |\n| ```c while(1){ W:     print '0';     print '0'; X: } ``` | ```c while(1){ Y:     print '1';     print '1'; Z: } ``` |\n\nSynchronization statements can be inserted only at points $W, X, Y,$ and $Z$\n\nWhich of the following will always lead to an output staring with $\\text{‘}001100110011\\text{’}$?",
+    "text": "Suppose we want to synchronize two concurrent processes $P$ and $Q$ using binary semaphores $S$ and $T$. The code for the processes $P$ and $Q$ is shown below.\n\n:::question-table\n{\"rows\":[[{\"text\":\"Process P:\",\"header\":true,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"Process Q:\",\"header\":true,\"rowSpan\":1,\"colSpan\":1}],[{\"text\":\"```c\\nwhile(1){\\nW:\\n    print '0';\\n    print '0';\\nX:\\n}\\n```\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"```c\\nwhile(1){\\nY:\\n    print '1';\\n    print '1';\\nZ:\\n}\\n```\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}]],\"bordered\":true}\n:::\n\nSynchronization statements can be inserted only at points $W, X, Y,$ and $Z$\n\nWhich of the following will always lead to an output staring with $\\text{‘}001100110011\\text{’}$?",
     "options": [
       "$P(S)$ at $W, V(S)$ at $X, P(T)$ at $Y, V(T)$ at $Z, S$ and $T$ initially $1$",
       "$P(S)$ at $W, V(T)$ at $X, P(T)$ at $Y, V(S)$ at $Z, S$ initially $1,$ and $T$ initially $0$",
@@ -2009,7 +2009,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Suppose we want to synchronize two concurrent processes $P$ and $Q$ using binary semaphores $S$ and $T$. The code for the processes $P$ and $Q$ is shown below.\n\n$\\begin{array}{|l|l|}\\hline \\text{Process P:} & \\text{Process Q: } \\\\\\hline \\text{ while(1) \\{ } & \\text{while(1) \\{} \\\\ \\text{W:} & \\text{Y:} \\\\ \\text{ print ‘0';} & \\text{ print ‘1';} \\\\ \\text{ print ‘0';} & \\text{ print ‘1';} \\\\ \\text{X:} & \\text{Z:} \\\\ \\text{\\}} & \\text{\\}} \\\\\\hline \\end{array}$\n\nSynchronization statements can be inserted only at points $W, X, Y,$ and $Z$\n\nWhich of the following will ensure that the output string never contains a substring of the form $01^n0$ and $10^n1$ where $n$ is odd?",
+    "text": "Suppose we want to synchronize two concurrent processes $P$ and $Q$ using binary semaphores $S$ and $T$. The code for the processes $P$ and $Q$ is shown below.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Process P:} & \\text{Process Q: } \\\\\\hline \\text{ while(1) \\{ } & \\text{while(1) \\{} \\\\ \\text{W:} & \\text{Y:} \\\\ \\text{ print ‘0';} & \\text{ print ‘1';} \\\\ \\text{ print ‘0';} & \\text{ print ‘1';} \\\\ \\text{X:} & \\text{Z:} \\\\ \\text{\\}} & \\text{\\}} \\\\\\hline \\end{array}$$\n\nSynchronization statements can be inserted only at points $W, X, Y,$ and $Z$\n\nWhich of the following will ensure that the output string never contains a substring of the form $01^n0$ and $10^n1$ where $n$ is odd?",
     "options": [
       "$P(S)$ at $W, V(S)$ at $X, P(T)$ at $Y, V(T)$ at $Z, S$ and $T$ initially $1$",
       "$P(S)$ at $W, V(T)$ at $X, P(T)$ at $Y, V(S)$ at $Z, S$ and $T$ initially $1$",
@@ -2113,7 +2113,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following functional dependencies in a database.$\\begin{array}{|l|l|}\\hline \\text{Date\\_of\\_Birth } \\to \\text{Age} & \\text{Age } \\to \\text{Eligibility} \\\\\\hline \\text{Name } \\to \\text{Roll\\_number} & \\text{Roll\\_number }\\to \\text{Name} \\\\\\hline \\text{Course\\_number }\\to \\text{Course\\_name} & \\text{Course\\_number } \\to\\text{Instructor} \\\\\\hline \\text{(Roll\\_number, Course\\_number) }\\to\\text{Grade} & \\text{} \\\\\\hline \\end{array}$The relation (Roll_number, Name, Date_of_birth, Age) is",
+    "text": "Consider the following functional dependencies in a database.$$\\begin{array}{|l|l|}\\hline \\text{Date\\_of\\_Birth } \\to \\text{Age} & \\text{Age } \\to \\text{Eligibility} \\\\\\hline \\text{Name } \\to \\text{Roll\\_number} & \\text{Roll\\_number }\\to \\text{Name} \\\\\\hline \\text{Course\\_number }\\to \\text{Course\\_name} & \\text{Course\\_number } \\to\\text{Instructor} \\\\\\hline \\text{(Roll\\_number, Course\\_number) }\\to\\text{Grade} & \\text{} \\\\\\hline \\end{array}$$The relation (Roll_number, Name, Date_of_birth, Age) is",
     "options": [
       "in second normal form but not in third normal form",
       "in third normal form but not in BCNF",
@@ -2165,7 +2165,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider three data items $D1, D2,$ and $D3,$ and the following execution schedule of transactions $T1, T2,$ and $T3.$ In the diagram, $R(D)$ and $W(D)$ denote the actions reading and writing the data item $D$ respectively.\n$\\begin{array}{|l|l|l|}\\hline \\textbf{T1} & \\textbf{T2} & \\textbf{T3} \\\\\\hline \\text{} & \\text{R(D3);} & \\text{}\\\\ \\text{} & \\text{R(D2);} & \\text{} \\\\ \\text{} & \\text{W(D2);} & \\text{} \\\\ \\text{} & \\text{} & \\text{R(D2);} \\\\ \\text{} & \\text{} & \\text{R(D3);} \\\\ \\text{R(D1);} & \\text{} & \\text{} \\\\ \\text{W(D1);} & \\text{} & \\text{} \\\\ \\text{} & \\text{} & \\text{W(D2);} \\\\ \\text{} & \\text{} & \\text{W(D3);} \\\\ \\text{} & \\text{R(D1);} & \\text{} \\\\ \\text{R(D2);} & \\text{} & \\text{} \\\\ \\text{W(D2);} & \\text{} & \\text{} \\\\ \\text{} & \\text{W(D1);} & \\text{}\\\\\\hline \\end{array}$Which of the following statements is correct?",
+    "text": "Consider three data items $D1, D2,$ and $D3,$ and the following execution schedule of transactions $T1, T2,$ and $T3.$ In the diagram, $R(D)$ and $W(D)$ denote the actions reading and writing the data item $D$ respectively.\n$$\\begin{array}{|l|l|l|}\\hline \\textbf{T1} & \\textbf{T2} & \\textbf{T3} \\\\\\hline \\text{} & \\text{R(D3);} & \\text{}\\\\ \\text{} & \\text{R(D2);} & \\text{} \\\\ \\text{} & \\text{W(D2);} & \\text{} \\\\ \\text{} & \\text{} & \\text{R(D2);} \\\\ \\text{} & \\text{} & \\text{R(D3);} \\\\ \\text{R(D1);} & \\text{} & \\text{} \\\\ \\text{W(D1);} & \\text{} & \\text{} \\\\ \\text{} & \\text{} & \\text{W(D2);} \\\\ \\text{} & \\text{} & \\text{W(D3);} \\\\ \\text{} & \\text{R(D1);} & \\text{} \\\\ \\text{R(D2);} & \\text{} & \\text{} \\\\ \\text{W(D2);} & \\text{} & \\text{} \\\\ \\text{} & \\text{W(D1);} & \\text{}\\\\\\hline \\end{array}$$Which of the following statements is correct?",
     "options": [
       "The schedule is serializable as $T2; T3; T1$",
       "The schedule is serializable as $T2; T1; T3$",

@@ -7,7 +7,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Choose the most appropriate word from the options given below to complete the following sentence:\n\nHis rather casual remarks on politics ________ his lack of seriousness about the subject.",
+    "text": "Choose the most appropriate word from the options given below to complete the following sentence:\n\n**His rather casual remarks on politics ________ his lack of seriousness about the subject.**",
     "options": [
       "masked",
       "belied",
@@ -33,7 +33,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Which of the following options is the closest in meaning to the word given below:\n\nCircuitous",
+    "text": "Which of the following options is the closest in meaning to the word given below:\n\n**Circuitous**",
     "options": [
       "cyclic",
       "indirect",
@@ -59,7 +59,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Choose the most appropriate word from the options given below to complete the following sentence:\n\nIf we manage to __________ our natural resources, we would leave a better planet for our children.",
+    "text": "Choose the most appropriate word from the options given below to complete the following sentence:\n\n**If we manage to __________ our natural resources, we would leave a better planet for our children.**",
     "options": [
       "uphold",
       "restrain",
@@ -111,7 +111,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "The question below consists of a pair of related words followed by four pairs of words. Select the pair that best expresses the relation in the original pair.\n\nUnemployed : Worker",
+    "text": "The question below consists of a pair of related words followed by four pairs of words. Select the pair that best expresses the relation in the original pair.\n\n**Unemployed : Worker**",
     "options": [
       "fallow : land",
       "unaware : sleeper",
@@ -189,7 +189,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Modern warfare has changed from large scale clashes of armies to suppression of civilian populations. Chemical agents that do their work silently appear to be suited to such warfare; and regretfully, there exist people in military establishments who think that chemical agents are useful tools for their cause.\n\nWhich of the following statements best sums up the meaning of the above passage:",
+    "text": "**Modern warfare has changed from large scale clashes of armies to suppression of civilian populations. Chemical agents that do their work silently appear to be suited to such warfare; and regretfully, there exist people in military establishments who think that chemical agents are useful tools for their cause.**\n\nWhich of the following statements best sums up the meaning of the above passage:",
     "options": [
       "Modern warfare has resulted in civil strife.",
       "Chemical agents are useful in modern warfare.",
@@ -735,7 +735,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "A relational schema for a train reservation database is given below.\n\n•. passenger(pid, pname, age)\n•. reservation(pid, class, tid)\n\n$\\overset{\\text{Passenger}}{\\begin{array}{|c|c|c|}\\hline\\\\ \\textbf{pid}& \\textbf{pname}& \\textbf{Age} \\\\\\hline 0& \\text{Sachine}& 65 \\\\ \\hline 1& \\text{Rahul}& 66 \\\\ \\hline 2& \\text{Sourav}& 67 \\\\\\hline 3& \\text{Anil}& 69 \\\\\\hline \\end{array}} \\qquad \\overset{\\text{Reservation}}{\\begin{array}{|c|c|c|}\\hline\\\\ \\textbf{pid}& \\textbf{class}& \\textbf{tid} \\\\\\hline 0& \\text{AC}& 8200 \\\\ \\hline 1& \\text{AC}& 8201 \\\\ \\hline 2& \\text{SC}& 8201 \\\\\\hline 5& \\text{AC}& 8203 \\\\\\hline1& \\text{SC}& 8204 \\\\\\hline3& \\text{AC}& 8202 \\\\\\hline \\end{array}}$\nWhat pids are returned by the following SQL query for the above instance of the tables?\n\n```sql\nSELECT pid\nFROM Reservation\nWHERE class='AC' AND\n    EXISTS (SELECT * \n            FROM Passenger \n            WHERE age>65 AND \n            Passenger.pid=Reservation.pid)\n```",
+    "text": "A relational schema for a train reservation database is given below.\n\n•. **passenger(pid, pname, age)**\n•. **reservation(pid, class, tid)**\n\n$$\\overset{\\text{Passenger}}{\\begin{array}{|c|c|c|}\\hline\\\\ \\textbf{pid}& \\textbf{pname}& \\textbf{Age} \\\\\\hline 0& \\text{Sachine}& 65 \\\\ \\hline 1& \\text{Rahul}& 66 \\\\ \\hline 2& \\text{Sourav}& 67 \\\\\\hline 3& \\text{Anil}& 69 \\\\\\hline \\end{array}} \\qquad \\overset{\\text{Reservation}}{\\begin{array}{|c|c|c|}\\hline\\\\ \\textbf{pid}& \\textbf{class}& \\textbf{tid} \\\\\\hline 0& \\text{AC}& 8200 \\\\ \\hline 1& \\text{AC}& 8201 \\\\ \\hline 2& \\text{SC}& 8201 \\\\\\hline 5& \\text{AC}& 8203 \\\\\\hline1& \\text{SC}& 8204 \\\\\\hline3& \\text{AC}& 8202 \\\\\\hline \\end{array}}$$\nWhat **pids** are returned by the following SQL query for the above instance of the tables?\n\n```sql\nSELECT pid\nFROM Reservation\nWHERE class='AC' AND\n    EXISTS (SELECT * \n            FROM Passenger \n            WHERE age>65 AND \n            Passenger.pid=Reservation.pid)\n```",
     "options": [
       "$1, 0$",
       "$1, 2$",
@@ -839,7 +839,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Consider the methods used by processes $P1$ and $P2$ for accessing their critical sections whenever needed, as given below. The initial values of shared boolean variables $S1$ and $S2$ are randomly assigned.\n$\\begin{array}{|l|l|}\\hline \\textbf{Method used by P1} & \\textbf{Method used by P2} \\\\ \\hline \\text{while (S1 == S2);} & \\text{while (S1 != S2);} \\\\ \\text{Critical Section} & \\text{Critical Section} \\\\ \\text{S1 = S2;} & \\text{S2 = not(S1);} \\\\\\hline \\end{array}$\nWhich one of the following statements describes the properties achieved?",
+    "text": "Consider the methods used by processes $P1$ and $P2$ for accessing their critical sections whenever needed, as given below. The initial values of shared boolean variables $S1$ and $S2$ are randomly assigned.\n$$\\begin{array}{|l|l|}\\hline \\textbf{Method used by P1} & \\textbf{Method used by P2} \\\\ \\hline \\text{while (S1 == S2);} & \\text{while (S1 != S2);} \\\\ \\text{Critical Section} & \\text{Critical Section} \\\\ \\text{S1 = S2;} & \\text{S2 = not(S1);} \\\\\\hline \\end{array}$$\nWhich one of the following statements describes the properties achieved?",
     "options": [
       "Mutual exclusion but not progress",
       "Progress but not mutual exclusion",
@@ -995,7 +995,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following matrix $A = \\left[\\begin{array}{cc}2 & 3\\\\x & y \\end{array}\\right]$ If the eigenvalues of A are $4$ and $8$, then",
+    "text": "Consider the following matrix $$A = \\left[\\begin{array}{cc}2 & 3\\\\x & y \\end{array}\\right]$$ If the eigenvalues of A are $4$ and $8$, then",
     "options": [
       "$x = 4$, $y = 10$",
       "$x = 5$, $y = 8$",
@@ -1099,7 +1099,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "A $5-$stage pipelined processor has Instruction Fetch (IF), Instruction Decode (ID), Operand Fetch (OF), Perform Operation (PO) and Write Operand (WO) stages. The IF, ID, OF and WO stages take $1$ clock cycle each for any instruction. The PO stage takes $1$ clock cycle for ADD and SUB instructions, $3$ clock cycles for MUL instruction and $6$ clock cycles for DIV instruction respectively. Operand forwarding is used in the pipeline. What is the number of clock cycles needed to execute the following sequence of instructions?\n\n$\\begin{array}{|c|l||} \\hline \\textbf {Instruction} & \\textbf{Meaning of instruction} \\\\\\hline \\text{$t _0$: MUL $R _2$,$R _0$,$R _1$} & \\text{R}_2 \\gets \\text{R}_0*\\text{R}_1\\\\\\hline \\text{$t _1$: DIV $R _5,R _3,R _4$} & \\text{R}_5 \\gets \\text{R}_3 ∕ \\text{R}_4\\\\\\hline \\text{$t _2$: ADD $R _2,R _5,R _2$} & \\text{R}_2 \\gets \\text{R}_5 + \\text{R}_2 \\\\\\hline t_3: \\text{SUB} \\:\\text{R}_5,\\text{R}_2,\\text{R}_6 & \\text{R}_5 \\gets \\text{R}_2 - \\text{R}_6 \\\\\\hline\\end{array}$",
+    "text": "A $5-$stage pipelined processor has Instruction Fetch (IF), Instruction Decode (ID), Operand Fetch (OF), Perform Operation (PO) and Write Operand (WO) stages. The IF, ID, OF and WO stages take $1$ clock cycle each for any instruction. The PO stage takes $1$ clock cycle for ADD and SUB instructions, $3$ clock cycles for MUL instruction and $6$ clock cycles for DIV instruction respectively. Operand forwarding is used in the pipeline. What is the number of clock cycles needed to execute the following sequence of instructions?\n\n$$\\begin{array}{|c|l||} \\hline \\textbf {Instruction} & \\textbf{Meaning of instruction} \\\\\\hline \\text{$t _0$: MUL $R _2$,$R _0$,$R _1$} & \\text{R}_2 \\gets \\text{R}_0*\\text{R}_1\\\\\\hline \\text{$t _1$: DIV $R _5,R _3,R _4$} & \\text{R}_5 \\gets \\text{R}_3 ∕ \\text{R}_4\\\\\\hline \\text{$t _2$: ADD $R _2,R _5,R _2$} & \\text{R}_2 \\gets \\text{R}_5 + \\text{R}_2 \\\\\\hline t_3: \\text{SUB} \\:\\text{R}_5,\\text{R}_2,\\text{R}_6 & \\text{R}_5 \\gets \\text{R}_2 - \\text{R}_6 \\\\\\hline\\end{array}$$",
     "options": [
       "$13$",
       "$15$",
@@ -1333,7 +1333,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following schedule for transactions $T1, T2$ and $T3:$\n\n$\\begin{array}{|c|c|c|}\\hline \\textbf{T1} & \\textbf{T2} & \\textbf{T3} \\\\\\hline \\text{Read(X)} & \\text{} & \\text{} \\\\\\hline \\text{} & \\text{Read(Y)} & \\text{} \\\\\\hline \\text{} & \\text{} & \\text{Read(Y)} \\\\\\hline \\text{} & \\text{Write(Y)} & \\text{} \\\\\\hline \\text{Write(X)} & \\text{} & \\text{} \\\\\\hline \\text{} & \\text{} & \\text{Write(X)} \\\\\\hline \\text{} & \\text{Read(X)} & \\text{} \\\\\\hline \\text{} & \\text{Write(X)} & \\text{} \\\\\\hline\\end{array}$\nWhich one of the schedules below is the correct serialization of the above?",
+    "text": "Consider the following schedule for transactions $T1, T2$ and $T3:$\n\n$$\\begin{array}{|c|c|c|}\\hline \\textbf{T1} & \\textbf{T2} & \\textbf{T3} \\\\\\hline \\text{Read(X)} & \\text{} & \\text{} \\\\\\hline \\text{} & \\text{Read(Y)} & \\text{} \\\\\\hline \\text{} & \\text{} & \\text{Read(Y)} \\\\\\hline \\text{} & \\text{Write(Y)} & \\text{} \\\\\\hline \\text{Write(X)} & \\text{} & \\text{} \\\\\\hline \\text{} & \\text{} & \\text{Write(X)} \\\\\\hline \\text{} & \\text{Read(X)} & \\text{} \\\\\\hline \\text{} & \\text{Write(X)} & \\text{} \\\\\\hline\\end{array}$$\nWhich one of the schedules below is the correct serialization of the above?",
     "options": [
       "$T1 \\to T3 \\to T2$",
       "$T2 \\to T1 \\to T3$",
@@ -1385,7 +1385,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "The following program is to be tested for statement coverage:\n\n```c\nbegin\n    if (a==b) {S1; exit;}\n    else if (c==d) {S2;}\n        else {S3; exit;}\n    S4;\nend\n```\n\nThe test cases T1, T2, T3 and T4 given below are expressed in terms of the properties satisfied by the values of variables $a,\\:b,\\:c$ and $d$. The exact values are not given.\n\nT1: a, b, c and d are all equal\n\nT2: a, b, c and d are all distinct\n\nT3: a = b and c != d\n\nT4: a != b and c = d\n\nWhich of the test suites given below ensures coverage of statements S1, S2, S3 and S4?",
+    "text": "The following program is to be tested for statement coverage:\n\n```c\nbegin\n    if (a==b) {S1; exit;}\n    else if (c==d) {S2;}\n        else {S3; exit;}\n    S4;\nend\n```\n\nThe test cases T1, T2, T3 and T4 given below are expressed in terms of the properties satisfied by the values of variables $a,\\:b,\\:c$ and $d$. The exact values are not given.\n\n**T1**: a, b, c and d are all equal\n\n**T2**: a, b, c and d are all distinct\n\n**T3**: a = b and c != d\n\n**T4**: a != b and c = d\n\nWhich of the test suites given below ensures coverage of statements S1, S2, S3 and S4?",
     "options": [
       "T1, T2, T3",
       "T2, T4",
@@ -1411,7 +1411,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "The following program consists of $3$ concurrent processes and $3$ binary semaphores. The semaphores are initialized as $S0=1, S1=0$ and $S2=0.$\n$\\begin{array}{|l|l|}\\hline \\text{Process P0} & \\text{Process P1} & \\text{Process P2} \\\\ \\hline \\text{while (true) \\{} & \\text{wait (S1);} & \\text{wait (S2);} \\\\ \\text{ wait (S0);} & \\text{release (S0);} & \\text{release (S0);} \\\\ \\text{ print ‘0';} & & \\\\ \\text{ release (S1);} & & \\\\ \\text{ release (S2);} & \\text{} & \\text{} \\\\ \\text{\\}} & \\text{} \\\\\\hline \\end{array}$\nHow many times will process $P0$ print '$0$'?",
+    "text": "The following program consists of $3$ concurrent processes and $3$ binary semaphores. The semaphores are initialized as $S0=1, S1=0$ and $S2=0.$\n$$\\begin{array}{|l|l|}\\hline \\text{Process P0} & \\text{Process P1} & \\text{Process P2} \\\\ \\hline \\text{while (true) \\{} & \\text{wait (S1);} & \\text{wait (S2);} \\\\ \\text{ wait (S0);} & \\text{release (S0);} & \\text{release (S0);} \\\\ \\text{ print ‘0';} & & \\\\ \\text{ release (S1);} & & \\\\ \\text{ release (S2);} & \\text{} & \\text{} \\\\ \\text{\\}} & \\text{} \\\\\\hline \\end{array}$$\nHow many times will process $P0$ print '$0$'?",
     "options": [
       "At least twice",
       "Exactly twice",
@@ -1541,7 +1541,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider a complete undirected graph with vertex set $\\{0, 1, 2, 3, 4\\}$. Entry $W_{ij}$ in the matrix $W$ below is the weight of the edge $\\{i, j\\}$\n\n$W=\\begin{pmatrix} 0 & 1 & 8 & 1 & 4 \\\\ 1 & 0 & 12 & 4 & 9 \\\\ 8 & 12 & 0 & 7 & 3 \\\\ 1 & 4 & 7 & 0 & 2 \\\\ 4 & 9 & 3 & 2 & 0 \\end{pmatrix}$\n\nWhat is the minimum possible weight of a spanning tree $T$ in this graph such that vertex $0$ is a leaf node in the tree $T$?",
+    "text": "Consider a complete undirected graph with vertex set $\\{0, 1, 2, 3, 4\\}$. Entry $W_{ij}$ in the matrix $W$ below is the weight of the edge $\\{i, j\\}$\n\n$$W=\\begin{pmatrix} 0 & 1 & 8 & 1 & 4 \\\\ 1 & 0 & 12 & 4 & 9 \\\\ 8 & 12 & 0 & 7 & 3 \\\\ 1 & 4 & 7 & 0 & 2 \\\\ 4 & 9 & 3 & 2 & 0 \\end{pmatrix}$$\n\nWhat is the minimum possible weight of a spanning tree $T$ in this graph such that vertex $0$ is a leaf node in the tree $T$?",
     "options": [
       "$7$",
       "$8$",
@@ -1567,7 +1567,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider a complete undirected graph with vertex set $\\{0, 1, 2, 3, 4\\}$. Entry $W_{ij}$ in the matrix $W$ below is the weight of the edge $\\{i, j\\}$\n\n$W=\\begin{pmatrix} 0 & 1 & 8 & 1 & 4 \\\\ 1 & 0 & 12 & 4 & 9 \\\\ 8 & 12 & 0 & 7 & 3 \\\\ 1 & 4 & 7 & 0 & 2 \\\\ 4 & 9 & 3 & 2 & 0 \\end{pmatrix}$\n\nWhat is the minimum possible weight of a path $P$ from vertex $1$ to vertex $2$ in this graph such that $P$ contains at most $3$ edges?",
+    "text": "Consider a complete undirected graph with vertex set $\\{0, 1, 2, 3, 4\\}$. Entry $W_{ij}$ in the matrix $W$ below is the weight of the edge $\\{i, j\\}$\n\n$$W=\\begin{pmatrix} 0 & 1 & 8 & 1 & 4 \\\\ 1 & 0 & 12 & 4 & 9 \\\\ 8 & 12 & 0 & 7 & 3 \\\\ 1 & 4 & 7 & 0 & 2 \\\\ 4 & 9 & 3 & 2 & 0 \\end{pmatrix}$$\n\nWhat is the minimum possible weight of a path $P$ from vertex $1$ to vertex $2$ in this graph such that $P$ contains at most $3$ edges?",
     "options": [
       "$7$",
       "$8$",
@@ -1593,7 +1593,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "A hash table of length $10$ uses open addressing with hash function $h(k) = k \\mod 10$, and linear probing. After inserting $6$ values into an empty hash table, the table is shown as below\n\n$\\begin{array}{|l|l|}\\hline \\text{0} & \\text{} \\\\ \\hline \\text{1} & \\text{} \\\\\\hline \\text{2} & \\text{42} \\\\ \\hline \\text{3} & \\text{23} \\\\\\hline \\text{4} & \\text{34} \\\\\\hline \\text{5} & \\text{52} \\\\\\hline \\text{6} & \\text{46} \\\\\\hline \\text{7} & \\text{33} \\\\\\hline \\text{8} & \\text{} \\\\\\hline \\text{9} & \\text{} \\\\\\hline \\end{array}$\n\nWhich one of the following choices gives a possible order in which the key values could have been inserted in the table?",
+    "text": "A hash table of length $10$ uses open addressing with hash function $h(k) = k \\mod 10$, and linear probing. After inserting $6$ values into an empty hash table, the table is shown as below\n\n$$\\begin{array}{|l|l|}\\hline \\text{0} & \\text{} \\\\ \\hline \\text{1} & \\text{} \\\\\\hline \\text{2} & \\text{42} \\\\ \\hline \\text{3} & \\text{23} \\\\\\hline \\text{4} & \\text{34} \\\\\\hline \\text{5} & \\text{52} \\\\\\hline \\text{6} & \\text{46} \\\\\\hline \\text{7} & \\text{33} \\\\\\hline \\text{8} & \\text{} \\\\\\hline \\text{9} & \\text{} \\\\\\hline \\end{array}$$\n\nWhich one of the following choices gives a possible order in which the key values could have been inserted in the table?",
     "options": [
       "$46, 42, 34, 52, 23, 33$",
       "$34, 42, 23, 52, 33, 46$",
@@ -1619,7 +1619,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "A hash table of length $10$ uses open addressing with hash function $h(k) = k \\: \\mod \\: 10$, and linear probing. After inserting $6$ values into an empty hash table, the table is shown as below\n$\\begin{array}{|l|l|}\\hline \\text{0} & \\text{} \\\\ \\hline \\text{1} & \\text{} \\\\\\hline \\text{2} & \\text{42} \\\\ \\hline \\text{3} & \\text{23} \\\\\\hline \\text{4} & \\text{34} \\\\\\hline \\text{5} & \\text{52} \\\\\\hline \\text{6} & \\text{46} \\\\\\hline \\text{7} & \\text{33} \\\\\\hline \\text{8} & \\text{} \\\\\\hline \\text{9} & \\text{} \\\\\\hline \\end{array}$\n\nHow many different insertion sequences of the key values using the same hash function and linear probing will result in the hash table shown above?",
+    "text": "A hash table of length $10$ uses open addressing with hash function $h(k) = k \\: \\mod \\: 10$, and linear probing. After inserting $6$ values into an empty hash table, the table is shown as below\n$$\\begin{array}{|l|l|}\\hline \\text{0} & \\text{} \\\\ \\hline \\text{1} & \\text{} \\\\\\hline \\text{2} & \\text{42} \\\\ \\hline \\text{3} & \\text{23} \\\\\\hline \\text{4} & \\text{34} \\\\\\hline \\text{5} & \\text{52} \\\\\\hline \\text{6} & \\text{46} \\\\\\hline \\text{7} & \\text{33} \\\\\\hline \\text{8} & \\text{} \\\\\\hline \\text{9} & \\text{} \\\\\\hline \\end{array}$$\n\nHow many different insertion sequences of the key values using the same hash function and linear probing will result in the hash table shown above?",
     "options": [
       "$10$",
       "$20$",

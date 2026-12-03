@@ -189,7 +189,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "Which one of the following options is correct for the given data in the table?\n\n$\\begin{array}{|c|c|c|c|c|} \\hline \\text{Iteration (i)} & \\text{0} & \\text{1} & \\text{2} & \\text{3} \\\\ \\hline \\text{Input (I)} & \\text{20} & \\text{-4} & \\text{10} & \\text{15} \\\\ \\hline \\text{Output (X)} & \\text{20} & \\text{16} & \\text{26} & \\text{41} \\\\ \\hline \\text{Output (Y)} & \\text{20} & \\text{-80} & \\text{-800} & \\text{-12000} \\\\ \\hline \\end{array}$",
+    "text": "Which one of the following options is correct for the given data in the table?\n\n$$\\begin{array}{|c|c|c|c|c|} \\hline \\text{Iteration (i)} & \\text{0} & \\text{1} & \\text{2} & \\text{3} \\\\ \\hline \\text{Input (I)} & \\text{20} & \\text{-4} & \\text{10} & \\text{15} \\\\ \\hline \\text{Output (X)} & \\text{20} & \\text{16} & \\text{26} & \\text{41} \\\\ \\hline \\text{Output (Y)} & \\text{20} & \\text{-80} & \\text{-800} & \\text{-12000} \\\\ \\hline \\end{array}$$",
     "options": [
       "$X(i) = X(i-1)+I(i); \\: \\: Y(i) = Y(i-1)I(i); \\: \\: i>0$",
       "$X(i) = X(i-1)I(i); \\: \\: Y(i) = Y(i-1)+I(i); \\: \\: i>0$",
@@ -395,7 +395,7 @@
     "session": "Set 2",
     "type": "MSQ",
     "marks": 1,
-    "text": "Consider the two lists List I and List II given below:\n\n$ \\begin{array}{|l|l|} \\hline \\textbf{List I} & \\textbf{List II} \\\\ \\hline \\text{Context-free languages} & \\text{Closed under union} \\\\ \\hline \\text{Recursive languages} & \\text{Not closed under complementation} \\\\ \\hline \\text{Regular languages} & \\text{Closed under intersection} \\\\ \\hline \\end{array} $\n\nFor matching of items in List I with those in List II, which of the following option(s) is/are CORRECT?",
+    "text": "Consider the two lists List I and List II given below:\n\n$$\\begin{array}{|l|l|} \\hline \\textbf{List I} & \\textbf{List II} \\\\ \\hline \\text{Context-free languages} & \\text{Closed under union} \\\\ \\hline \\text{Recursive languages} & \\text{Not closed under complementation} \\\\ \\hline \\text{Regular languages} & \\text{Closed under intersection} \\\\ \\hline \\end{array}$$\n\nFor matching of items in List I with those in List II, which of the following option(s) is/are CORRECT?",
     "options": [
       "(i) - (a), (ii) - (b), and (iii) - (c)",
       "(i) - (b), (ii) - (a), and (iii) - (c)",
@@ -737,7 +737,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Consider the routing protocols given in List I and the names given in List II:\n$\\begin{array}{|ll|ll|}\\hline & \\textbf{List I} & & \\textbf{List II} \\\\\\hline \\text{(i)} & \\text{Distance Vector routing} & \\text{(a)}& \\text{Bellman-Ford} \\\\\\hline \\text{(ii)}& \\text{Link state routing} & \\text{(b)} & \\text{Dijkstra} \\\\\\hline \\end{array}$\n\nFor matching of items in List I with those in List II, which ONE of the following options is CORRECT?",
+    "text": "Consider the routing protocols given in **List I **and the names given in **List II**:\n$$\\begin{array}{|ll|ll|}\\hline & \\textbf{List I} & & \\textbf{List II} \\\\\\hline \\text{(i)} & \\text{Distance Vector routing} & \\text{(a)}& \\text{Bellman-Ford} \\\\\\hline \\text{(ii)}& \\text{Link state routing} & \\text{(b)} & \\text{Dijkstra} \\\\\\hline \\end{array}$$\n\nFor matching of items in **List I ** with those in **List II**, which ONE of the following options is CORRECT?",
     "options": [
       "(i) - (a) and (ii) - (b)",
       "(i) - (a) and (ii) - (a)",
@@ -843,7 +843,7 @@
     "marks": 1,
     "text": "Consider a binary tree $T$ in which every node has either zero or two children. Let $n>0$ be the number of nodes in $T$.\n\nWhich ONE of the following is the number of nodes in $T$ that have exactly two children?",
     "options": [
-      "$\\frac{n-2}{2} $",
+      "$\\frac{n-2}{2}$",
       "$\\frac{n-1}{2}$",
       "$\\frac{n}{2}$",
       "$\\frac{n+1}{2}$"
@@ -1019,7 +1019,7 @@
     "session": "Set 2",
     "type": "NAT",
     "marks": 2,
-    "text": "An application executes $6.4 \\times 10^{8}$ number of instructions in $6.3$ seconds. There are four types of instructions, the details of which are given in the table. The duration of a clock cycle in nanoseconds is __________. (rounded off to one decimal place) $\\begin{array}{|c|c|c|} \\hline \\text{Instruction type} & \\text{Clock cycles required per} \\\\& \\text{instruction (CPI)} & \\text{Number of instructions executed} \\\\ \\hline \\text{Branch} & \\text{2} & 2.25 × 10^8 \\\\ \\hline \\text{Load} & \\text{5} & 1.20 \\times 10^8 \\\\ \\hline \\text{Store} & \\text{4} & 1.65 \\times 10^{8} \\\\ \\hline \\text{Arithmetic} & \\text{3} & 1.30 \\times 10^8 \\\\ \\hline \\end{array}$",
+    "text": "An application executes $6.4 \\times 10^{8}$ number of instructions in $6.3$ seconds. There are four types of instructions, the details of which are given in the table. The duration of a clock cycle in nanoseconds is __________. (rounded off to one decimal place) $$\\begin{array}{|c|c|c|} \\hline \\text{Instruction type} & \\text{Clock cycles required per} \\\\& \\text{instruction (CPI)} & \\text{Number of instructions executed} \\\\ \\hline \\text{Branch} & \\text{2} & 2.25 × 10^8 \\\\ \\hline \\text{Load} & \\text{5} & 1.20 \\times 10^8 \\\\ \\hline \\text{Store} & \\text{4} & 1.65 \\times 10^{8} \\\\ \\hline \\text{Arithmetic} & \\text{3} & 1.30 \\times 10^8 \\\\ \\hline \\end{array}$$",
     "options": [],
     "answer": [
       "3"
@@ -1069,7 +1069,7 @@
     "session": "Set 2",
     "type": "NAT",
     "marks": 2,
-    "text": "Consider the following algorithm someAlgo that takes an undirected graph $G$ as input. someAlgo (G)\n\n1. Let $v$ be any vertex in $G$. Run BFS on $G$ starting at $v$. Let $u$ be a vertex in $G$ at maximum distance from $v$ as given by the BFS.\n2. Run BFS on $G$ again with $u$ as the starting vertex. Let $z$ be the vertex at maximum distance from $u$ as given by the BFS.\n3. Output the distance between $u$ and $z$ in $G$.\n\nThe output of someAlgo ( $T$ ) for the tree shown in the given figure is ___________. (Answer in integer)\n\n![Question diagram](/questions/gate-2025-set-2/diagram-09.png)",
+    "text": "Consider the following algorithm **someAlgo** that takes an undirected graph $G$ as input. **someAlgo** (G)\n\n1. Let $v$ be any vertex in $G$. Run BFS on $G$ starting at $v$. Let $u$ be a vertex in $G$ at maximum distance from $v$ as given by the BFS.\n2. Run BFS on $G$ again with $u$ as the starting vertex. Let $z$ be the vertex at maximum distance from $u$ as given by the BFS.\n3. Output the distance between $u$ and $z$ in $G$.\n\nThe output of **someAlgo** ( $T$ ) for the tree shown in the given figure is ___________. (Answer in integer)\n\n![Question diagram](/questions/gate-2025-set-2/diagram-09.png)",
     "options": [],
     "answer": [
       "6"
@@ -1119,7 +1119,7 @@
     "session": "Set 2",
     "type": "NAT",
     "marks": 2,
-    "text": "In a $\\mathrm{B}^{+}$- tree where each node can hold at most four key values, a root to leaf path consists of the following nodes: $ \\mathrm{A}=(49,77,83,-), \\mathrm{B}=(7,19,33,44), \\mathrm{C}=\\left(20^{*}, 22^{*}, 25^{*}, 26^{*}\\right) $ The $*$-marked keys signify that these are data entries in a leaf. Assume that a pointer between keys $k_{1}$ and $k_{2}$ points to a subtree containing keys in $\\left[k_{1}, k_{2}\\right)$, and that when a leaf is created, the smallest key in it is copied up into its parent. A record with key value $23$ is inserted into the $\\mathrm{B}^{+}$- tree. The smallest key value in the parent of the leaf that contains $25^{*}$ is __________. (Answer in integer)",
+    "text": "In a $\\mathrm{B}^{+}$- tree where each node can hold at most four key values, a root to leaf path consists of the following nodes: $$\\mathrm{A}=(49,77,83,-), \\mathrm{B}=(7,19,33,44), \\mathrm{C}=\\left(20^{*}, 22^{*}, 25^{*}, 26^{*}\\right)$$ The $*$-marked keys signify that these are data entries in a leaf. Assume that a pointer between keys $k_{1}$ and $k_{2}$ points to a subtree containing keys in $\\left[k_{1}, k_{2}\\right)$, and that when a leaf is created, the smallest key in it is copied up into its parent. A record with key value $23$ is inserted into the $\\mathrm{B}^{+}$- tree. The smallest key value in the parent of the leaf that contains $25^{*}$ is __________. (Answer in integer)",
     "options": [],
     "answer": [
       "33"
@@ -1222,7 +1222,7 @@
     "session": "Set 2",
     "type": "MSQ",
     "marks": 2,
-    "text": "Consider the database transactions T1 and T2 , and data items X and Y . Which of the schedule(s) is/are conflict serializable?\n\n$\\begin{array}{|ll|} \\hline \\textbf{Transaction T1} \\\\ \\text{R1(X)} \\\\ \\text{W1(Y)} \\\\ \\text{R1(X)} \\\\ \\text{W1(X)} \\\\ \\text{COMMIT(T1)} \\\\\\hline \\end{array} \\quad \\begin{array}{|ll|} \\hline \\textbf{Transaction T2} \\\\ \\text{W2(X)} \\\\ \\text{W2(Y)} \\\\ \\text{COMMIT(T2)} \\\\\\hline \\end{array} $",
+    "text": "Consider the database transactions T1 and T2 , and data items X and Y . Which of the schedule(s) is/are conflict serializable?\n\n$$\\begin{array}{|ll|} \\hline \\textbf{Transaction T1} \\\\ \\text{R1(X)} \\\\ \\text{W1(Y)} \\\\ \\text{R1(X)} \\\\ \\text{W1(X)} \\\\ \\text{COMMIT(T1)} \\\\\\hline \\end{array} \\quad \\begin{array}{|ll|} \\hline \\textbf{Transaction T2} \\\\ \\text{W2(X)} \\\\ \\text{W2(Y)} \\\\ \\text{COMMIT(T2)} \\\\\\hline \\end{array}$$",
     "options": [
       "R1(X), W2(X), W1(Y), W2(Y), R1(X), W1(X), COMMIT(T2), COMMIT(T1)",
       "W2(X), R1(X), W2(Y), W1(Y), R1(X), COMMIT(T2), W1(X), COMMIT(T1)",
@@ -1330,7 +1330,7 @@
     "session": "Set 2",
     "type": "MSQ",
     "marks": 2,
-    "text": "Three floating point numbers $X, Y$, and $Z$ are stored in three registers $\\mathrm{R}_{\\mathrm{X}}, \\mathrm{R}_{\\mathrm{Y}}$, and $\\mathrm{R}_{\\mathrm{Z}}$, respectively in $IEEE$ $754$ single precision format as given below in hexadecimal:\n\n$\\mathrm{R}_{\\mathrm{X}}=0 \\mathrm{xC} 1100000, \\mathrm{R}_{\\mathrm{Y}}=0 \\mathrm{x} 40 \\mathrm{C} 00000, \\text { and } \\mathrm{R}_{\\mathrm{Z}}=0 \\mathrm{x} 41400000$\n\nWhich of the following option(s) is/are CORRECT?",
+    "text": "Three floating point numbers $X, Y$, and $Z$ are stored in three registers $\\mathrm{R}_{\\mathrm{X}}, \\mathrm{R}_{\\mathrm{Y}}$, and $\\mathrm{R}_{\\mathrm{Z}}$, respectively in $IEEE$ $754$ single precision format as given below in hexadecimal:\n\n$$\\mathrm{R}_{\\mathrm{X}}=0 \\mathrm{xC} 1100000, \\mathrm{R}_{\\mathrm{Y}}=0 \\mathrm{x} 40 \\mathrm{C} 00000, \\text { and } \\mathrm{R}_{\\mathrm{Z}}=0 \\mathrm{x} 41400000$$\n\nWhich of the following option(s) is/are CORRECT?",
     "options": [
       "$4(X+Y)+Z=0$",
       "$2 Y-Z=0$",
@@ -1385,7 +1385,7 @@
     "session": "Set 2",
     "type": "MSQ",
     "marks": 2,
-    "text": "Consider a demand paging system with three frames, and the following page reference string: 1 2 3 4 5 4 1 6 4 5 1 3 2 . The contents of the frames are as follows initially and after each reference (from left to right):\n$ \\begin{array}{|c|lllllllllllll|} \\hline \\text{initially} & \\text{after} \\\\ \\hline -&1^* &2^* & 3^* & 4^* & 5^* & 4 & 1 & 6^* & 4 & 5 & 1^* & 3^* & 2^* \\\\ \\hline -&1 & 1 & 1 & 1 & 1 & 1 & 1 & 6 & 6 & 6 & 6 & 6 & 2 \\\\ \\hline -&- & 2 & 2 & 4 & 4 & 4 & 4 & 4 & 4 & 4 & 1 & 1 & 1 \\\\ \\hline -&- & - & 3 & 3 & 5 & 5 & 5 & 5 & 5 & 5 & 5 & 3 & 3 \\\\\\hline \\end{array}$\nThe *-marked references cause page replacements.\n\nWhich one or more of the following could be the page replacement policy/policies in use?",
+    "text": "Consider a demand paging system with three frames, and the following page reference string: 1 2 3 4 5 4 1 6 4 5 1 3 2 . The contents of the frames are as follows initially and after each reference (from left to right):\n$$\\begin{array}{|c|lllllllllllll|} \\hline \\text{initially} & \\text{after} \\\\ \\hline -&1^* &2^* & 3^* & 4^* & 5^* & 4 & 1 & 6^* & 4 & 5 & 1^* & 3^* & 2^* \\\\ \\hline -&1 & 1 & 1 & 1 & 1 & 1 & 1 & 6 & 6 & 6 & 6 & 6 & 2 \\\\ \\hline -&- & 2 & 2 & 4 & 4 & 4 & 4 & 4 & 4 & 4 & 1 & 1 & 1 \\\\ \\hline -&- & - & 3 & 3 & 5 & 5 & 5 & 5 & 5 & 5 & 5 & 3 & 3 \\\\\\hline \\end{array}$$\nThe *-marked references cause page replacements.\n\nWhich one or more of the following could be the page replacement policy/policies in use?",
     "options": [
       "Least Recently Used page replacement policy",
       "Least Frequently Used page replacement policy",
@@ -1411,7 +1411,7 @@
     "session": "Set 2",
     "type": "MSQ",
     "marks": 2,
-    "text": "Consider the following relational schema along with all the functional dependencies that hold on them.\n$ \\begin{array}{l} R 1(A, B, C, D, E):\\{D \\rightarrow E, E A \\rightarrow B, E B \\rightarrow C\\} \\\\ R 2(A, B, C, D):\\{A \\rightarrow D, A \\rightarrow B, C \\rightarrow A\\} \\end{array} $\n\nWhich of the following statement(s) is/are TRUE?",
+    "text": "Consider the following relational schema along with all the functional dependencies that hold on them.\n$$\\begin{array}{l} R 1(A, B, C, D, E):\\{D \\rightarrow E, E A \\rightarrow B, E B \\rightarrow C\\} \\\\ R 2(A, B, C, D):\\{A \\rightarrow D, A \\rightarrow B, C \\rightarrow A\\} \\end{array}$$\n\nWhich of the following statement(s) is/are TRUE?",
     "options": [
       "$R 1$ is in $3$ NF",
       "$R 2$ is in $3$ NF",
@@ -1464,7 +1464,7 @@
     "session": "Set 2",
     "type": "MSQ",
     "marks": 2,
-    "text": "Consider a system of linear equations $P X=Q$ where $P \\in \\mathbb{R}^{3 \\times 3}$ and $\\mathrm{Q} \\in \\mathbb{R}^{3 \\times 1}$. Suppose $P$ has an LU decomposition, $P=L U$, where\n$ L=\\left[\\begin{array}{ccc} 1 & 0 & 0 \\\\ l_{21} & 1 & 0 \\\\ l_{31} & l_{32} & 1 \\end{array}\\right] \\text { and } U=\\left[\\begin{array}{ccc} u_{11} & u_{12} & u_{13} \\\\ 0 & u_{22} & u_{23} \\\\ 0 & 0 & u_{33} \\end{array}\\right] \\text {. } $\n\nWhich of the following statement(s) is/are TRUE?",
+    "text": "Consider a system of linear equations $P X=Q$ where $P \\in \\mathbb{R}^{3 \\times 3}$ and $\\mathrm{Q} \\in \\mathbb{R}^{3 \\times 1}$. Suppose $P$ has an LU decomposition, $P=L U$, where\n$$L=\\left[\\begin{array}{ccc} 1 & 0 & 0 \\\\ l_{21} & 1 & 0 \\\\ l_{31} & l_{32} & 1 \\end{array}\\right] \\text { and } U=\\left[\\begin{array}{ccc} u_{11} & u_{12} & u_{13} \\\\ 0 & u_{22} & u_{23} \\\\ 0 & 0 & u_{33} \\end{array}\\right] \\text {. }$$\n\nWhich of the following statement(s) is/are TRUE?",
     "options": [
       "The system $P X=Q$ can be solved by first solving $L Y=Q$ and then $U X=Y$.",
       "If $P$ is invertible, then both $L$ and $U$ are invertible.",
@@ -1572,7 +1572,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "Given a Context-Free Grammar $\\text{G}$ as follows:\n$ \\begin{array}{l} S \\rightarrow A a|b A c| d c \\mid b d a \\\\ A \\rightarrow d \\end{array} $\n\nWhich ONE of the following statements is TRUE?",
+    "text": "Given a Context-Free Grammar $\\text{G}$ as follows:\n$$\\begin{array}{l} S \\rightarrow A a|b A c| d c \\mid b d a \\\\ A \\rightarrow d \\end{array}$$\n\nWhich ONE of the following statements is TRUE?",
     "options": [
       "$\\text{G}$ is neither $\\operatorname{LALR}(1)$ nor $\\operatorname{SLR}(1)$",
       "$\\text{G}$ is $\\text{CLR(1)}$, not $\\text{LALR(1)}$",

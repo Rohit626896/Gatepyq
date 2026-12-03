@@ -33,7 +33,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "A survey for a certain year found that $90\\%$ of pregnant women received medical care at least once before giving birth. Of these women, $60\\%$ received medical care from doctors, while $40\\%$ received medical care from other healthcare providers.\n\nGiven this information, which one of the following statements can be inferred with certainty?",
+    "text": "A survey for a certain year found that $90\\%$ of pregnant women received medical care at least once before giving birth. Of these women, $60\\%$ received medical care from doctors, while $40\\%$ received medical care from other healthcare providers.\n\nGiven this information, which one of the following statements can be inferred with* certainty*?",
     "options": [
       "More than half of the pregnant women received medical care at least once from a doctor.",
       "Less than half of the pregnant women received medical care at least once from a doctor.",
@@ -216,7 +216,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider two functions of time $(t),$\n$\\begin{gathered} f(t)=0.01 t^2 \\\\ g(t)=4 t \\end{gathered}$\nwhere $0<t<\\infty.$\n\nNow consider the following two statements:\n\ni. For some $t>0, g(t)>f(t)$.\nii. There exists a $T,$ such that $f(t)>g(t)$ for all $t>T$.\n\nWhich one of the following options is $\\text{TRUE}?$",
+    "text": "Consider two functions of time $(t),$\n$$\\begin{gathered} f(t)=0.01 t^2 \\\\ g(t)=4 t \\end{gathered}$$\nwhere $0<t<\\infty.$\n\nNow consider the following two statements:\n\ni. For some $t>0, g(t)>f(t)$.\nii. There exists a $T,$ such that $f(t)>g(t)$ for all $t>T$.\n\nWhich one of the following options is $\\text{TRUE}?$",
     "options": [
       "only (i) is correct",
       "only (ii) is correct",
@@ -242,7 +242,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "The country of Zombieland is in distress since more than $75 \\%$ of its working population is suffering from serious health issues. Studies conducted by competent health experts concluded that a complete lack of physical exercise among its working population was one of the leading causes of their health issues. As one of the measures to address the problem, the Government of Zombieland has decided to provide monetary incentives to those who ride bicycles to work.\n\nBased only on the information provided above, which one of the following statements can be logically inferred with certainty?",
+    "text": "The country of Zombieland is in distress since more than $75 \\%$ of its working population is suffering from serious health issues. Studies conducted by competent health experts concluded that a complete lack of physical exercise among its working population was one of the leading causes of their health issues. As one of the measures to address the problem, the Government of Zombieland has decided to provide monetary incentives to those who ride bicycles to work.\n\nBased only on the information provided above, which one of the following statements can be logically inferred with *certainty*?",
     "options": [
       "All the working population of Zombieland will henceforth ride bicycles to work.",
       "Riding bicycles will ensure that all of the working population of Zombieland is free of health issues.",
@@ -368,7 +368,7 @@
     "session": "Main",
     "type": "NAT",
     "marks": 1,
-    "text": "The value of the definite integral $\\int_{-3}^{3} \\int_{-2}^{2} \\int_{-1}^{1}\\left(4 x^{2} y-z^{3}\\right) \\mathrm{d} z \\mathrm{~d} y \\mathrm{~d} x$ is _________. (Rounded off to the nearest integer)",
+    "text": "The value of the definite integral $$\\int_{-3}^{3} \\int_{-2}^{2} \\int_{-1}^{1}\\left(4 x^{2} y-z^{3}\\right) \\mathrm{d} z \\mathrm{~d} y \\mathrm{~d} x$$ is _________. (Rounded off to the nearest integer)",
     "options": [],
     "answer": [
       "0"
@@ -445,7 +445,7 @@
     "session": "Main",
     "type": "MSQ",
     "marks": 1,
-    "text": "Let $\\qquad f(x)=x^{3}+15 x^{2}-33 x-36$\nbe a real-valued function.\n\nWhich of the following statements is/are $\\text{TRUE}?$",
+    "text": "Let $$\\qquad f(x)=x^{3}+15 x^{2}-33 x-36$$\nbe a real-valued function.\n\nWhich of the following statements is/are $\\text{TRUE}?$",
     "options": [
       "$f(x)$ does not have a local maximum.",
       "$f(x)$ has a local maximum.",
@@ -499,7 +499,7 @@
     "session": "Main",
     "type": "MSQ",
     "marks": 1,
-    "text": "Geetha has a conjecture about integers, which is of the form\n$\\forall x(P(x) \\Longrightarrow \\exists y Q(x, y)),$\nwhere $P$ is a statement about integers, and $Q$ is a statement about pairs of integers. Which of the following (one or more) option(s) would imply Geetha's conjecture?",
+    "text": "Geetha has a conjecture about integers, which is of the form\n$$\\forall x(P(x) \\Longrightarrow \\exists y Q(x, y)),$$\nwhere $P$ is a statement about integers, and $Q$ is a statement about pairs of integers. Which of the following (one or more) option(s) would *imply *Geetha's conjecture?",
     "options": [
       "$\\exists x(P(x) \\wedge \\forall y Q(x, y))$",
       "$\\forall x \\forall y Q(x, y)$",
@@ -688,7 +688,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Consider the following definition of a lexical token $\\textbf{id}$ for an identifier in a programming language, using extended regular expressions:\n$\\begin{array}{ll} \\textbf{ letter } & \\rightarrow[\\mathrm{A}-\\mathrm{Za}-\\mathrm{z}] \\\\ \\textbf{ digit } & \\rightarrow[0-9] \\\\ \\textbf{ id } & \\rightarrow \\textbf{ letter }(\\textbf{ letter } \\mid \\textbf{ digit })^{*} \\end{array}$\nWhich one of the following Non-deterministic Finite-state Automata with $\\epsilon$-transitions accepts the set of valid identifiers? (A double-circle denotes a final state)",
+    "text": "Consider the following definition of a lexical token $\\textbf{id}$ for an identifier in a programming language, using extended regular expressions:\n$$\\begin{array}{ll} \\textbf{ letter } & \\rightarrow[\\mathrm{A}-\\mathrm{Za}-\\mathrm{z}] \\\\ \\textbf{ digit } & \\rightarrow[0-9] \\\\ \\textbf{ id } & \\rightarrow \\textbf{ letter }(\\textbf{ letter } \\mid \\textbf{ digit })^{*} \\end{array}$$\nWhich one of the following Non-deterministic Finite-state Automata with $\\epsilon$-transitions accepts the set of valid identifiers? (A double-circle denotes a final state)",
     "options": [
       "![Question diagram](/questions/gate-cse-2023-main/diagram-04.png)",
       "![Question diagram](/questions/gate-cse-2023-main/diagram-05.png)",
@@ -714,7 +714,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Let\n$A=\\left[\\begin{array}{llll} 1 & 2 & 3 & 4 \\\\ 4 & 1 & 2 & 3 \\\\ 3 & 4 & 1 & 2 \\\\ 2 & 3 & 4 & 1 \\end{array}\\right]$\nand\n$B=\\left[\\begin{array}{llll} 3 & 4 & 1 & 2 \\\\ 4 & 1 & 2 & 3 \\\\ 1 & 2 & 3 & 4 \\\\ 2 & 3 & 4 & 1 \\end{array}\\right]$\nLet $\\operatorname{det}(A)$ and $\\operatorname{det}(B)$ denote the determinants of the matrices $A$ and $B,$ respectively.\n\nWhich one of the options given below is $\\text{TRUE}?$",
+    "text": "Let\n$$A=\\left[\\begin{array}{llll} 1 & 2 & 3 & 4 \\\\ 4 & 1 & 2 & 3 \\\\ 3 & 4 & 1 & 2 \\\\ 2 & 3 & 4 & 1 \\end{array}\\right]$$\nand\n$$B=\\left[\\begin{array}{llll} 3 & 4 & 1 & 2 \\\\ 4 & 1 & 2 & 3 \\\\ 1 & 2 & 3 & 4 \\\\ 2 & 3 & 4 & 1 \\end{array}\\right]$$\nLet $\\operatorname{det}(A)$ and $\\operatorname{det}(B)$ denote the determinants of the matrices $A$ and $B,$ respectively.\n\nWhich one of the options given below is $\\text{TRUE}?$",
     "options": [
       "$\\operatorname{det}(A)=\\operatorname{det}(B)$",
       "$\\operatorname{det}(B)=-\\operatorname{det}(A)$",
@@ -792,7 +792,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "The Lucas sequence $L_{n}$ is defined by the recurrence relation:\n$L_{n}=L_{n-1}+L_{n-2}, \\quad \\text { for } \\quad n \\geq 3,$\nwith $L_{1}=1$ and $L_{2}=3$.\n\nWhich one of the options given is TRUE?",
+    "text": "The Lucas sequence $L_{n}$ is defined by the recurrence relation:\n$$L_{n}=L_{n-1}+L_{n-2}, \\quad \\text { for } \\quad n \\geq 3,$$\nwith $L_{1}=1$ and $L_{2}=3$.\n\nWhich one of the options given is TRUE?",
     "options": [
       "$L_{n}=\\left(\\frac{1+\\sqrt{5}}{2}\\right)^{n}+\\left(\\frac{1-\\sqrt{5}}{2}\\right)^{n}$",
       "$L_{n}=\\left(\\frac{1+\\sqrt{5}}{2}\\right)^{n}-\\left(\\frac{1-\\sqrt{5}}{3}\\right)^{n}$",
@@ -896,7 +896,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Consider the following statements regarding the front-end and back-end of a compiler.\n\nS1: The front-end includes phases that are independent of the target hardware.\nS2: The back-end includes phases that are specific to the target hardware.\nS3: The back-end includes phases that are specific to the programming language used in the source code.\n\nIdentify the CORRECT option.",
+    "text": "Consider the following statements regarding the front-end and back-end of a compiler.\n\n**S1: **The front-end includes phases that are independent of the target hardware.\n**S2: **The back-end includes phases that are specific to the target hardware.\n**S3: **The back-end includes phases that are specific to the programming language used in the source code.\n\nIdentify the CORRECT option.",
     "options": [
       "Only $\\mathbf{S 1}$ is TRUE.",
       "Only $\\mathbf{S 1}$ and $\\mathbf{S 2}$ are TRUE.",
@@ -922,7 +922,7 @@
     "session": "Main",
     "type": "NAT",
     "marks": 2,
-    "text": "The forwarding table of a router is shown below. $\\begin{array}{|l|l|c|} \\hline \\textbf{Subnet Number} & \\textbf{Subnet Mask} & \\textbf{Interface ID} \\\\ \\hline 200.150 .0 .0 & 255.255 .0 .0 & 1 \\\\ \\hline 200.150 .64 .0 & 255.255 .224 .0 & 2 \\\\ \\hline 200.150 .68 .0 & 255.255 .255 .0 & 3 \\\\ \\hline 200.150 .68 .64 & 255.255 .255 .224 & 4 \\\\ \\hline \\text{Default} & & 0 \\\\ \\hline \\end{array}$ A packet addressed to a destination address $200.150 .68 .118$ arrives at the router. It will be forwarded to the interface with $\\text{ID}$ __________.",
+    "text": "The forwarding table of a router is shown below. $$\\begin{array}{|l|l|c|} \\hline \\textbf{Subnet Number} & \\textbf{Subnet Mask} & \\textbf{Interface ID} \\\\ \\hline 200.150 .0 .0 & 255.255 .0 .0 & 1 \\\\ \\hline 200.150 .64 .0 & 255.255 .224 .0 & 2 \\\\ \\hline 200.150 .68 .0 & 255.255 .255 .0 & 3 \\\\ \\hline 200.150 .68 .64 & 255.255 .255 .224 & 4 \\\\ \\hline \\text{Default} & & 0 \\\\ \\hline \\end{array}$$ A packet addressed to a destination address $200.150 .68 .118$ arrives at the router. It will be forwarded to the interface with $\\text{ID}$ __________.",
     "options": [],
     "answer": [
       "3"
@@ -972,7 +972,7 @@
     "session": "Main",
     "type": "NAT",
     "marks": 2,
-    "text": "Consider the language $L$ over the alphabet $\\{0,1\\}$, given below: $L=\\left\\{w \\in\\{0,1\\}^{*} \\mid w \\text { does not contain three or more consecutive } 1 \\text { 's }\\right\\} .$ The minimum number of states in a Deterministic Finite-State Automaton $\\text{(DFA)}$ for $L$ is ____________.",
+    "text": "Consider the language $L$ over the alphabet $\\{0,1\\}$, given below: $$L=\\left\\{w \\in\\{0,1\\}^{*} \\mid w \\text { does not contain three or more consecutive } 1 \\text { 's }\\right\\} .$$ The minimum number of states in a Deterministic Finite-State Automaton $\\text{(DFA)}$ for $L$ is ____________.",
     "options": [],
     "answer": [
       "4"
@@ -1047,7 +1047,7 @@
     "session": "Main",
     "type": "NAT",
     "marks": 2,
-    "text": "Consider the syntax directed translation given by the following grammar and semantic rules. Here $N, I, F$ and $B$ are non-terminals. $N$ is the starting non-terminal, and $\\#, \\mathbf{0}$ and $\\mathbf{1}$ are lexical tokens corresponding to input letters $\\text{“\\#\", “0\" and “1\"},$ respectively. $X.val$ denotes the synthesized attribute (a numeric value) associated with a non-terminal $X. \\;I_{1}$ and $F_{1}$ denote occurrences of $I$ and $F$ on the right hand side of a production, respectively. For the tokens $\\mathbf{0}$ and $\\mathbf{1}, \\mathbf{0} . v a l=0$ and $\\mathbf{1}.val =1$. $\\begin{array}{ll} N \\rightarrow I \\# F & N.val =I . v a l+F . v a l \\\\ I\\rightarrow I_{1} B & I.val =\\left(2 I_{1} . v a l\\right)+B.val \\\\ I \\rightarrow B & I.val =\\text { B.val } \\\\ F \\rightarrow B F_{1} & F.val =\\frac{1}{2}\\left(B . v a l+F_{1} . v a l\\right) \\\\ F \\rightarrow B & \\text { F.val }=\\frac{1}{2} B.val \\\\ B \\rightarrow \\mathbf{0} & B . v a l=\\mathbf{0} . v a l \\\\ B \\rightarrow \\mathbf{1} & B . v a l=\\mathbf{1} . v a l \\\\ \\end{array}$ The value computed by the translation scheme for the input string $10\\#011$ is ____________. (Rounded off to three decimal places)",
+    "text": "Consider the syntax directed translation given by the following grammar and semantic rules. Here $N, I, F$ and $B$ are non-terminals. $N$ is the starting non-terminal, and $\\#, \\mathbf{0}$ and $\\mathbf{1}$ are lexical tokens corresponding to input letters $\\text{“\\#\", “0\" and “1\"},$ respectively. $X.val$ denotes the synthesized attribute (a numeric value) associated with a non-terminal $X. \\;I_{1}$ and $F_{1}$ denote occurrences of $I$ and $F$ on the right hand side of a production, respectively. For the tokens $\\mathbf{0}$ and $\\mathbf{1}, \\mathbf{0} . v a l=0$ and $\\mathbf{1}.val =1$. $$\\begin{array}{ll} N \\rightarrow I \\# F & N.val =I . v a l+F . v a l \\\\ I\\rightarrow I_{1} B & I.val =\\left(2 I_{1} . v a l\\right)+B.val \\\\ I \\rightarrow B & I.val =\\text { B.val } \\\\ F \\rightarrow B F_{1} & F.val =\\frac{1}{2}\\left(B . v a l+F_{1} . v a l\\right) \\\\ F \\rightarrow B & \\text { F.val }=\\frac{1}{2} B.val \\\\ B \\rightarrow \\mathbf{0} & B . v a l=\\mathbf{0} . v a l \\\\ B \\rightarrow \\mathbf{1} & B . v a l=\\mathbf{1} . v a l \\\\ \\end{array}$$ The value computed by the translation scheme for the input string $$10\\#011$$ is ____________. (Rounded off to three decimal places)",
     "options": [],
     "answer": [
       "2.375"
@@ -1199,7 +1199,7 @@
     "session": "Main",
     "type": "MSQ",
     "marks": 2,
-    "text": "Consider functions $\\textsf{Function\\_1}$ and $\\textsf{Function\\_2}$ expressed in pseudocode as follows:\n\n| ```c Function_1     while n>1 do         for i=1 to n do             x = x + 1;         end for         n = ⌊n/2⌋;     end while ``` | ```c Function_2    for i = 1 to 100 * n do        x = x + 1;    end for ``` |\n| --- | --- |\n\nLet $f_{1}(n)$ and $f_{2}(n)$ denote the number of times the statement $\\textsf{“x = x + 1”}$ is executed in $\\textsf{Function\\_1}$ and $\\textsf{Function\\_2},$ respectively.\n\nWhich of the following statements is/are $\\text{TRUE}?$",
+    "text": "Consider functions $\\textsf{Function\\_1}$ and $\\textsf{Function\\_2}$ expressed in pseudocode as follows:\n\n:::question-table\n{\"rows\":[[{\"text\":\"```c\\nFunction_1\\n    while n>1 do\\n        for i=1 to n do\\n            x = x + 1;\\n        end for\\n        n = ⌊n/2⌋;\\n    end while\\n```\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"```c\\nFunction_2\\n   for i = 1 to 100 * n do\\n       x = x + 1;\\n   end for\\n```\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}]],\"bordered\":true}\n:::\n\nLet $f_{1}(n)$ and $f_{2}(n)$ denote the number of times the statement $\\textsf{“x = x + 1”}$ is executed in $\\textsf{Function\\_1}$ and $\\textsf{Function\\_2},$ respectively.\n\nWhich of the following statements is/are $\\text{TRUE}?$",
     "options": [
       "$f_{1}(n) \\in \\Theta\\left(f_{2}(n)\\right)$",
       "$f_{1}(n) \\in o\\left(f_{2}(n)\\right)$",
@@ -1280,7 +1280,7 @@
     "session": "Main",
     "type": "MSQ",
     "marks": 2,
-    "text": "Let $X$ be a set and $2^{X}$ denote the powerset of $X$.\n\nDefine a binary operation $\\Delta$ on $2^{X}$ as follows:\n$A \\Delta B=(A-B) \\cup(B-A) \\text {. }$\nLet $H=\\left(2^{X}, \\Delta\\right)$. Which of the following statements about $H$ is/are correct?",
+    "text": "Let $X$ be a set and $2^{X}$ denote the powerset of $X$.\n\nDefine a binary operation $\\Delta$ on $2^{X}$ as follows:\n$$A \\Delta B=(A-B) \\cup(B-A) \\text {. }$$\nLet $H=\\left(2^{X}, \\Delta\\right)$. Which of the following statements about $H$ is/are correct?",
     "options": [
       "$H$ is a group.",
       "Every element in $H$ has an inverse, but $H$ is NOT a group.",
@@ -1307,7 +1307,7 @@
     "session": "Main",
     "type": "MSQ",
     "marks": 2,
-    "text": "Suppose you are asked to design a new reliable byte-stream transport protocol like $\\text{TCP}.$ This protocol, named $\\textsf{myTCP}$, runs over a $100 \\mathrm{~Mbps}$ network with Round Trip Time of $150$ milliseconds and the maximum segment lifetime of $2$ minutes.\n\nWhich of the following is/are valid lengths of the Sequence Number field in the $\\textsf{myTCP}$ header?",
+    "text": "Suppose you are asked to design a new reliable byte-stream transport protocol like $\\text{TCP}.$ This protocol, named $\\textsf{myTCP}$, runs over a $100 \\mathrm{~Mbps}$ network with Round Trip Time of $150$ milliseconds and the maximum segment lifetime of $2$ minutes.\n\nWhich of the following is/are valid lengths of the **Sequence Number** field in the $\\textsf{myTCP}$ header?",
     "options": [
       "$30$ bits",
       "$32$ bits",
@@ -1335,7 +1335,7 @@
     "session": "Main",
     "type": "MSQ",
     "marks": 2,
-    "text": "Let $f: A \\rightarrow B$ be an onto (or surjective) function, where $A$ and $B$ are nonempty sets. Define an equivalence relation $\\sim$ on the set $A$ as\n$a_{1} \\sim a_{2} \\text { if } f\\left(a_{1}\\right)=f\\left(a_{2}\\right),$\nwhere $a_{1}, a_{2} \\in A$. Let $\\mathcal{E}=\\{[x]: x \\in A\\}$ be the set of all the equivalence classes under $\\sim$. Define a new mapping $F: \\mathcal{E} \\rightarrow B$ as\n$F([x])=f(x), \\quad \\text { for all the equivalence classes }[x] \\text { in } \\mathcal{E} \\text {. }$\nWhich of the following statements is/are $\\text{TRUE}?$",
+    "text": "Let $f: A \\rightarrow B$ be an onto (or surjective) function, where $A$ and $B$ are nonempty sets. Define an equivalence relation $\\sim$ on the set $A$ as\n$$a_{1} \\sim a_{2} \\text { if } f\\left(a_{1}\\right)=f\\left(a_{2}\\right),$$\nwhere $a_{1}, a_{2} \\in A$. Let $\\mathcal{E}=\\{[x]: x \\in A\\}$ be the set of all the equivalence classes under $\\sim$. Define a new mapping $F: \\mathcal{E} \\rightarrow B$ as\n$$F([x])=f(x), \\quad \\text { for all the equivalence classes }[x] \\text { in } \\mathcal{E} \\text {. }$$\nWhich of the following statements is/are $\\text{TRUE}?$",
     "options": [
       "$F$ is NOT well-defined.",
       "$F$ is an onto (or surjective) function.",
@@ -1545,7 +1545,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the given $\\text{C}$-code and its corresponding assembly code, with a few operands $\\text{U1-U4}$ being unknown. Some useful information as well as the semantics of each unique assembly instruction is annotated as inline comments in the code. The memory is byte-addressable.\n\n| ```c //C-code                       int a[10], b[10], i;  // int is 32 bit  for(i=0; i<10; i++)    a[i] = b[i] * 8; ``` | ```c  ;assembly code (; indicates comments)  ;r1-r5 are 32-bit integer registers  ;initialize r1=0, r2=10       ;initialize r3, r4 with base address of a, b      L01: jeq r1, r2, end  ;if(r1==r2) goto end   L02: lw, r5, 0(r4)    ;r5 <- Memory[r4+0]   L03: shl, r5, r5, U1  ;r5 <- r5 << U1   L04: sw, r5, 0(r3)    ;Memory[r3+0] <- r5   L05: add, r3, r3, U2  ;r3 <- r3+U2   L06: add, r4, r4, U3    L07: add, r1, r1, 1   L08: jmp U4           ;goto U4   L09: end ``` |\n| --- | --- |\n\nWhich one of the following options is a $\\text{CORRECT}$ replacement for operands in the position $\\text{(U1, U2, U3, U4)}$ in the above assembly code?",
+    "text": "Consider the given $\\text{C}$-code and its corresponding assembly code, with a few operands $\\text{U1-U4}$ being unknown. Some useful information as well as the semantics of each unique assembly instruction is annotated as inline comments in the code. The memory is byte-addressable.\n\n:::question-table\n{\"rows\":[[{\"text\":\"```c\\n//C-code\\n \\n      \\n          \\n \\nint a[10], b[10], i;\\n // int is 32 bit\\n for(i=0; i<10; i++)\\n   a[i] = b[i] * 8;\\n```\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"```c\\n ;assembly code (; indicates comments)\\n ;r1-r5 are 32-bit integer registers\\n ;initialize r1=0, r2=10     \\n ;initialize r3, r4 with base address of a, b \\n \\n  L01: jeq r1, r2, end  ;if(r1==r2) goto end\\n  L02: lw, r5, 0(r4)    ;r5 <- Memory[r4+0]\\n  L03: shl, r5, r5, U1  ;r5 <- r5 << U1\\n  L04: sw, r5, 0(r3)    ;Memory[r3+0] <- r5\\n  L05: add, r3, r3, U2  ;r3 <- r3+U2\\n  L06: add, r4, r4, U3 \\n  L07: add, r1, r1, 1\\n  L08: jmp U4           ;goto U4\\n  L09: end\\n```\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}]],\"bordered\":true}\n:::\n\nWhich one of the following options is a $\\text{CORRECT}$ replacement for operands in the position $\\text{(U1, U2, U3, U4)}$ in the above assembly code?",
     "options": [
       "$(8,4,1, \\text{L02)}$",
       "$(3,4,4, \\text{L01)}$",
@@ -1597,7 +1597,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the context-free grammar $G$ below\n$\\begin{array}{l} S \\rightarrow a S b \\mid X \\\\ X \\rightarrow a X \\mid X b \\mid a \\mid b, \\end{array}$\nwhere $S$ and $X$ are non-terminals, and $a$ and $b$ are terminal symbols. The starting non-terminal is $S$.\n\nWhich one of the following statements is $\\text{CORRECT}?$",
+    "text": "Consider the context-free grammar $G$ below\n$$\\begin{array}{l} S \\rightarrow a S b \\mid X \\\\ X \\rightarrow a X \\mid X b \\mid a \\mid b, \\end{array}$$\nwhere $S$ and $X$ are non-terminals, and $a$ and $b$ are terminal symbols. The starting non-terminal is $S$.\n\nWhich one of the following statements is $\\text{CORRECT}?$",
     "options": [
       "The language generated by $G$ is $(a+b)^{\\ast}$",
       "The language generated by $G$ is $a^{\\ast}(a+b) b^{\\ast}$",
@@ -1649,7 +1649,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the control flow graph shown.\n\n![Question diagram](/questions/gate-cse-2023-main/diagram-15.png)\n\nWhich one of the following choices correctly lists the set of live variables at the exit point of each basic block?",
+    "text": "Consider the control flow graph shown.\n\n![Question diagram](/questions/gate-cse-2023-main/diagram-15.png)\n\nWhich one of the following choices correctly lists the set of *live* variables at the exit point of each basic block?",
     "options": [
       "$\\text{B1: { }, B2: {a}, B3: {a}, B4: {a}}$",
       "$\\text{B1: {i, j}, B2: {a}, B3: {a}, B4: {i}}$",
@@ -1675,7 +1675,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following program:\n\n| ```c int main()  {     f1 ();     f2(2);     f3();     return (0); } ``` | ```c int f1 () {     return(1); } ``` | ```c int f2 (int X) {     f3();     if (X==1)         return f1 ();     else         return (X * f2 (X - 1));      } ``` | ```c int f3 () {     return (5); } ``` |\n| --- | --- | --- | --- |\n\nWhich one of the following options represents the activation tree corresponding to the main function?",
+    "text": "Consider the following program:\n\n:::question-table\n{\"rows\":[[{\"text\":\"```c\\nint main() \\n{\\n    f1 ();\\n    f2(2);\\n    f3();\\n    return (0);\\n}\\n```\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"```c\\nint f1 ()\\n{\\n    return(1);\\n}\\n```\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"```c\\nint f2 (int X)\\n{\\n    f3();\\n    if (X==1)\\n        return f1 ();\\n    else\\n        return (X * f2 (X - 1));\\n    \\n}\\n```\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"```c\\nint f3 ()\\n{\\n    return (5);\\n}\\n```\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}]],\"bordered\":false}\n:::\n\nWhich one of the following options represents the activation tree corresponding to the main function?",
     "options": [
       "![Question diagram](/questions/gate-cse-2023-main/diagram-16.png)",
       "![Question diagram](/questions/gate-cse-2023-main/diagram-17.png)",

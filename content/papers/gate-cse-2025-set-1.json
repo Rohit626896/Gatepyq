@@ -189,7 +189,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 2,
-    "text": "A fair six-faced dice, with the faces labelled ‘ $1$ ’, ‘ $2$ ’, ‘ $3$ ’, ‘ $4$ ’, ‘ $5$ ’, and ‘ $6$ ’, is rolled thrice. What is the probability of rolling ‘ $6$ ’ exactly once?",
+    "text": "A fair six-faced dice, with the faces labelled **‘ **$1$ **’**, **‘ **$2$ **’**, **‘** $3$ **’**, **‘** $4$ **’**, **‘** $5$ **’**, and **‘** $6$ **’**, is rolled thrice. What is the probability of rolling **‘** $6$ **’** exactly once?",
     "options": [
       "$\\dfrac{75}{216}$",
       "$\\dfrac{1}{6}$",
@@ -367,7 +367,7 @@
     "session": "Set 1",
     "type": "NAT",
     "marks": 1,
-    "text": "Consider the given function $f(x)$. $f(x)=\\left\\{\\begin{array}{ll} a x+b & \\text { for } x<1 \\\\ x^{3}+x^{2}+1 & \\text { for } x \\geq 1 \\end{array}\\right.$ If the function is differentiable everywhere, the value of $b$ must be ________. (rounded off to one decimal place)",
+    "text": "Consider the given function $f(x)$. $$f(x)=\\left\\{\\begin{array}{ll} a x+b & \\text { for } x<1 \\\\ x^{3}+x^{2}+1 & \\text { for } x \\geq 1 \\end{array}\\right.$$ If the function is differentiable everywhere, the value of $b$ must be ________. (rounded off to one decimal place)",
     "options": [],
     "answer": [
       "-2.1"
@@ -577,7 +577,7 @@
     "session": "Set 1",
     "type": "MSQ",
     "marks": 1,
-    "text": "Consider the given system of linear equations for variables $x$ and $y$, where $k$ is a real-valued constant. Which of the following option(s) is/are CORRECT?\n$\\begin{array}{l} x+k y=1 \\\\ k x+y=-1 \\end{array}$",
+    "text": "Consider the given system of linear equations for variables $x$ and $y$, where $k$ is a real-valued constant. Which of the following option(s) is/are CORRECT?\n$$\\begin{array}{l} x+k y=1 \\\\ k x+y=-1 \\end{array}$$",
     "options": [
       "There is exactly one value of $k$ for which the above system of equations has no solution.",
       "There exist an infinite number of values of $k$ for which the system of equations has no solution.",
@@ -658,7 +658,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 1,
-    "text": "Consider the following recurrence relation:\n$T(n)=2 T(n-1)+n 2^{n} \\text { for } n>0, \\quad T(0)=1$\n\nWhich ONE of the following options is CORRECT?",
+    "text": "Consider the following recurrence relation:\n$$T(n)=2 T(n-1)+n 2^{n} \\text { for } n>0, \\quad T(0)=1$$\n\nWhich ONE of the following options is CORRECT?",
     "options": [
       "$T(n)=\\Theta\\left(n^{2} 2^{n}\\right)$",
       "$T(n)=\\Theta\\left(n 2^{n}\\right)$",
@@ -684,7 +684,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 1,
-    "text": "Consider the following context-free grammar $G$, where $S, A$, and $B$ are the variables (non-terminals), $a$ and $b$ are the terminal symbols, $S$ is the start variable, and the rules of $G$ are described as:\n$\\begin{array}{l} S \\rightarrow a a B \\mid A b b \\\\ A \\rightarrow a \\mid a A \\\\ B \\rightarrow b \\mid b B \\end{array}$\nWhich ONE of the languages $L(G)$ is accepted by $G$ ?",
+    "text": "Consider the following context-free grammar $G$, where $S, A$, and $B$ are the variables (non-terminals), $a$ and $b$ are the terminal symbols, $S$ is the start variable, and the rules of $G$ are described as:\n$$\\begin{array}{l} S \\rightarrow a a B \\mid A b b \\\\ A \\rightarrow a \\mid a A \\\\ B \\rightarrow b \\mid b B \\end{array}$$\nWhich ONE of the languages $L(G)$ is accepted by $G$ ?",
     "options": [
       "$L(G)=\\left\\{a^{2} b^{n} \\mid n \\geq 1\\right\\} \\cup\\left\\{a^{n} b^{2} \\mid n \\geq 1\\right\\}$",
       "$L(G)=\\left\\{a^{n} b^{2 n} \\mid n \\geq 1\\right\\} \\cup\\left\\{a^{2 n} b^{n} \\mid n \\geq 1\\right\\}$",
@@ -762,7 +762,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 1,
-    "text": "Identify the ONE CORRECT matching between the OSI layers and their corresponding functionalities as shown.\n\n$\\begin{array}{|l|l|} \\hline & \\textbf{OSI Layers} && \\textbf{Functionalities} \\\\ \\hline (a) & \\text{Network Layer} & (I) & \\text{Packet Routing} \\\\ \\hline (b) & \\text{Transport Layer} & (II) & \\text{Framing and error handling} \\\\ \\hline (c) & \\text{Datalink layer} & (III) & \\text{Host to host communication} \\\\ \\hline \\end{array}$",
+    "text": "Identify the ONE CORRECT matching between the OSI layers and their corresponding functionalities as shown.\n\n$$\\begin{array}{|l|l|} \\hline & \\textbf{OSI Layers} && \\textbf{Functionalities} \\\\ \\hline (a) & \\text{Network Layer} & (I) & \\text{Packet Routing} \\\\ \\hline (b) & \\text{Transport Layer} & (II) & \\text{Framing and error handling} \\\\ \\hline (c) & \\text{Datalink layer} & (III) & \\text{Host to host communication} \\\\ \\hline \\end{array}$$",
     "options": [
       "$\\text{(a)-(I), (b)-(II), (c)-(III)}$",
       "$\\text{(a)-(I), (b)-(III), (c)-(II)}$",
@@ -788,7 +788,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 1,
-    "text": "A schedule of three database transactions $T_{1}, T_{2}$, and $T_{3}$ is shown. $R_{i}(A)$ and $W_{i}(A)$ denote read and write of data item $A$ by transaction $T_{i}, i=1,2,3$. The transaction $T_{1}$ aborts at the end. Which other transaction(s) will be required to be rolled back?\n$R_{1}(X) W_{1}(Y) R_{2}(X) R_{2}(Y) R_{3}(Y) \\operatorname{ABORT}\\left(T_{1}\\right)$",
+    "text": "A schedule of three database transactions $T_{1}, T_{2}$, and $T_{3}$ is shown. $R_{i}(A)$ and $W_{i}(A)$ denote read and write of data item $A$ by transaction $T_{i}, i=1,2,3$. The transaction $T_{1}$ aborts at the end. Which other transaction(s) will be required to be rolled back?\n$$R_{1}(X) W_{1}(Y) R_{2}(X) R_{2}(Y) R_{3}(Y) \\operatorname{ABORT}\\left(T_{1}\\right)$$",
     "options": [
       "Only $T_{2}$",
       "Only $T_{3}$",
@@ -866,7 +866,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 1,
-    "text": "Which ONE of the following statements is FALSE regarding the symbol table?",
+    "text": "Which ONE of the following statements is **FALSE** regarding the symbol table?",
     "options": [
       "Symbol table is responsible for keeping track of the scope of variables.",
       "Symbol table can be implemented using a binary search tree.",
@@ -1068,7 +1068,7 @@
     "session": "Set 1",
     "type": "NAT",
     "marks": 2,
-    "text": "Consider a finite state machine (FSM) with one input $X$ and one output $f$, represented by the given state transition table. The minimum number of states required to realize this FSM is _______. (Answer in integer).\n\n$\\overset{\\Large{\\text{Present state Next state Output f}}}{\\begin{array}{|c|c|c|c|c|c|} \\hline \\text{ $\\qquad\\qquad\\qquad$} & \\text{X=0} & \\text{X=1} & \\text{X=0} & \\text{X=1} \\\\ \\hline \\text{A} & \\text{F} & \\text{B} & \\text{0} & \\text{0} \\\\ \\hline \\text{B} & \\text{D} & \\text{C} & \\text{0} & \\text{0} \\\\ \\hline \\text{C} & \\text{F} & \\text{E} & \\text{0} & \\text{0} \\\\ \\hline \\text{D} & \\text{G} & \\text{A} & \\text{1} & \\text{0} \\\\ \\hline \\text{E} & \\text{D} & \\text{C} & \\text{0} & \\text{0} \\\\ \\hline \\text{F} & \\text{F} & \\text{B} & \\text{1} & \\text{1} \\\\ \\hline \\text{G} & \\text{G} & \\text{H} & \\text{0} & \\text{1} \\\\ \\hline \\text{H} & \\text{G} & \\text{A} & \\text{1} & \\text{0} \\\\ \\hline \\end{array}}$",
+    "text": "Consider a finite state machine (FSM) with one input $X$ and one output $f$, represented by the given state transition table. The minimum number of states required to realize this FSM is _______. (Answer in integer).\n\n$$\\overset{\\Large{\\text{Present state Next state Output f}}}{\\begin{array}{|c|c|c|c|c|c|} \\hline \\text{ $\\qquad\\qquad\\qquad$} & \\text{X=0} & \\text{X=1} & \\text{X=0} & \\text{X=1} \\\\ \\hline \\text{A} & \\text{F} & \\text{B} & \\text{0} & \\text{0} \\\\ \\hline \\text{B} & \\text{D} & \\text{C} & \\text{0} & \\text{0} \\\\ \\hline \\text{C} & \\text{F} & \\text{E} & \\text{0} & \\text{0} \\\\ \\hline \\text{D} & \\text{G} & \\text{A} & \\text{1} & \\text{0} \\\\ \\hline \\text{E} & \\text{D} & \\text{C} & \\text{0} & \\text{0} \\\\ \\hline \\text{F} & \\text{F} & \\text{B} & \\text{1} & \\text{1} \\\\ \\hline \\text{G} & \\text{G} & \\text{H} & \\text{0} & \\text{1} \\\\ \\hline \\text{H} & \\text{G} & \\text{A} & \\text{1} & \\text{0} \\\\ \\hline \\end{array}}$$",
     "options": [],
     "answer": [
       "5"
@@ -1093,7 +1093,7 @@
     "session": "Set 1",
     "type": "NAT",
     "marks": 2,
-    "text": "Consider a probability distribution given by the density function $P(x)$. $P(x)=\\left\\{\\begin{aligned} C x^{2}, & \\text { for } 1 \\leq x \\leq 4 \\\\ 0, & \\text { for } x\\lt1 \\text { or } x>4 \\end{aligned}\\right.$ The probability that $x$ lies between $2$ and $3$, i.e., $P(2 \\leq x \\leq 3)$ is _________. (rounded off to three decimal places)",
+    "text": "Consider a probability distribution given by the density function $P(x)$. $$P(x)=\\left\\{\\begin{aligned} C x^{2}, & \\text { for } 1 \\leq x \\leq 4 \\\\ 0, & \\text { for } x\\lt1 \\text { or } x>4 \\end{aligned}\\right.$$ The probability that $x$ lies between $2$ and $3$, i.e., $P(2 \\leq x \\leq 3)$ is _________. (rounded off to three decimal places)",
     "options": [],
     "answer": [
       "0.3"
@@ -1168,7 +1168,7 @@
     "session": "Set 1",
     "type": "NAT",
     "marks": 2,
-    "text": "Consider the following database tables of a sports league.\n\n```sql\nplayer (pid, pname, age)            team(tid, tname, city, cid)\ncoach (cid, cname)                  members (pid,tid)\n```\n\nAn instance of the table and an SQL query are given.\n\n$\\begin{array}{} \\textbf{player} \\\\ \\begin{array}{|c|c|} \\hline \\textbf{pid} & \\textbf{pname} & \\textbf{age} \\\\ \\hline \\text{1} & \\text{Jasprit} & \\text{31} \\\\ \\hline \\text{2} & \\text{Atharva} & \\text{24} \\\\ \\hline \\text{3} & \\text{Ishan} & \\text{26} \\\\ \\hline \\text{4} & \\text{Axar} & \\text{30} \\\\ \\hline \\end{array} \\\\ \\end{array} \\quad \\begin{array}{} \\textbf{coach} \\\\ \\begin{array}{|c|c|} \\hline \\textbf{cid} & \\textbf{cname} \\\\ \\hline \\text{101} & \\text{Ricky} \\\\ \\hline \\text{102} & \\text{Mark} \\\\ \\hline \\text{103} & \\text{Trevor} \\\\ \\hline \\end{array} \\\\ \\end{array} \\quad \\begin{array}{} \\textbf{team} \\\\ \\begin{array}{|c|c|c|} \\hline \\textbf{tid} & \\textbf{tname} & \\textbf{city} & \\textbf{cid} \\\\ \\hline \\text{10} & \\text{MI} & \\text{Mumbai} & \\text{102} \\\\ \\hline \\text{20} & \\text{DC} & \\text{Delhi} & \\text{101} \\\\ \\hline \\text{30} & \\text{PK} & \\text{Mohali} & \\text{103} \\\\ \\hline \\end{array} \\\\ \\end{array} \\quad \\begin{array}{} \\textbf{members} \\\\ \\begin{array}{|c|c|} \\hline \\textbf{pid} & \\textbf{tid} \\\\ \\hline \\text{1} & \\text{10} \\\\ \\hline \\text{2} & \\text{30} \\\\ \\hline \\text{3} & \\text{10} \\\\ \\hline \\text{4} & \\text{20} \\\\ \\hline \\end{array} \\\\ \\end{array}$\n\n```c\nSELECT MIN (P.age)\nFROM player P\nWHERE P.pid IN (\n    SELECT M.pid\n    FROM team T, coach C, members M\n    WHERE C.cname = 'Mark'\n          AND T.cid = C.cid\n          AND M.tid = T.tid\n    )\n```\n\nThe value returned by the given SQL query is _________. (Answer in integer)",
+    "text": "Consider the following database tables of a sports league.\n\n```sql\nplayer (pid, pname, age)            team(tid, tname, city, cid)\ncoach (cid, cname)                  members (pid,tid)\n```\n\nAn instance of the table and an SQL query are given.\n\n$$\\begin{array}{} \\textbf{player} \\\\ \\begin{array}{|c|c|} \\hline \\textbf{pid} & \\textbf{pname} & \\textbf{age} \\\\ \\hline \\text{1} & \\text{Jasprit} & \\text{31} \\\\ \\hline \\text{2} & \\text{Atharva} & \\text{24} \\\\ \\hline \\text{3} & \\text{Ishan} & \\text{26} \\\\ \\hline \\text{4} & \\text{Axar} & \\text{30} \\\\ \\hline \\end{array} \\\\ \\end{array} \\quad \\begin{array}{} \\textbf{coach} \\\\ \\begin{array}{|c|c|} \\hline \\textbf{cid} & \\textbf{cname} \\\\ \\hline \\text{101} & \\text{Ricky} \\\\ \\hline \\text{102} & \\text{Mark} \\\\ \\hline \\text{103} & \\text{Trevor} \\\\ \\hline \\end{array} \\\\ \\end{array} \\quad \\begin{array}{} \\textbf{team} \\\\ \\begin{array}{|c|c|c|} \\hline \\textbf{tid} & \\textbf{tname} & \\textbf{city} & \\textbf{cid} \\\\ \\hline \\text{10} & \\text{MI} & \\text{Mumbai} & \\text{102} \\\\ \\hline \\text{20} & \\text{DC} & \\text{Delhi} & \\text{101} \\\\ \\hline \\text{30} & \\text{PK} & \\text{Mohali} & \\text{103} \\\\ \\hline \\end{array} \\\\ \\end{array} \\quad \\begin{array}{} \\textbf{members} \\\\ \\begin{array}{|c|c|} \\hline \\textbf{pid} & \\textbf{tid} \\\\ \\hline \\text{1} & \\text{10} \\\\ \\hline \\text{2} & \\text{30} \\\\ \\hline \\text{3} & \\text{10} \\\\ \\hline \\text{4} & \\text{20} \\\\ \\hline \\end{array} \\\\ \\end{array}$$\n\n```c\nSELECT MIN (P.age)\nFROM player P\nWHERE P.pid IN (\n    SELECT M.pid\n    FROM team T, coach C, members M\n    WHERE C.cname = 'Mark'\n          AND T.cid = C.cid\n          AND M.tid = T.tid\n    )\n```\n\nThe value returned by the given SQL query is _________. (Answer in integer)",
     "options": [],
     "answer": [
       "26"
@@ -1193,7 +1193,7 @@
     "session": "Set 1",
     "type": "NAT",
     "marks": 2,
-    "text": "In optimal page replacement algorithm, information about all future page references is available to the operating system (OS). A modification of the optimal page replacement algorithm is as follows: The OS correctly predicts only up to next $4$ page references (including the current page) at the time of allocating a frame to a page. A process accesses the pages in the following order of page numbers: $1,3,2,4,2,3,1,2,4,3,1,4$ If the system has three memory frames that are initially empty, the number of page faults that will occur during execution of the process is __________. (Answer in integer)",
+    "text": "In optimal page replacement algorithm, information about all future page references is available to the operating system (OS). A modification of the optimal page replacement algorithm is as follows: The OS correctly predicts only up to next $4$ page references (including the current page) at the time of allocating a frame to a page. A process accesses the pages in the following order of page numbers: $$1,3,2,4,2,3,1,2,4,3,1,4$$ If the system has three memory frames that are initially empty, the number of page faults that will occur during execution of the process is __________. (Answer in integer)",
     "options": [],
     "answer": [
       "6"
@@ -1319,7 +1319,7 @@
     "session": "Set 1",
     "type": "MSQ",
     "marks": 2,
-    "text": "$A=\\{0,1,2,3, \\ldots\\}$ is the set of non-negative integers. Let $F$ be the set of functions from $A$ to itself. For any two functions, $f_{1}, f_{2} \\in \\mathrm{~F}$, we define\n\n$\\left(f_{1} \\odot f_{2}\\right)(n)=f_{1}(n)+f_{2}(n)$\n\nfor every number $n$ in $A$. Which of the following is/are CORRECT about the mathematical structure $(\\mathrm{F}, \\odot)$ ?",
+    "text": "$A=\\{0,1,2,3, \\ldots\\}$ is the set of non-negative integers. Let $F$ be the set of functions from $A$ to itself. For any two functions, $f_{1}, f_{2} \\in \\mathrm{~F}$, we define\n\n$$\\left(f_{1} \\odot f_{2}\\right)(n)=f_{1}(n)+f_{2}(n)$$\n\nfor every number $n$ in $A$. Which of the following is/are CORRECT about the mathematical structure $(\\mathrm{F}, \\odot)$ ?",
     "options": [
       "$(\\mathrm{F}, \\odot)$ is an Abelian group.",
       "$(\\mathrm{F}, \\odot)$ is an Abelian monoid.",
@@ -1426,7 +1426,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following two languages over the alphabet $\\{a, b, c\\}$, where $m$ and $n$ are natural numbers.\n\n$\\begin{aligned} L_{1} & =\\left\\{a^{m} b^{m} c^{m+n} \\mid m, n \\geq 1\\right\\} \\\\ L_{2} & =\\left\\{a^{m} b^{n} c^{m+n} \\mid m, n \\geq 1\\right\\} \\end{aligned}$\n\nWhich ONE of the following statements is CORRECT?",
+    "text": "Consider the following two languages over the alphabet $\\{a, b, c\\}$, where $m$ and $n$ are natural numbers.\n\n$$\\begin{aligned} L_{1} & =\\left\\{a^{m} b^{m} c^{m+n} \\mid m, n \\geq 1\\right\\} \\\\ L_{2} & =\\left\\{a^{m} b^{n} c^{m+n} \\mid m, n \\geq 1\\right\\} \\end{aligned}$$\n\nWhich ONE of the following statements is CORRECT?",
     "options": [
       "Both $L_{1}$ and $L_{2}$ are context-free languages.",
       "$L_{1}$ is a context-free language but $L_{2}$ is not a context-free language.",
@@ -1452,7 +1452,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following two languages over the alphabet $\\{a, b\\}$:\n\n$\\begin{array}{l} L_{1}=\\left\\{\\alpha \\beta \\alpha \\mid \\alpha \\in\\{a, b\\}^{+} \\text {AND } \\beta \\in\\{a, b\\}^{+}\\right\\} \\\\ L_{2}=\\left\\{\\alpha \\beta \\alpha \\mid \\alpha \\in\\{a\\}^{+} \\text {AND } \\beta \\in\\{a, b\\}^{+}\\right\\} \\end{array}$\n\nWhich ONE of the following statements is CORRECT?",
+    "text": "Consider the following two languages over the alphabet $\\{a, b\\}$:\n\n$$\\begin{array}{l} L_{1}=\\left\\{\\alpha \\beta \\alpha \\mid \\alpha \\in\\{a, b\\}^{+} \\text {AND } \\beta \\in\\{a, b\\}^{+}\\right\\} \\\\ L_{2}=\\left\\{\\alpha \\beta \\alpha \\mid \\alpha \\in\\{a\\}^{+} \\text {AND } \\beta \\in\\{a, b\\}^{+}\\right\\} \\end{array}$$\n\nWhich ONE of the following statements is CORRECT?",
     "options": [
       "Both $L_{1}$ and $L_{2}$ are regular languages.",
       "$L_{1}$ is a regular language but $L_{2}$ is not a regular language.",
@@ -1504,7 +1504,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following four variable Boolean function in sum-of-product form\n\n$F\\left(b_{3}, b_{2}, b_{1}, b_{0}\\right)=\\sum(0,2,4,8,10,11,12)$\n\nwhere the value of the function is computed by considering $b_{3} b_{2} b_{1} b_{0}$ as a $4$-bit binary number, where $b_{3}$ denotes the most significant bit and $b_{0}$ denotes the least significant bit. Note that there are no don't care terms. Which ONE of the following options is the CORRECT minimized Boolean expression for $F$ ?",
+    "text": "Consider the following four variable Boolean function in sum-of-product form\n\n$$F\\left(b_{3}, b_{2}, b_{1}, b_{0}\\right)=\\sum(0,2,4,8,10,11,12)$$\n\nwhere the value of the function is computed by considering $b_{3} b_{2} b_{1} b_{0}$ as a $4$-bit binary number, where $b_{3}$ denotes the most significant bit and $b_{0}$ denotes the least significant bit. Note that there are no don't care terms. Which ONE of the following options is the CORRECT minimized Boolean expression for $F$ ?",
     "options": [
       "$\\bar{b}_{1} \\bar{b}_{0}+\\bar{b}_{2} \\bar{b}_{0}+b_{1} \\bar{b}_{2} b_{3}$",
       "$\\bar{b}_{1} \\bar{b}_{0}+\\bar{b}_{2} \\bar{b}_{0}$",
@@ -1530,7 +1530,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 2,
-    "text": "Let $A$ be a $2 \\times 2$ matrix as given.\n$A=\\left[\\begin{array}{rr} 1 & 1 \\\\ 1 & -1 \\end{array}\\right]$\n\nWhat are the eigenvalues of the matrix $A^{13}$ ?",
+    "text": "Let $A$ be a $2 \\times 2$ matrix as given.\n$$A=\\left[\\begin{array}{rr} 1 & 1 \\\\ 1 & -1 \\end{array}\\right]$$\n\nWhat are the eigenvalues of the matrix $A^{13}$ ?",
     "options": [
       "$1,-1$",
       "$2 \\sqrt{2},-2 \\sqrt{2}$",
@@ -1556,7 +1556,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 2,
-    "text": "A packet with the destination $\\text{IP}$ address $145.36 .109 .70$ arrives at a router whose routing table is shown. Which interface will the packet be forwarded to?\n\n$\\begin{array}{|l|l|l|} \\hline \\textbf{Subnet Address} & \\textbf{Subnet Mask ( in CIDR notation)} & \\textbf{Interface} \\\\ \\hline 145.36.0.0 & /16 & E1 \\\\ \\hline 145.36.128.0 & /17 & E2 \\\\ \\hline 145.36.64.0 & /18 & E3 \\\\ \\hline 145.36.255.0 & /24 & E4 \\\\ \\hline \\text{Default} & - & E5 \\\\ \\hline \\end{array}$",
+    "text": "A packet with the destination $\\text{IP}$ address $145.36 .109 .70$ arrives at a router whose routing table is shown. Which interface will the packet be forwarded to?\n\n$$\\begin{array}{|l|l|l|} \\hline \\textbf{Subnet Address} & \\textbf{Subnet Mask ( in CIDR notation)} & \\textbf{Interface} \\\\ \\hline 145.36.0.0 & /16 & E1 \\\\ \\hline 145.36.128.0 & /17 & E2 \\\\ \\hline 145.36.64.0 & /18 & E3 \\\\ \\hline 145.36.255.0 & /24 & E4 \\\\ \\hline \\text{Default} & - & E5 \\\\ \\hline \\end{array}$$",
     "options": [
       "$\\text{E3}$",
       "$\\text{E1}$",
@@ -1634,7 +1634,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 2,
-    "text": "A processor has $64$ general-purpose registers and $50$ distinct instruction types. An instruction is encoded in $32$-bits. What is the maximum number of bits that can be used to store the immediate operand for the given instruction?\n\n$\\text{ADD R1}$, $\\#25$ / / $\\text{R 1=R 1+25}$",
+    "text": "A processor has $64$ general-purpose registers and $50$ distinct instruction types. An instruction is encoded in $32$-bits. What is the maximum number of bits that can be used to store the immediate operand for the given instruction?\n\n**$\\text{ADD R1}$, $\\#25$ / / $\\text{R 1=R 1+25}$**",
     "options": [
       "$16$",
       "$20$",

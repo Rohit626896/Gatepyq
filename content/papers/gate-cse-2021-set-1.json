@@ -111,7 +111,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 1,
-    "text": "___________ is to surgery as writer is to ___________\n\nWhich one of the following options maintains a similar logical relation in the above sentence?",
+    "text": "___________ is to *surgery as writer* is to ___________\n\nWhich one of the following options maintains a similar logical relation in the above sentence?",
     "options": [
       "Plan, outline",
       "Hospital, library",
@@ -163,7 +163,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 2,
-    "text": "$\\begin{array}{|c|c|c|c|} \\hline \\textbf{Items} & \\textbf{Cost} & \\textbf{Profit \\%} & \\textbf{Marked Price} \\\\ & \\text{(₹)} & & \\text{(₹)} \\\\\\hline P &5,400 &---&5,860\\\\\\hline Q&---&25&10,000\\\\\\hline\\end{array}$\n\nDetails of prices of two items $P$ and $Q$ are presented in the above table. The ratio of cost of item $P$ to cost of item $Q$ is $3:4$. Discount is calculated as the difference between the marked price and the selling price. The profit percentage is calculated as the ratio of the difference between selling price and cost, to the cost\n\n$(\\text{Profit} \\%=\\dfrac{\\text{Selling price – Cost}}{\\text{Cost}} \\times 100)$\n\nThe discount on item $Q$, as a percentage of its marked price, is _______",
+    "text": "$$\\begin{array}{|c|c|c|c|} \\hline \\textbf{Items} & \\textbf{Cost} & \\textbf{Profit \\%} & \\textbf{Marked Price} \\\\ & \\text{(₹)} & & \\text{(₹)} \\\\\\hline P &5,400 &---&5,860\\\\\\hline Q&---&25&10,000\\\\\\hline\\end{array}$$\n\nDetails of prices of two items $P$ and $Q$ are presented in the above table. The ratio of cost of item $P$ to cost of item $Q$ is $3:4$. Discount is calculated as the difference between the marked price and the selling price. The profit percentage is calculated as the ratio of the difference between selling price and cost, to the cost\n\n$(\\text{Profit} \\%=\\dfrac{\\text{Selling price – Cost}}{\\text{Cost}} \\times 100)$\n\nThe discount on item $Q$, as a percentage of its marked price, is _______",
     "options": [
       "$25$",
       "$12.5$",
@@ -320,7 +320,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 1,
-    "text": "Consider the following three functions.\n\n$f_1=10^n\\quad f_2=n^{\\log n}\\quad f_3=n^{\\sqrt {n}}$\n\nWhich one of the following options arranges the functions in the increasing order of asymptotic growth rate?",
+    "text": "Consider the following three functions.\n\n$$f_1=10^n\\quad f_2=n^{\\log n}\\quad f_3=n^{\\sqrt {n}}$$\n\nWhich one of the following options arranges the functions in the increasing order of asymptotic growth rate?",
     "options": [
       "$f_3, f_2, f_1$",
       "$f_2, f_1, f_3$",
@@ -476,7 +476,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 1,
-    "text": "Consider the following array.$\\begin{array}{|l|l|l|l|l|l|} \\hline 23&32&45&69&72&73&89&97 \\\\ \\hline\\end{array}$ Which algorithm out of the following options uses the least number of comparisons (among the array elements) to sort the above array in ascending order?",
+    "text": "Consider the following array.$$\\begin{array}{|l|l|l|l|l|l|} \\hline 23&32&45&69&72&73&89&97 \\\\ \\hline\\end{array}$$ Which algorithm out of the following options uses the least number of comparisons (among the array elements) to sort the above array in ascending order?",
     "options": [
       "Selection sort",
       "Mergesort",
@@ -607,7 +607,7 @@
     "session": "Set 1",
     "type": "MSQ",
     "marks": 1,
-    "text": "Which of the following standard $C$ library functions will always invoke a system call when executed from a single-threaded process in a $\\text{UNIX/Linux}$ operating system?",
+    "text": "Which of the following standard $C$ library functions will *always* invoke a system call when executed from a single-threaded process in a $\\text{UNIX/Linux}$ operating system?",
     "options": [
       "$\\textsf{exit}$",
       "$\\textsf{malloc}$",
@@ -761,7 +761,7 @@
     "session": "Set 1",
     "type": "NAT",
     "marks": 1,
-    "text": "Consider the following expression.$\\displaystyle \\lim_{x\\rightarrow-3}\\frac{\\sqrt{2x+22}-4}{x+3}$The value of the above expression (rounded to 2 decimal places) is ___________.",
+    "text": "Consider the following expression.$$\\displaystyle \\lim_{x\\rightarrow-3}\\frac{\\sqrt{2x+22}-4}{x+3}$$The value of the above expression (rounded to 2 decimal places) is ___________.",
     "options": [],
     "answer": [
       "0.25"
@@ -786,7 +786,7 @@
     "session": "Set 1",
     "type": "NAT",
     "marks": 1,
-    "text": "Consider the following sequence of operations on an empty stack.$\\textsf{push}(54);\\textsf{push}(52);\\textsf{pop}();\\textsf{push}(55);\\textsf{push}(62);\\textsf{s}=\\textsf{pop}();$Consider the following sequence of operations on an empty queue.$\\textsf{enqueue}(21);\\textsf{enqueue}(24);\\textsf{dequeue}();\\textsf{enqueue}(28);\\textsf{enqueue}(32);\\textsf{q}=\\textsf{dequeue}();$ The value of $\\textsf{s+q}$ is ___________.",
+    "text": "Consider the following sequence of operations on an empty stack.$$\\textsf{push}(54);\\textsf{push}(52);\\textsf{pop}();\\textsf{push}(55);\\textsf{push}(62);\\textsf{s}=\\textsf{pop}();$$Consider the following sequence of operations on an empty queue.$$\\textsf{enqueue}(21);\\textsf{enqueue}(24);\\textsf{dequeue}();\\textsf{enqueue}(28);\\textsf{enqueue}(32);\\textsf{q}=\\textsf{dequeue}();$$ The value of $\\textsf{s+q}$ is ___________.",
     "options": [],
     "answer": [
       "86"
@@ -863,7 +863,7 @@
     "session": "Set 1",
     "type": "NAT",
     "marks": 1,
-    "text": "Consider the following representation of a number in $\\text{IEEE 754}$ single-precision floating point format with a bias of $127$.$S: 1\\quad\\quad E:\\; 10000001\\quad\\quad F:\\;11110000000000000000000$ Here $S, \\;E$ and $F$ denote the sign, exponent, and fraction components of the floating point representation. The decimal value corresponding to the above representation (rounded to $2$ decimal places) is ____________.",
+    "text": "Consider the following representation of a number in $\\text{IEEE 754}$ single-precision floating point format with a bias of $127$.$$S: 1\\quad\\quad E:\\; 10000001\\quad\\quad F:\\;11110000000000000000000$$ Here $S, \\;E$ and $F$ denote the sign, exponent, and fraction components of the floating point representation. The decimal value corresponding to the above representation (rounded to $2$ decimal places) is ____________.",
     "options": [],
     "answer": [
       "-7.75"
@@ -939,7 +939,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 2,
-    "text": "The following relation records the age of $500$ employees of a company, where $empNo$ (indicating the employee number) is the key:\n\n$empAge(\\underline{empNo},age)$\n\nConsider the following relational algebra expression:\n\n$\\Pi_{empNo}(empAge \\Join_{(age>age1)} \\rho_{empNo1,age1}(empAge))$\n\nWhat does the above expression generate?",
+    "text": "The following relation records the age of $500$ employees of a company, where $empNo$ (indicating the employee number) is the key:\n\n$$empAge(\\underline{empNo},age)$$\n\nConsider the following relational algebra expression:\n\n$$\\Pi_{empNo}(empAge \\Join_{(age>age1)} \\rho_{empNo1,age1}(empAge))$$\n\nWhat does the above expression generate?",
     "options": [
       "Employee numbers of only those employees whose age is the maximum",
       "Employee numbers of only those employees whose age is more than the age of exactly one other employee",
@@ -991,7 +991,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 2,
-    "text": "Assume that a $12$-bit Hamming codeword consisting of $8$-bit data and $4$ check bits is $d_8d_7d_6d_5c_8d_4d_ 4d_3d_2c_4d_1c_2c_1$, where the data bits and the check bits are given in the following tables: $\\overset{\\textbf{Data bits}}{\\begin{array}{|c|c|c|c|} \\hline d_{8} & d_{7} & d_{6} & d_{5} & d_{4} & d_{3} & d_{2} & d_{1} \\\\\\hline 1 & 1 & 0 & x & 0 & 1 & 0 & 1 \\\\\\hline \\end{array}}\\qquad \\overset{\\textbf{Check bits}}{\\begin{array}{|c|c|c|c|} \\hline c_{8} & c_{4} & c_{2} & c_{1} \\\\\\hline y & 0 & 1 & 0 \\\\\\hline \\end{array}}$ Which one of the following choices gives the correct values of $x$ and $y$?",
+    "text": "Assume that a $12$-bit Hamming codeword consisting of $8$-bit data and $4$ check bits is $d_8d_7d_6d_5c_8d_4d_ 4d_3d_2c_4d_1c_2c_1$, where the data bits and the check bits are given in the following tables: $$\\overset{\\textbf{Data bits}}{\\begin{array}{|c|c|c|c|} \\hline d_{8} & d_{7} & d_{6} & d_{5} & d_{4} & d_{3} & d_{2} & d_{1} \\\\\\hline 1 & 1 & 0 & x & 0 & 1 & 0 & 1 \\\\\\hline \\end{array}}\\qquad \\overset{\\textbf{Check bits}}{\\begin{array}{|c|c|c|c|} \\hline c_{8} & c_{4} & c_{2} & c_{1} \\\\\\hline y & 0 & 1 & 0 \\\\\\hline \\end{array}}$$ Which one of the following choices gives the correct values of $x$ and $y$?",
     "options": [
       "$x$ is $0$ and $y$ is $0$",
       "$x$ is $0$ and $y$ is $1$",
@@ -1017,7 +1017,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following recurrence relation.\n\n$T(n) = \\begin{cases} T(n/2) + T(2n/5) + 7n & \\text{if } n > 0 \\\\ 1 & \\text{if } n = 0 \\end{cases}$\n\nWhich one of the following options is correct?",
+    "text": "Consider the following recurrence relation.\n\n$$T(n) = \\begin{cases} T(n/2) + T(2n/5) + 7n & \\text{if } n > 0 \\\\ 1 & \\text{if } n = 0 \\end{cases}$$\n\nWhich one of the following options is correct?",
     "options": [
       "$T(n)=\\Theta (n^{5/2})$",
       "$T(n)=\\Theta (n\\log n)$",
@@ -1043,7 +1043,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following context-free grammar where the set of terminals is $\\{a,b,c,d,f\\}$. $\\begin{array}{lll} \\text{S} & \\rightarrow & d \\: a \\: \\text{T} \\mid \\text{R} \\: f \\\\ \\text{T} & \\rightarrow & a \\: \\text{S} \\: \\mid \\: b \\: a \\: \\text{T} \\: \\mid \\epsilon \\\\ \\text{R} & \\rightarrow & c \\: a \\: \\text{T} \\: \\text{R} \\: \\mid \\epsilon \\end{array}$\n\nThe following is a partially-filled $\\textsf{LL(1)}$ parsing table.$\\begin{array} {c c c } & a & b & c & d & f & \\$ \\\\\\hline \\text{S} & & & \\boxed{1} & \\text{S} \\rightarrow da \\text{T} & \\boxed{2} & \\\\\\hline \\text{T} & \\text{T} \\rightarrow a\\text{S} & \\text{T} \\rightarrow ba\\text{T} & \\boxed{3} & & \\text{T} \\rightarrow \\varepsilon & \\boxed{4}\\\\\\hline \\text{R} & & & \\text{R} \\rightarrow ca\\text{T}\\text{R} & & \\text{R} \\rightarrow \\varepsilon & \\end{array}$ Which one of the following choices represents the correct combination for the numbered cells in the parsing table (“blank” denotes that the corresponding cell is empty)?",
+    "text": "Consider the following context-free grammar where the set of terminals is $\\{a,b,c,d,f\\}$. $$\\begin{array}{lll} \\text{S} & \\rightarrow & d \\: a \\: \\text{T} \\mid \\text{R} \\: f \\\\ \\text{T} & \\rightarrow & a \\: \\text{S} \\: \\mid \\: b \\: a \\: \\text{T} \\: \\mid \\epsilon \\\\ \\text{R} & \\rightarrow & c \\: a \\: \\text{T} \\: \\text{R} \\: \\mid \\epsilon \\end{array}$$\n\nThe following is a partially-filled $\\textsf{LL(1)}$ parsing table.$$\\begin{array} {c c c } & a & b & c & d & f & \\$ \\\\\\hline \\text{S} & & & \\boxed{1} & \\text{S} \\rightarrow da \\text{T} & \\boxed{2} & \\\\\\hline \\text{T} & \\text{T} \\rightarrow a\\text{S} & \\text{T} \\rightarrow ba\\text{T} & \\boxed{3} & & \\text{T} \\rightarrow \\varepsilon & \\boxed{4}\\\\\\hline \\text{R} & & & \\text{R} \\rightarrow ca\\text{T}\\text{R} & & \\text{R} \\rightarrow \\varepsilon & \\end{array}$$ Which one of the following choices represents the correct combination for the numbered cells in the parsing table (“blank” denotes that the corresponding cell is empty)?",
     "options": [
       "$\\boxed{1}\\;\\text{S} \\rightarrow \\text{R}f \\qquad \\boxed{2}\\;\\text{S} \\rightarrow \\text{R}f \\qquad \\boxed{3}\\; \\text{T} \\rightarrow \\varepsilon \\qquad \\boxed{4}\\;\\text{T} \\rightarrow \\varepsilon$",
       "$\\boxed{1}\\;\\text{blank} \\qquad \\boxed{2}\\;\\text{S} \\rightarrow \\text{R}f \\qquad \\boxed{3}\\; \\text{T} \\rightarrow \\varepsilon \\qquad \\boxed{4}\\;\\text{T} \\rightarrow \\varepsilon$",
@@ -1095,7 +1095,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the relation $R(P,Q,S,T,X,Y,Z,W)$ with the following functional dependencies.\n\n$PQ\\rightarrow X;\\quad P\\rightarrow YX;\\quad Q\\rightarrow Y; \\quad Y\\rightarrow ZW$\n\nConsider the decomposition of the relation $R$ into the constituent relations according to the following two decomposition schemes.\n\n•. $D_1:\\quad R=[(P,Q,S,T);\\;(P,T,X);\\;(Q,Y);\\;(Y,Z,W)]$\n•. $D_2:\\quad R=[(P,Q,S);\\;(T,X);\\;(Q,Y);\\;(Y,Z,W)]$\n\nWhich one of the following options is correct?",
+    "text": "Consider the relation $R(P,Q,S,T,X,Y,Z,W)$ with the following functional dependencies.\n\n$$PQ\\rightarrow X;\\quad P\\rightarrow YX;\\quad Q\\rightarrow Y; \\quad Y\\rightarrow ZW$$\n\nConsider the decomposition of the relation $R$ into the constituent relations according to the following two decomposition schemes.\n\n•. $D_1:\\quad R=[(P,Q,S,T);\\;(P,T,X);\\;(Q,Y);\\;(Y,Z,W)]$\n•. $D_2:\\quad R=[(P,Q,S);\\;(T,X);\\;(Q,Y);\\;(Y,Z,W)]$\n\nWhich one of the following options is correct?",
     "options": [
       "$D_1$ is a lossless decomposition, but $D_2$ is a lossy decomposition",
       "$D_1$ is a lossy decomposition, but $D_2$ is a lossless decomposition",
@@ -1173,7 +1173,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 2,
-    "text": "Let $G=(V, E)$ be an undirected unweighted connected graph. The diameter of $G$ is defined as:\n\n$\\text{diam}(G)=\\displaystyle \\max_{u,v\\in V} \\{\\text{the length of shortest path between $u$ and $v$}\\}$\n\nLet $M$ be the adjacency matrix of $G$.\n\nDefine graph $G_2$ on the same set of vertices with adjacency matrix $N$, where\n\n$N_{ij}=\\left\\{\\begin{array} {lll} 1 &\\text{if}\\; M_{ij}>0 \\text{ or } P_{ij}>0, \\text{ where }P=M^2\\\\0 &\\text{otherwise} \\end{array}\\right.$\n\nWhich one of the following statements is true?",
+    "text": "Let $G=(V, E)$ be an undirected unweighted connected graph. The *diameter* of $G$ is defined as:\n\n$$\\text{diam}(G)=\\displaystyle \\max_{u,v\\in V} \\{\\text{the length of shortest path between $u$ and $v$}\\}$$\n\nLet $M$ be the adjacency matrix of $G$.\n\nDefine graph $G_2$ on the same set of vertices with adjacency matrix $N$, where\n\n$$N_{ij}=\\left\\{\\begin{array} {lll} 1 &\\text{if}\\; M_{ij}>0 \\text{ or } P_{ij}>0, \\text{ where }P=M^2\\\\0 &\\text{otherwise} \\end{array}\\right.$$\n\nWhich one of the following statements is true?",
     "options": [
       "$\\text{diam}(G_2)\\leq\\lceil \\text{diam}(G)/2\\rceil$",
       "$\\lceil \\text{diam}(G)/2\\rceil<\\text{diam}(G_2)< \\text{diam}(G)$",
@@ -1225,7 +1225,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following language:\n\n$L= \\{ w \\in \\{0,1\\}^* \\mid w \\text{ ends with the substring } 011 \\}$\n\nWhich one of the following deterministic finite automata accepts $L?$",
+    "text": "Consider the following language:\n\n$$L= \\{ w \\in \\{0,1\\}^* \\mid w \\text{ ends with the substring } 011 \\}$$\n\nWhich one of the following deterministic finite automata accepts $L?$",
     "options": [
       "![Question diagram](/questions/gate-cse-2021-set-1/diagram-12.png)",
       "![Question diagram](/questions/gate-cse-2021-set-1/diagram-13.png)",
@@ -1251,7 +1251,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 2,
-    "text": "For a Turing machine $M$, $\\langle M \\rangle$ denotes an encoding of $M$. Consider the following two languages.\n\n$\\begin{array}{ll} L_1 = \\{ \\langle M \\rangle \\mid M \\text{ takes more than } 2021 \\text{ steps on all inputs} \\} \\\\ L_2 = \\{ \\langle M \\rangle \\mid M\\text{ takes more than } 2021 \\text{ steps on some input} \\} \\end{array}$\n\nWhich one of the following options is correct?",
+    "text": "For a Turing machine $M$, $\\langle M \\rangle$ denotes an encoding of $M$. Consider the following two languages.\n\n$$\\begin{array}{ll} L_1 = \\{ \\langle M \\rangle \\mid M \\text{ takes more than } 2021 \\text{ steps on all inputs} \\} \\\\ L_2 = \\{ \\langle M \\rangle \\mid M\\text{ takes more than } 2021 \\text{ steps on some input} \\} \\end{array}$$\n\nWhich one of the following options is correct?",
     "options": [
       "Both $L_1$ and $L_2$ are decidable",
       "$L_1$ is decidable and $L_2$ is undecidable",
@@ -1277,7 +1277,7 @@
     "session": "Set 1",
     "type": "MSQ",
     "marks": 2,
-    "text": "Define $R_n$ to be the maximum amount earned by cutting a rod of length $n$ meters into one or more pieces of integer length and selling them. For $i>0$, let $p[i]$ denote the selling price of a rod whose length is $i$ meters. Consider the array of prices:\n\n$\\text{p}[1]=1,\\text{p}[2]=5,\\text{p}[3]=8,\\text{p}[4]=9,\\text{p}[5]=10,\\text{p}[6]=17,\\text{p}[7]=18$Which of the following statements is/are correct about $R_7$?",
+    "text": "Define $R_n$ to be the maximum amount earned by cutting a rod of length $n$ meters into one or more pieces of integer length and selling them. For $i>0$, let $p[i]$ denote the selling price of a rod whose length is $i$ meters. Consider the array of prices:\n\n$$\\text{p}[1]=1,\\text{p}[2]=5,\\text{p}[3]=8,\\text{p}[4]=9,\\text{p}[5]=10,\\text{p}[6]=17,\\text{p}[7]=18$$Which of the following statements is/are correct about $R_7$?",
     "options": [
       "$R_7=18$",
       "$R_7=19$",
@@ -1568,7 +1568,7 @@
     "session": "Set 1",
     "type": "NAT",
     "marks": 2,
-    "text": "In a pushdown automaton $P=(Q, \\Sigma, \\Gamma, \\delta, q_0, F)$, a transition of the form,\n\n![Question diagram](/questions/gate-cse-2021-set-1/diagram-17.png)\n\nwhere $p,q \\in Q$, $a \\in \\Sigma \\cup \\{ \\epsilon \\}$, and $X,Y \\in \\Gamma \\cup \\{ \\epsilon \\}$, represents $(q,Y) \\in \\delta(p,a,X).$Consider the following pushdown automaton over the input alphabet $\\Sigma = \\{a,b\\}$ and stack alphabet $\\Gamma = \\{ \\#, A\\}$.\n\n![Question diagram](/questions/gate-cse-2021-set-1/diagram-18.png)\n\nThe number of strings of length $100$ accepted by the above pushdown automaton is ___________",
+    "text": "In a pushdown automaton $P=(Q, \\Sigma, \\Gamma, \\delta, q_0, F)$, a transition of the form,\n\n![Question diagram](/questions/gate-cse-2021-set-1/diagram-17.png)\n\nwhere $p,q \\in Q$, $a \\in \\Sigma \\cup \\{ \\epsilon \\}$, and $X,Y \\in \\Gamma \\cup \\{ \\epsilon \\}$, represents $$(q,Y) \\in \\delta(p,a,X).$$Consider the following pushdown automaton over the input alphabet $\\Sigma = \\{a,b\\}$ and stack alphabet $\\Gamma = \\{ \\#, A\\}$.\n\n![Question diagram](/questions/gate-cse-2021-set-1/diagram-18.png)\n\nThe number of strings of length $100$ accepted by the above pushdown automaton is ___________",
     "options": [],
     "answer": [
       "50"
@@ -1593,7 +1593,7 @@
     "session": "Set 1",
     "type": "NAT",
     "marks": 2,
-    "text": "Consider the following matrix.$\\begin{pmatrix} 0 & 1 & 1 & 1\\\\ 1& 0& 1 & 1\\\\ 1& 1 & 0 & 1 \\\\1 & 1 & 1 & 0 \\end{pmatrix}$The largest eigenvalue of the above matrix is __________.",
+    "text": "Consider the following matrix.$$\\begin{pmatrix} 0 & 1 & 1 & 1\\\\ 1& 0& 1 & 1\\\\ 1& 1 & 0 & 1 \\\\1 & 1 & 1 & 0 \\end{pmatrix}$$The largest eigenvalue of the above matrix is __________.",
     "options": [],
     "answer": [
       "3"

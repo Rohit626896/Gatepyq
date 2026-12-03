@@ -111,7 +111,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "$\\text{ What is the missing number in the following sequence?}$\n\n$2,\\,12,\\,60,\\,240,\\,720,\\,1440,\\,\\underline{\\;\\;\\;\\;\\;\\;\\;\\;},0$",
+    "text": "$\\text{ What is the missing number in the following sequence?}$\n\n$$2,\\,12,\\,60,\\,240,\\,720,\\,1440,\\,\\underline{\\;\\;\\;\\;\\;\\;\\;\\;},0$$",
     "options": [
       "$2880$",
       "$1440$",
@@ -579,7 +579,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Match the following:\n$\\begin{array}{|l|l|}\\hline \\textbf{Field} & \\textbf{Length in bits} \\\\\\hline \\text{P. UDP Header's Port Number} & \\text{I. 48} \\\\ \\text{Q. Ethernet MAC Address} & \\text{II. 8} \\\\ \\text{R. IPv6 Next Header} & \\text{III. 32} \\\\ \\text{S. TCP Header's Sequence Number} & \\text{IV. 16} \\\\\\hline \\end{array}$",
+    "text": "Match the following:\n$$\\begin{array}{|l|l|}\\hline \\textbf{Field} & \\textbf{Length in bits} \\\\\\hline \\text{P. UDP Header's Port Number} & \\text{I. 48} \\\\ \\text{Q. Ethernet MAC Address} & \\text{II. 8} \\\\ \\text{R. IPv6 Next Header} & \\text{III. 32} \\\\ \\text{S. TCP Header's Sequence Number} & \\text{IV. 16} \\\\\\hline \\end{array}$$",
     "options": [
       "$\\text{P-III, Q-IV, R-II, S-I}$",
       "$\\text{P-II, Q-I, R-IV, S-III}$",
@@ -605,7 +605,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Consider the following statements regarding the slow start phase of the TCP congestion control algorithm. Note that cwnd stands for the TCP congestion window and MSS window denotes the Maximum Segments Size:\n\ni. The cwnd increases by $2$ MSS on every successful acknowledgment\nii. The cwnd approximately doubles on every successful acknowledgment\niii. The cwnd increases by $1$ MSS every round trip time\niv. The cwnd approximately doubles every round trip time\n\nWhich one of the following is correct?",
+    "text": "Consider the following statements regarding the slow start phase of the TCP congestion control algorithm. Note that *cwnd *stands for the TCP congestion window and MSS window denotes the Maximum Segments Size:\n\ni. The *cwnd *increases by $2$ MSS on every successful acknowledgment\nii. The *cwnd *approximately doubles on every successful acknowledgment\niii. The *cwnd *increases by $1$ MSS every round trip time\niv. The *cwnd *approximately doubles every round trip time\n\nWhich one of the following is correct?",
     "options": [
       "Only $\\text{(ii)}$ and $\\text{(iii)}$ are true",
       "Only $\\text{(i)}$ and $\\text{(iii)}$ are true",
@@ -958,7 +958,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the first-order logic sentence\n\n$\\varphi \\equiv \\exists \\: s \\: \\exists \\: t \\: \\exists \\: u \\: \\forall \\: v \\: \\forall \\: w \\forall \\: x \\: \\forall \\: y \\: \\psi(s, t, u, v, w, x, y)$\n\nwhere $\\psi(s, t, u, v, w, x, y, )$ is a quantifier-free first-order logic formula using only predicate symbols, and possibly equality, but no function symbols. Suppose $\\varphi$ has a model with a universe containing $7$ elements.\n\nWhich one of the following statements is necessarily true?",
+    "text": "Consider the first-order logic sentence\n\n$$\\varphi \\equiv \\exists \\: s \\: \\exists \\: t \\: \\exists \\: u \\: \\forall \\: v \\: \\forall \\: w \\forall \\: x \\: \\forall \\: y \\: \\psi(s, t, u, v, w, x, y)$$\n\nwhere $\\psi(s, t, u, v, w, x, y, )$ is a quantifier-free first-order logic formula using only predicate symbols, and possibly equality, but no function symbols. Suppose $\\varphi$ has a model with a universe containing $7$ elements.\n\nWhich one of the following statements is necessarily true?",
     "options": [
       "There exists at least one model of $\\varphi$ with universe of size less than or equal to $3$",
       "There exists no model of $\\varphi$ with universe of size less than or equal to $3$",
@@ -1036,7 +1036,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Assume that multiplying a matrix $G_1$ of dimension $p \\times q$ with another matrix $G_2$ of dimension $q \\times r$ requires $pqr$ scalar multiplications. Computing the product of $n$ matrices $G_1G_2G_3 \\dots G_n$ can be done by parenthesizing in different ways. Define $G_i G_{i+1}$ as an explicitly computed pair for a given paranthesization if they are directly multiplied. For example, in the matrix multiplication chain $G_1G_2G_3G_4G_5G_6$ using parenthesization $(G_1(G_2G_3))(G_4(G_5G_6)), G_2G_3$ and $G_5G_6$ are only explicitly computed pairs.\n\nConsider a matrix multiplication chain $F_1F_2F_3F_4F_5$, where matrices $F_1, F_2, F_3, F_4$ and $F_5$ are of dimensions $2 \\times 25, 25 \\times 3, 3 \\times 16, 16 \\times 1$ and $1 \\times 1000$, respectively. In the parenthesization of $F_1F_2F_3F_4F_5$ that minimizes the total number of scalar multiplications, the explicitly computed pairs is/are",
+    "text": "Assume that multiplying a matrix $G_1$ of dimension $p \\times q$ with another matrix $G_2$ of dimension $q \\times r$ requires $pqr$ scalar multiplications. Computing the product of $n$ matrices $G_1G_2G_3 \\dots G_n$ can be done by parenthesizing in different ways. Define $G_i G_{i+1}$ as an **explicitly computed pair **for a given paranthesization if they are directly multiplied. For example, in the matrix multiplication chain $G_1G_2G_3G_4G_5G_6$ using parenthesization $(G_1(G_2G_3))(G_4(G_5G_6)), G_2G_3$ and $G_5G_6$ are only explicitly computed pairs.\n\nConsider a matrix multiplication chain $F_1F_2F_3F_4F_5$, where matrices $F_1, F_2, F_3, F_4$ and $F_5$ are of dimensions $2 \\times 25, 25 \\times 3, 3 \\times 16, 16 \\times 1$ and $1 \\times 1000$, respectively. In the parenthesization of $F_1F_2F_3F_4F_5$ that minimizes the total number of scalar multiplications, the explicitly computed pairs is/are",
     "options": [
       "$F_1F_2$ and $F_3F_4$ only",
       "$F_2F_3$ only",
@@ -1088,7 +1088,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the unsigned 8-bit fixed point binary number representation, below,\n\n$b_7 \\: \\: b_6 \\: \\: b_5 \\: \\: b_4 \\: \\: b_3 \\: \\: \\cdot b_2 \\: \\: b_1 \\: \\: b_0$\n\nwhere the position of the primary point is between $b_3$ and $b_2$ . Assume $b_7$ is the most significant bit. Some of the decimal numbers listed below cannot be represented exactly in the above representation:\n\ni. $31.500$\nii. $0.875$\niii. $12.100$\niv. $3.001$\n\nWhich one of the following statements is true?",
+    "text": "Consider the unsigned 8-bit fixed point binary number representation, below,\n\n$$b_7 \\: \\: b_6 \\: \\: b_5 \\: \\: b_4 \\: \\: b_3 \\: \\: \\cdot b_2 \\: \\: b_1 \\: \\: b_0$$\n\nwhere the position of the primary point is between $b_3$ and $b_2$ . Assume $b_7$ is the most significant bit. Some of the decimal numbers listed below **cannot **be represented **exactly **in the above representation:\n\ni. $31.500$\nii. $0.875$\niii. $12.100$\niv. $3.001$\n\nWhich one of the following statements is true?",
     "options": [
       "None of $i, ii, iii, iv$ can be exactly represented",
       "Only $ii$ cannot be exactly represented",
@@ -1244,7 +1244,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "In a system, there are three types of resources: $E, F$ and $G$. Four processes $P_0$, $P_1$, $P_2$ and $P_3$ execute concurrently. At the outset, the processes have declared their maximum resource requirements using a matrix named Max as given below. For example, Max[$P_2, F$] is the maximum number of instances of $F$ that $P_2$ would require. The number of instances of the resources allocated to the various processes at any given state is given by a matrix named Allocation.\n\nConsider a state of the system with the Allocation matrix as shown below, and in which $3$ instances of $E$ and $3$ instances of $F$ are only resources available.\n\n$\\begin{array}{|l|}\\hline \\textbf{Allocation} \\\\\\hline & \\text{E} & \\text{F} & \\text{G} \\\\\\hline \\text{$P_0$} & \\text{1} & \\text{0} & \\text{1} \\\\\\hline \\text{$P_1$} & \\text{1} & \\text{1} & \\text{2}\\\\\\hline \\text{$P_2$} & \\text{1} & \\text{0} & \\text{3}\\\\\\hline \\text{$P_3$} & \\text{2} & \\text{0} & \\text{0}\\\\\\hline \\end{array} \\begin{array}{|l|}\\hline \\textbf{Max} \\\\\\hline & \\text{E} & \\text{F} & \\text{G} \\\\\\hline \\text{$P_0$} & \\text{4} & \\text{3} & \\text{1} \\\\\\hline \\text{$P_1$} & \\text{2} & \\text{1} & \\text{4}\\\\\\hline \\text{$P_2$} & \\text{1} & \\text{3} & \\text{3}\\\\\\hline \\text{$P_3$} & \\text{5} & \\text{4} & \\text{1}\\\\\\hline \\end{array}$\n\nFrom the perspective of deadlock avoidance, which one of the following is true?",
+    "text": "In a system, there are three types of resources: $E, F$ and $G$. Four processes $P_0$, $P_1$, $P_2$ and $P_3$ execute concurrently. At the outset, the processes have declared their maximum resource requirements using a matrix named Max as given below. For example, Max[$P_2, F$] is the maximum number of instances of $F$ that $P_2$ would require. The number of instances of the resources allocated to the various processes at any given state is given by a matrix named Allocation.\n\nConsider a state of the system with the Allocation matrix as shown below, and in which $3$ instances of $E$ and $3$ instances of $F$ are only resources available.\n\n$$\\begin{array}{|l|}\\hline \\textbf{Allocation} \\\\\\hline & \\text{E} & \\text{F} & \\text{G} \\\\\\hline \\text{$P_0$} & \\text{1} & \\text{0} & \\text{1} \\\\\\hline \\text{$P_1$} & \\text{1} & \\text{1} & \\text{2}\\\\\\hline \\text{$P_2$} & \\text{1} & \\text{0} & \\text{3}\\\\\\hline \\text{$P_3$} & \\text{2} & \\text{0} & \\text{0}\\\\\\hline \\end{array} \\begin{array}{|l|}\\hline \\textbf{Max} \\\\\\hline & \\text{E} & \\text{F} & \\text{G} \\\\\\hline \\text{$P_0$} & \\text{4} & \\text{3} & \\text{1} \\\\\\hline \\text{$P_1$} & \\text{2} & \\text{1} & \\text{4}\\\\\\hline \\text{$P_2$} & \\text{1} & \\text{3} & \\text{3}\\\\\\hline \\text{$P_3$} & \\text{5} & \\text{4} & \\text{1}\\\\\\hline \\end{array}$$\n\nFrom the perspective of deadlock avoidance, which one of the following is true?",
     "options": [
       "The system is in $safe$ state",
       "The system is not in $safe$ state, but would be $safe$ if one more instance of $E$ were available",
@@ -1270,7 +1270,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following solution to the producer-consumer synchronization problem. The shared buffer size is $N$. Three semaphores $empty$, $full$ and $mutex$ are defined with respective initial values of $0, N$ and $1$. Semaphore $empty$ denotes the number of available slots in the buffer, for the consumer to read from. Semaphore $full$ denotes the number of available slots in the buffer, for the producer to write to. The placeholder variables, denoted by $P$, $Q$, $R$ and $S$, in the code below can be assigned either $empty$ or $full$. The valid semaphore operations are: $wait()$ and $sigmal()$.\n$\\begin{array}{|l|l|}\\hline \\text{Producer:} & \\text{Consumer:} \\\\\\hline \\text{do \\{} & \\text{do \\{} \\\\ \\quad\\text{ wait (P);} & \\quad\\text{ wait (R);} \\\\ \\quad\\text{ wait (mutex);} & \\quad\\text{ wait (mutex);} \\\\ \\quad \\text{ //Add item to buffer} & \\quad \\text{ //consume item from buffer} \\\\ \\quad\\text{ signal (mutex);} & \\quad\\text{ signal (mutex);} \\\\ \\quad \\text{ signal (Q);} & \\quad\\text{ signal (S);} \\\\ \\text{\\}while (1); }& \\text{\\}while (1);} \\\\ \\hline \\end{array}$\nWhich one of the following assignments tp $P$, $Q$, $R$ and $S$ will yield the correct solution?",
+    "text": "Consider the following solution to the producer-consumer synchronization problem. The shared buffer size is $N$. Three semaphores $empty$, $full$ and $mutex$ are defined with respective initial values of $0, N$ and $1$. Semaphore $empty$ denotes the number of available slots in the buffer, for the consumer to read from. Semaphore $full$ denotes the number of available slots in the buffer, for the producer to write to. The placeholder variables, denoted by $P$, $Q$, $R$ and $S$, in the code below can be assigned either $empty$ or $full$. The valid semaphore operations are: $wait()$ and $sigmal()$.\n$$\\begin{array}{|l|l|}\\hline \\text{Producer:} & \\text{Consumer:} \\\\\\hline \\text{do \\{} & \\text{do \\{} \\\\ \\quad\\text{ wait (P);} & \\quad\\text{ wait (R);} \\\\ \\quad\\text{ wait (mutex);} & \\quad\\text{ wait (mutex);} \\\\ \\quad \\text{ //Add item to buffer} & \\quad \\text{ //consume item from buffer} \\\\ \\quad\\text{ signal (mutex);} & \\quad\\text{ signal (mutex);} \\\\ \\quad \\text{ signal (Q);} & \\quad\\text{ signal (S);} \\\\ \\text{\\}while (1); }& \\text{\\}while (1);} \\\\ \\hline \\end{array}$$\nWhich one of the following assignments tp $P$, $Q$, $R$ and $S$ will yield the correct solution?",
     "options": [
       "$P: full, \\ \\ \\ Q:full, \\ \\ \\ R:empty, \\ \\ \\ S:empty$",
       "$P: empty, \\ \\ \\ Q: empty, \\ \\ \\ R:full, \\ \\ \\ S:full$",
@@ -1322,7 +1322,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following four relational schemas. For each schema , all non-trivial functional dependencies are listed, The bolded attributes are the respective primary keys.\n\n$\\text{Schema I:}$ Registration(rollno, courses)\n\nField ‘courses’ is a set-valued attribute containing the set of courses a student has registered for.\n\nNon-trivial functional dependency\n\nrollno $\\rightarrow$ courses\n\n$\\text{Schema II:}$ Registration (rollno, coursid, email)\n\nNon-trivial functional dependencies:\n\nrollno, courseid $\\rightarrow$ email\n\nemail $\\rightarrow$ rollno\n\n$\\text{Schema III:}$ Registration (rollno, courseid, marks, grade)\n\nNon-trivial functional dependencies:\n\nrollno, courseid, $\\rightarrow$ marks, grade\n\nmarks $\\rightarrow$ grade\n\n$\\text{Schema IV:}$ Registration (rollno, courseid, credit)\n\nNon-trivial functional dependencies:\n\nrollno, courseid $\\rightarrow$ credit\n\ncourseid $\\rightarrow$ credit\n\nWhich one of the relational schemas above is in $\\text{3NF}$ but not in $\\text{BCNF}$?",
+    "text": "Consider the following four relational schemas. For each schema , all non-trivial functional dependencies are listed, The **bolded** attributes are the respective primary keys.\n\n$\\text{Schema I:}$ Registration(<u>rollno</u>, courses)\n\nField ‘courses’ is a set-valued attribute containing the set of courses a student has registered for.\n\nNon-trivial functional dependency\n\nrollno $\\rightarrow$ courses\n\n$\\text{Schema II:}$ Registration (<u>rollno, coursid</u>, email)\n\nNon-trivial functional dependencies:\n\nrollno, courseid $\\rightarrow$ email\n\nemail $\\rightarrow$ rollno\n\n$\\text{Schema III:}$ Registration (<u>rollno, courseid</u>, marks, grade)\n\nNon-trivial functional dependencies:\n\nrollno, courseid, $\\rightarrow$ marks, grade\n\nmarks $\\rightarrow$ grade\n\n$\\text{Schema IV:}$ Registration (<u>rollno, courseid</u>, credit)\n\nNon-trivial functional dependencies:\n\nrollno, courseid $\\rightarrow$ credit\n\ncourseid $\\rightarrow$ credit\n\nWhich one of the relational schemas above is in $\\text{3NF}$ but not in $\\text{BCNF}$?",
     "options": [
       "$\\text{Schema I}$",
       "$\\text{Schema II}$",
@@ -1373,7 +1373,7 @@
     "session": "Main",
     "type": "NAT",
     "marks": 2,
-    "text": "Consider Guwahati, $(G)$ and Delhi $(D)$ whose temperatures can be classified as high $(H)$, medium $(M)$ and low $(L)$. Let $P(H_G)$ denote the probability that Guwahati has high temperature. Similarly, $P(M_G)$ and $P(L_G)$ denotes the probability of Guwahati having medium and low temperatures respectively. Similarly, we use $P(H_D),\\: P(M_D)$ and $P(L_D)$ for Delhi. The following table gives the conditional probabilities for Delhi’s temperature given Guwahati’s temperature. $\\begin{array}{|c|c|c|c|} \\hline & H_D & M_D & L_D \\\\ \\hline H_G & 0.40 & 0.48 & 0.12 \\\\ \\hline M_G & 0.10 & 0.65 & 0.25 \\\\ \\hline L_G & 0.01 & 0.50 & 0.49 \\\\ \\hline \\end{array}$ Consider the first row in the table above. The first entry denotes that if Guwahati has high temperature $(H_G)$ then the probability of Delhi also having a high temperature $(H_D)$ is $0.40;$ i.e., $P(H_D \\mid H_G) = 0.40$. Similarly, the next two entries are $P(M_D \\mid H_G) = 0.48 \\text{ and } P(L_D \\mid H_G) = 0.12$. Similarly for the other rows. If it is known that $P(H_G) = 0.2, \\: P(M_G) = 0.5$, and $P(L_G)=0.3$, then the probability (correct to two decimal places) that Guwahati has high temperature given that Delhi has high temperature is ________.",
+    "text": "Consider Guwahati, $(G)$ and Delhi $(D)$ whose temperatures can be classified as high $(H)$, medium $(M)$ and low $(L)$. Let $P(H_G)$ denote the probability that Guwahati has high temperature. Similarly, $P(M_G)$ and $P(L_G)$ denotes the probability of Guwahati having medium and low temperatures respectively. Similarly, we use $P(H_D),\\: P(M_D)$ and $P(L_D)$ for Delhi. The following table gives the conditional probabilities for Delhi’s temperature given Guwahati’s temperature. $$\\begin{array}{|c|c|c|c|} \\hline & H_D & M_D & L_D \\\\ \\hline H_G & 0.40 & 0.48 & 0.12 \\\\ \\hline M_G & 0.10 & 0.65 & 0.25 \\\\ \\hline L_G & 0.01 & 0.50 & 0.49 \\\\ \\hline \\end{array}$$ Consider the first row in the table above. The first entry denotes that if Guwahati has high temperature $(H_G)$ then the probability of Delhi also having a high temperature $(H_D)$ is $0.40;$ i.e., $P(H_D \\mid H_G) = 0.40$. Similarly, the next two entries are $P(M_D \\mid H_G) = 0.48 \\text{ and } P(L_D \\mid H_G) = 0.12$. Similarly for the other rows. If it is known that $P(H_G) = 0.2, \\: P(M_G) = 0.5$, and $P(L_G)=0.3$, then the probability (correct to two decimal places) that Guwahati has high temperature given that Delhi has high temperature is ________.",
     "options": [],
     "answer": [
       "0.6"
@@ -1473,7 +1473,7 @@
     "session": "Main",
     "type": "NAT",
     "marks": 2,
-    "text": "Consider the weights and values of items listed below. Note that there is only one unit of each item. $\\begin{array}{|c|c|c|}\\hline \\textbf{Item number} & \\textbf{Weight (in Kgs) }& \\textbf{Value (in rupees)} \\\\\\hline \\text{$1$} & \\text{$10$} & \\text{$60$} \\\\\\hline \\text{$2$} & \\text{$7$} & \\text{$28$} \\\\\\hline \\textbf{$3$} & \\text{$4$} & \\text{$20$} \\\\\\hline \\text{$4$} & \\text{$2$} & \\text{$24$} \\\\\\hline \\end{array}$ The task is to pick a subset of these items such that their total weight is no more than $11$ Kgs and their total value is maximized. Moreover, no item may be split. The total value of items picked by an optimal algorithm is denoted by $V_{opt}$. A greedy algorithm sorts the items by their value-to-weight ratios in descending order and packs them greedily, starting from the first item in the ordered list. The total value of items picked by the greedy algorithm is denoted by $V_{greedy}$. The value of $V_{opt}-V_{greedy}$ is ____",
+    "text": "Consider the weights and values of items listed below. Note that there is only one unit of each item. $$\\begin{array}{|c|c|c|}\\hline \\textbf{Item number} & \\textbf{Weight (in Kgs) }& \\textbf{Value (in rupees)} \\\\\\hline \\text{$1$} & \\text{$10$} & \\text{$60$} \\\\\\hline \\text{$2$} & \\text{$7$} & \\text{$28$} \\\\\\hline \\textbf{$3$} & \\text{$4$} & \\text{$20$} \\\\\\hline \\text{$4$} & \\text{$2$} & \\text{$24$} \\\\\\hline \\end{array}$$ The task is to pick a subset of these items such that their total weight is no more than $11$ Kgs and their total value is maximized. Moreover, no item may be split. The total value of items picked by an optimal algorithm is denoted by $V_{opt}$. A greedy algorithm sorts the items by their value-to-weight ratios in descending order and packs them greedily, starting from the first item in the ordered list. The total value of items picked by the greedy algorithm is denoted by $V_{greedy}$. The value of $V_{opt}-V_{greedy}$ is ____",
     "options": [],
     "answer": [
       "16"
@@ -1498,7 +1498,7 @@
     "session": "Main",
     "type": "NAT",
     "marks": 2,
-    "text": "Consider the minterm list form of a Boolean function $F$ given below. $F(P, Q, R, S) = \\Sigma m(0, 2, 5, 7, 9, 11) + d(3, 8, 10, 12, 14)$ Here, $m$ denotes a minterm and $d$ denotes a don't care term. The number of essential prime implicants of the function $F$ is ___",
+    "text": "Consider the minterm list form of a Boolean function $F$ given below. $$F(P, Q, R, S) = \\Sigma m(0, 2, 5, 7, 9, 11) + d(3, 8, 10, 12, 14)$$ Here, $m$ denotes a minterm and $d$ denotes a don't care term. The number of essential prime implicants of the function $F$ is ___",
     "options": [],
     "answer": [
       "3"
@@ -1573,7 +1573,7 @@
     "session": "Main",
     "type": "NAT",
     "marks": 2,
-    "text": "Given a language $L$, define $L^i$ as follows:$L^0 = \\{ \\varepsilon \\}$$L^i = L^{i-1} \\bullet L \\text{ for all } I >0$The order of a language $L$ is defined as the smallest $k$ such that $L^k = L^{k+1}$. Consider the language $L_1 ($over alphabet $0)$ accepted by the following automaton.\n\n![Question diagram](/questions/gate-cse-2018-main/diagram-07.png)\n\nThe order of $L_1$ is ________.",
+    "text": "Given a language $L$, define $L^i$ as follows:$$L^0 = \\{ \\varepsilon \\}$$$$L^i = L^{i-1} \\bullet L \\text{ for all } I >0$$The order of a language $L$ is defined as the smallest $k$ such that $L^k = L^{k+1}$. Consider the language $L_1 ($over alphabet $0)$ accepted by the following automaton.\n\n![Question diagram](/questions/gate-cse-2018-main/diagram-07.png)\n\nThe order of $L_1$ is ________.",
     "options": [],
     "answer": [
       "2"

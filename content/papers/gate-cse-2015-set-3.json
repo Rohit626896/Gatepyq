@@ -33,7 +33,7 @@
     "session": "Set 3",
     "type": "MCQ",
     "marks": 1,
-    "text": "The Tamil version of __________ John Abraham-starrer Madras Cafe __________ cleared by the Censor Board with no cuts last week, but the film's distributor _______ no takers among the exhibitors for a release in Tamilnadu _______ this Friday.",
+    "text": "The Tamil version of __________ John Abraham-starrer *Madras Cafe* __________ cleared by the Censor Board with no cuts last week, but the film's distributor _______ no takers among the exhibitors for a release in Tamilnadu _______ this Friday.",
     "options": [
       "Mr., was, found, on",
       "a, was, found, at",
@@ -85,7 +85,7 @@
     "session": "Set 3",
     "type": "MCQ",
     "marks": 1,
-    "text": "Select the pair of best expresses a relationship similar to that expressed in the pair:\n\nChildren : Pediatrician",
+    "text": "Select the pair of best expresses a relationship similar to that expressed in the pair:\n\n**Children : Pediatrician**",
     "options": [
       "Adult : Orthopaedist",
       "Females : Gynaecologist",
@@ -447,12 +447,12 @@
     "session": "Set 3",
     "type": "MCQ",
     "marks": 1,
-    "text": "In a web server, ten WebPages are stored with the URLs of the form http://www.yourname.com/var.html; where var is a different number from 1 to 10 for each Webpage. Suppose the client stores the Webpage with var = 1 (say W1) in the local machine, edits and then tests. Rest of the Webpages remains on the web server. W1 contains several relative URLs of the form \"var.html\" referring to the other Webpages. Which one of the following statements needs to be added in W1, so that all the relative URLs in W1 refer to the appropriate Webpages on the web server?",
+    "text": "In a web server, ten WebPages are stored with the URLs of the form http://www.yourname.com/*var*.html; where *var *is a different number from 1 to 10 for each Webpage. Suppose the client stores the Webpage with *var *= 1 (say W1) in the local machine, edits and then tests. Rest of the Webpages remains on the web server. W1 contains several relative URLs of the form \"*var*.html\" referring to the other Webpages. Which one of the following statements needs to be added in W1, so that all the relative URLs in W1 refer to the appropriate Webpages on the web server?",
     "options": [
-      "<a href: \"http://www.yourname.com/\", href:\"...var.html\">",
+      "<a href: \"http://www.yourname.com/\", href:\"...*var*.html\">",
       "<base href: \"http://www.yourname.com/\">",
       "<a href: \"http://www.yourname.com/\">",
-      "<base href: \"http://www.yourname.com/\", range:\"...var.html\">"
+      "<base href: \"http://www.yourname.com/\", range:\"...*var*.html\">"
     ],
     "answer": [
       "1"
@@ -499,7 +499,7 @@
     "session": "Set 3",
     "type": "MCQ",
     "marks": 1,
-    "text": "Two processes $X$ and $Y$ need to access a critical section. Consider the following synchronization construct used by both the processes$\\begin{array}{|l|l|}\\hline \\text{Process X} & \\text{Process Y} \\\\ \\hline \\text{/* other code for process X*/} & \\text{/* other code for process Y */} \\\\ \\text{while (true)} & \\text{while (true)} \\\\ \\text{\\{} & \\text{\\{} \\\\ \\quad\\text{varP = true;} & \\quad \\text{varQ = true;} \\\\ \\quad\\text{while (varQ == true)} &\\quad \\text{while (varP == true)}\\\\ \\quad\\text{\\{} & \\quad\\text{\\{} \\\\ \\quad\\quad\\text{/* Critical Section */} & \\quad\\quad\\text{/* Critical Section */} \\\\ \\quad\\quad\\text{varP = false;} &\\quad\\quad \\text{varQ = false;} \\\\ \\quad\\text{\\}} & \\quad\\text{\\}} \\\\ \\text{\\}} & \\text{\\}} \\\\ \\text{/* other code for process X */} & \\text{/* other code for process Y */}\\\\ \\\\ \\hline \\end{array}$\n\nHere varP and varQ are shared variables and both are initialized to false. Which one of the following statements is true?",
+    "text": "Two processes $X$ and $Y$ need to access a critical section. Consider the following synchronization construct used by both the processes$$\\begin{array}{|l|l|}\\hline \\text{Process X} & \\text{Process Y} \\\\ \\hline \\text{/* other code for process X*/} & \\text{/* other code for process Y */} \\\\ \\text{while (true)} & \\text{while (true)} \\\\ \\text{\\{} & \\text{\\{} \\\\ \\quad\\text{varP = true;} & \\quad \\text{varQ = true;} \\\\ \\quad\\text{while (varQ == true)} &\\quad \\text{while (varP == true)}\\\\ \\quad\\text{\\{} & \\quad\\text{\\{} \\\\ \\quad\\quad\\text{/* Critical Section */} & \\quad\\quad\\text{/* Critical Section */} \\\\ \\quad\\quad\\text{varP = false;} &\\quad\\quad \\text{varQ = false;} \\\\ \\quad\\text{\\}} & \\quad\\text{\\}} \\\\ \\text{\\}} & \\text{\\}} \\\\ \\text{/* other code for process X */} & \\text{/* other code for process Y */}\\\\ \\\\ \\hline \\end{array}$$\n\nHere *varP* and *varQ* are shared variables and both are initialized to false. Which one of the following statements is true?",
     "options": [
       "The proposed solution prevents deadlock but fails to guarantee mutual exclusion",
       "The proposed solution guarantees mutual exclusion but fails to prevent deadlock",
@@ -987,7 +987,7 @@
     "session": "Set 3",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the partial Schedule $S$ involving two transactions $T1$ and $T2$. Only the $\\textit{read}$ and the $\\textit{write}$ operations have been shown. The $\\textit{read}$ operation on data item $P$ is denoted by $\\textit{read(P)}$ and $\\textit{write}$ operation on data item $P$ is denoted by $\\textit{write(P)}$.\n$\\overset{\\large{\\text{Schedule S}}}{\\begin{array}{c|ll} \\textbf{Time Instance}& \\rlap{\\text{Transaction ID}}\\\\&\\textbf{T1}& \\textbf{T2} \\\\\\hline 1& \\text{read(A)} \\\\ 2& \\text{write(A)}\\\\ 3& & \\text{read(C)} \\\\ 4& & \\text{write(C)} \\\\ 5& & \\text{read(B)} \\\\ 6& & \\text{write(B)} \\\\ 7& & \\text{read(A)} \\\\ 8& & \\text{commit} \\\\ 9& \\text{read(B)} \\\\ \\end{array}}$\n\nSuppose that the transaction $T1$ fails immediately after time instance 9. Which of the following statements is correct?",
+    "text": "Consider the partial Schedule $S$ involving two transactions $T1$ and $T2$. Only the $\\textit{read}$ and the $\\textit{write}$ operations have been shown. The $\\textit{read}$ operation on data item $P$ is denoted by $\\textit{read(P)}$ and $\\textit{write}$ operation on data item $P$ is denoted by $\\textit{write(P)}$.\n$$\\overset{\\large{\\text{Schedule S}}}{\\begin{array}{c|ll} \\textbf{Time Instance}& \\rlap{\\text{Transaction ID}}\\\\&\\textbf{T1}& \\textbf{T2} \\\\\\hline 1& \\text{read(A)} \\\\ 2& \\text{write(A)}\\\\ 3& & \\text{read(C)} \\\\ 4& & \\text{write(C)} \\\\ 5& & \\text{read(B)} \\\\ 6& & \\text{write(B)} \\\\ 7& & \\text{read(A)} \\\\ 8& & \\text{commit} \\\\ 9& \\text{read(B)} \\\\ \\end{array}}$$\n\nSuppose that the transaction $T1$ fails immediately after time instance 9. Which of the following statements is correct?",
     "options": [
       "$T2$ must be aborted and then both $T1$ and $T2$ must be re-started to ensure transaction atomicity",
       "Schedule $S$ is non-recoverable and cannot ensure transaction atomicity",
@@ -1039,7 +1039,7 @@
     "session": "Set 3",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following grammar G\n\n$S \\rightarrow F \\mid H$\n\n$F \\rightarrow p \\mid c$\n\n$H \\rightarrow d \\mid c$\n\nWhere $S$, $F$, and $H$ are non-terminal symbols, $p, d$, and $c$ are terminal symbols. Which of the following statement(s) is/are correct?\n\nS1: LL(1) can parse all strings that are generated using grammar G\n\nS2: LR(1) can parse all strings that are generated using grammar G",
+    "text": "Consider the following grammar *G*\n\n$S \\rightarrow F \\mid H$\n\n$F \\rightarrow p \\mid c$\n\n$H \\rightarrow d \\mid c$\n\nWhere $S$, $F$, and $H$ are non-terminal symbols, $p, d$, and $c$ are terminal symbols. Which of the following statement(s) is/are correct?\n\nS1: LL(1) can parse all strings that are generated using grammar *G*\n\nS2: LR(1) can parse all strings that are generated using grammar *G*",
     "options": [
       "Only S1",
       "Only S2",
@@ -1117,7 +1117,7 @@
     "session": "Set 3",
     "type": "MCQ",
     "marks": 2,
-    "text": "For the processes listed in the following table, which of the following scheduling schemes will give the lowest average turnaround time?$\\small \\begin{array}{|c|c|c|} \\hline \\textbf{Process} & \\textbf{Arrival Time} & \\textbf{Process Time}\\\\\\hline \\text{A} & 0 & 3 \\\\\\hline \\text{B} & 1 & 6 \\\\\\hline \\text{C} & 4 & 4 \\\\\\hline \\text{D} & 6 & 2 \\\\\\hline \\end{array}$",
+    "text": "For the processes listed in the following table, which of the following scheduling schemes will give the lowest average turnaround time?$$\\small \\begin{array}{|c|c|c|} \\hline \\textbf{Process} & \\textbf{Arrival Time} & \\textbf{Process Time}\\\\\\hline \\text{A} & 0 & 3 \\\\\\hline \\text{B} & 1 & 6 \\\\\\hline \\text{C} & 4 & 4 \\\\\\hline \\text{D} & 6 & 2 \\\\\\hline \\end{array}$$",
     "options": [
       "First Come First Serve",
       "Non-preemptive Shortest job first",
@@ -1499,7 +1499,7 @@
     "session": "Set 3",
     "type": "NAT",
     "marks": 2,
-    "text": "Suppose $c = \\langle c[0], \\dots, c[k-1]\\rangle$ is an array of length $k$, where all the entries are from the set $\\{0, 1\\}$. For any positive integers $a \\text{ and } n$, consider the following pseudocode.\n\n```c\nDOSOMETHING (c, a, n)\n \nz ← 1\nfor i ← 0 to k-1\n     do z ← z² mod n\n     if c[i]=1\n           then z ← (z × a) mod n\nreturn z\n```\n\nIf $k=4, c = \\langle 1, 0, 1, 1 \\rangle , a = 2, \\text{ and } n=8$, then the output of DOSOMETHING(c, a, n) is _______.",
+    "text": "Suppose $c = \\langle c[0], \\dots, c[k-1]\\rangle$ is an array of length $k$, where all the entries are from the set $\\{0, 1\\}$. For any positive integers $a \\text{ and } n$, consider the following pseudocode.\n\n```c\nDOSOMETHING (c, a, n)\n \nz ← 1\nfor i ← 0 to k-1\n     do z ← z² mod n\n     if c[i]=1\n           then z ← (z × a) mod n\nreturn z\n```\n\nIf $k=4, c = \\langle 1, 0, 1, 1 \\rangle , a = 2, \\text{ and } n=8$, then the output of DOSOMETHING(*c, a, n)* is _______.",
     "options": [],
     "answer": [
       "0"
@@ -1524,7 +1524,7 @@
     "session": "Set 3",
     "type": "NAT",
     "marks": 2,
-    "text": "The velocity $v$ (in kilometer/minute) of a motorbike which starts form rest, is given at fixed intervals of time $t$ (in minutes) as follows:\n\n| t | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 | 20 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| v | 10 | 18 | 25 | 29 | 32 | 20 | 11 | 5 | 2 | 0 |\n\nThe approximate distance (in kilometers) rounded to two places of decimals covered in 20 minutes using Simpson's $1/3^{rd}$ rule is ________.",
+    "text": "The velocity $v$ (in kilometer/minute) of a motorbike which starts form rest, is given at fixed intervals of time $t$ (in minutes) as follows:\n\n:::question-table\n{\"rows\":[[{\"text\":\"*t*\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"2\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"4\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"6\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"8\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"10\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"12\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"14\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"16\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"18\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"20\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}],[{\"text\":\"*v*\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"10\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"18\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"25\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"29\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"32\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"20\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"11\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"5\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"2\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}]],\"bordered\":true}\n:::\n\nThe approximate distance (in kilometers) rounded to two places of decimals covered in 20 minutes using Simpson's $1/3^{rd}$ rule is ________.",
     "options": [],
     "answer": [
       "309.33"
@@ -1549,7 +1549,7 @@
     "session": "Set 3",
     "type": "NAT",
     "marks": 2,
-    "text": "Consider the following reservation table for a pipeline having three stages $S_1, S_2 \\text{ and } S_3$. $\\begin{array}{|l|l|} \\hline \\textbf{Time} \\rightarrow \\\\\\hline & \\text{1}& \\text{2} & \\text{$3$} & \\text{$4$} & \\text{$5$} \\\\\\hline \\textbf{$S _1$} & \\text{$X$} & & & & \\text{$X$}\\\\\\hline \\textbf{$S _2$} & & \\text{$X$} & & \\text{$X$}\\\\\\hline \\textbf{$S _3$} & & & \\text{$X$} & \\\\\\hline \\end{array}$ The minimum average latency (MAL) is ______",
+    "text": "Consider the following reservation table for a pipeline having three stages $S_1, S_2 \\text{ and } S_3$. $$\\begin{array}{|l|l|} \\hline \\textbf{Time} \\rightarrow \\\\\\hline & \\text{1}& \\text{2} & \\text{$3$} & \\text{$4$} & \\text{$5$} \\\\\\hline \\textbf{$S _1$} & \\text{$X$} & & & & \\text{$X$}\\\\\\hline \\textbf{$S _2$} & & \\text{$X$} & & \\text{$X$}\\\\\\hline \\textbf{$S _3$} & & & \\text{$X$} & \\\\\\hline \\end{array}$$ The minimum average latency (MAL) is ______",
     "options": [],
     "answer": [
       "3"

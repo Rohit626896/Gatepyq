@@ -85,7 +85,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Nobody knows how the Indian cricket team is going to cope with the difficult and seamer-friendly wickets in Australia.\n\nChoose the option which is closest in meaning to the underlined phrase in the above sentence.",
+    "text": "Nobody knows how the Indian cricket team is going to **<u>cope with</u>** the difficult and seamer-friendly wickets in Australia.\n\nChoose the option which is closest in meaning to the underlined phrase in the above sentence.",
     "options": [
       "Put up with.",
       "Put in with.",
@@ -241,7 +241,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "In a $2 \\times 4$ rectangle grid shown below, each cell is rectangle. How many rectangles can be observed in the grid?\n\n$\\begin{array}{|c|c|c|c|c|}\\hline{\\;\\;\\;}&{\\;\\;\\;}&{\\;\\;\\;}&{\\;\\;\\;}\\\\\\hline{}&{}&{}&\\\\\\hline\\end{array}$",
+    "text": "In a $2 \\times 4$ rectangle grid shown below, each cell is rectangle. How many rectangles can be observed in the grid?\n\n$$\\begin{array}{|c|c|c|c|c|}\\hline{\\;\\;\\;}&{\\;\\;\\;}&{\\;\\;\\;}&{\\;\\;\\;}\\\\\\hline{}&{}&{}&\\\\\\hline\\end{array}$$",
     "options": [
       "$21$",
       "$27$",
@@ -267,7 +267,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Let, $x_{1} ⊕ x_{2} ⊕ x_{3} ⊕ x_{4}= 0$ where $x_{1}, x_{2}, x_{3}, x_{4}$ are Boolean variables, and $⊕$ is the XOR operator.\n\nWhich one of the following must always be TRUE?",
+    "text": "Let, $x_{1} ⊕ x_{2} ⊕ x_{3} ⊕ x_{4}= 0$ where $x_{1}, x_{2}, x_{3}, x_{4}$ are Boolean variables, and $⊕$ is the XOR operator.\n\nWhich one of the following must always be **TRUE**?",
     "options": [
       "$x_{1}x_{2}x_{3}x_{4} = 0$",
       "$x_{1}x_{3} + x_{2} = 0$",
@@ -318,7 +318,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Language $L_{1}$ is defined by the grammar: $S_{1} \\rightarrow a S_{1} b \\mid \\varepsilon$\n\nLanguage $L_{2}$ is defined by the grammar: $S_{2} \\rightarrow a b S_{2} \\mid \\varepsilon$\n\nConsider the following statements:\n\n•. P: $L_{1}$ is regular\n•. Q: $L_{2}$ is regular\n\nWhich one of the following is TRUE?",
+    "text": "Language $L_{1}$ is defined by the grammar: $S_{1} \\rightarrow a S_{1} b \\mid \\varepsilon$\n\nLanguage $L_{2}$ is defined by the grammar: $S_{2} \\rightarrow a b S_{2} \\mid \\varepsilon$\n\nConsider the following statements:\n\n•. P: $L_{1}$ is regular\n•. Q: $L_{2}$ is regular\n\nWhich one of the following is **TRUE**?",
     "options": [
       "Both $P$ and $Q$ are true.",
       "$P$ is true and $Q$ is false.",
@@ -344,7 +344,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "In an Ethernet local area network, which one of the following statements is TRUE?",
+    "text": "In an Ethernet local area network, which one of the following statements is **TRUE**?",
     "options": [
       "A station stops to sense the channel once it starts transmitting a frame.",
       "The purpose of the jamming signal is to pad the frames that are smaller than the minimum frame size.",
@@ -370,7 +370,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Consider the systems, each consisting of $m$ linear equations in $n$ variables.\n\nI. If $m < n$, then all such systems have a solution.\nII. If $m > n$, then none of these systems has a solution.\nIII. If $m = n$, then there exists a system which has a solution.\n\nWhich one of the following is CORRECT?",
+    "text": "Consider the systems, each consisting of $m$ linear equations in $n$ variables.\n\nI. If $m < n$, then all such systems have a solution.\nII. If $m > n$, then none of these systems has a solution.\nIII. If $m = n$, then there exists a system which has a solution.\n\nWhich one of the following is **CORRECT**?",
     "options": [
       "$\\text{I, II}$ and $\\text{III}$ are true.",
       "Only $\\text{II}$ and $\\text{III}$ are true.",
@@ -446,7 +446,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Match the following:$\\begin{array}{|ll|ll|}\\hline \\text{(P)} & \\text{Lexical analysis} & \\text{(i)} & \\text{Leftmost derivation} \\\\\\hline \\text{(Q)} & \\text{Top down parsing} & \\text{(ii)}& \\text{Type checking} \\\\\\hline \\text{(R)}& \\text{Semantic analysis} & \\text{(iii)} & \\text{Regular expressions} \\\\\\hline \\text{(S)} & \\text{Runtime environment} &\\text{(iv)} & \\text{Activation records} \\\\\\hline \\end{array}$",
+    "text": "Match the following:$$\\begin{array}{|ll|ll|}\\hline \\text{(P)} & \\text{Lexical analysis} & \\text{(i)} & \\text{Leftmost derivation} \\\\\\hline \\text{(Q)} & \\text{Top down parsing} & \\text{(ii)}& \\text{Type checking} \\\\\\hline \\text{(R)}& \\text{Semantic analysis} & \\text{(iii)} & \\text{Regular expressions} \\\\\\hline \\text{(S)} & \\text{Runtime environment} &\\text{(iv)} & \\text{Activation records} \\\\\\hline \\end{array}$$",
     "options": [
       "$\\text{P $\\leftrightarrow$ i, Q $\\leftrightarrow$ ii, R $\\leftrightarrow$ iv, S $\\leftrightarrow$ iii}$",
       "$\\text{P $\\leftrightarrow$ iii, Q $\\leftrightarrow$ i, R $\\leftrightarrow$ ii, S $\\leftrightarrow$ iv}$",
@@ -574,7 +574,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "$N$ items are stored in a sorted doubly linked list. For a delete operation, a pointer is provided to the record to be deleted. For a decrease-key operation, a pointer is provided to the record on which the operation is to be performed.\n\nAn algorithm performs the following operations on the list in this order: $\\Theta \\left(N\\right)$ delete, $O (\\log N)$ insert, $O(\\log N)$ find, and $\\Theta(N)$ decrease-key. What is the time complexity of all these operations put together?",
+    "text": "$N$ items are stored in a sorted doubly linked list. For a *delete* operation, a pointer is provided to the record to be deleted. For a *decrease-key* operation, a pointer is provided to the record on which the operation is to be performed.\n\nAn algorithm performs the following operations on the list in this order: $\\Theta \\left(N\\right)$ *delete*, $O (\\log N)$ *insert*, $O(\\log N)$ *find*, and $\\Theta(N)$ *decrease-key*. What is the time complexity of all these operations put together?",
     "options": [
       "$O(\\log^{2} N)$",
       "$O(N)$",
@@ -626,7 +626,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Assume that the algorithms considered here sort the input sequences in ascending order. If the input is already in the ascending order, which of the following are TRUE?\n\nI. Quicksort runs in $\\Theta (n^2)$ time\nII. Bubblesort runs in $\\Theta (n^2)$ time\nIII. Mergesort runs in $\\Theta (n)$ time\nIV. Insertion sort runs in $\\Theta (n)$ time",
+    "text": "Assume that the algorithms considered here sort the input sequences in ascending order. If the input is already in the ascending order, which of the following are **TRUE**?\n\nI. Quicksort runs in $\\Theta (n^2)$ time\nII. Bubblesort runs in $\\Theta (n^2)$ time\nIII. Mergesort runs in $\\Theta (n)$ time\nIV. Insertion sort runs in $\\Theta (n)$ time",
     "options": [
       "I and II only",
       "I and III only",
@@ -855,7 +855,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 1,
-    "text": "Consider the following types of languages: $L_{1}$: Regular, $L_{2}$: Context-free, $L_{3}$: Recursive, $L_{4}$: Recursively enumerable. Which of the following is/are TRUE ?\n\nI. $\\overline{L_{3}} \\cup L_{4}$ is recursively enumerable.\nII. $\\overline{L_{2}} \\cup L_{3}$ is recursive.\nIII. $L^{*} _{1} \\cap L_{2}$ is context-free.\nIV. $L_{1} \\cup \\overline{L_{2}}$ is context-free.",
+    "text": "Consider the following types of languages: $L_{1}$: Regular, $L_{2}$: Context-free, $L_{3}$: Recursive, $L_{4}$: Recursively enumerable. Which of the following is/are **TRUE ?**\n\nI. $\\overline{L_{3}} \\cup L_{4}$ is recursively enumerable.\nII. $\\overline{L_{2}} \\cup L_{3}$ is recursive.\nIII. $L^{*} _{1} \\cap L_{2}$ is context-free.\nIV. $L_{1} \\cup \\overline{L_{2}}$ is context-free.",
     "options": [
       "I only.",
       "I and III only.",
@@ -1132,7 +1132,7 @@
     "session": "Set 2",
     "type": "NAT",
     "marks": 2,
-    "text": "A network has a data transmission bandwidth of $20 \\times 10^{6}$ bits per second. It uses CSMA/CD in the MAC layer. The maximum signal propagation time from one node to another node is $40$ microseconds. The minimum size of a frame in the network is __________ bytes.",
+    "text": "A network has a data transmission bandwidth of $20 \\times 10^{6}$ bits per second. It uses **CSMA/CD** in the **MAC** layer. The maximum signal propagation time from one node to another node is $40$ microseconds. The minimum size of a frame in the network is __________ bytes.",
     "options": [],
     "answer": [
       "200"
@@ -1157,7 +1157,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following database schedule with two transactions $T_{1}$ and $T_{2}$.\n\n$S= r_{2}\\left(X\\right); r_{1}\\left(X\\right); r_{2} \\left(Y\\right); w_{1} \\left(X\\right); r_{1} \\left(Y\\right); w_{2} \\left(X\\right); a_{1}; a_{2}$\n\nWhere $r_{i} (Z)$ denotes a read operation by transaction $T_{i}$ on a variable $Z$, $w_{i}(Z)$ denotes a write operation by $T_{i}$ on a variable $Z$ and $a_{i}$ denotes an abort by transaction $T_{i}$.\n\nWhich one of the following statements about the above schedule is TRUE?",
+    "text": "Consider the following database schedule with two transactions $T_{1}$ and $T_{2}$.\n\n$S= r_{2}\\left(X\\right); r_{1}\\left(X\\right); r_{2} \\left(Y\\right); w_{1} \\left(X\\right); r_{1} \\left(Y\\right); w_{2} \\left(X\\right); a_{1}; a_{2}$\n\nWhere $r_{i} (Z)$ denotes a read operation by transaction $T_{i}$ on a variable $Z$, $w_{i}(Z)$ denotes a write operation by $T_{i}$ on a variable $Z$ and $a_{i}$ denotes an abort by transaction $T_{i}$.\n\nWhich one of the following statements about the above schedule is **TRUE**?",
     "options": [
       "$S$ is non-recoverable.",
       "$S$ is recoverable, but has a cascading abort.",
@@ -1183,12 +1183,12 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following two statements:\n\nI. If all states of an NFA are accepting states then the language accepted by the NFA is $\\Sigma_{}^{*}$.\nII. There exists a regular language $A$ such that for all languages $B$, $A \\cap B$ is regular.\n\nWhich one of the following is CORRECT?",
+    "text": "Consider the following two statements:\n\nI. If all states of an **NFA **are accepting states then the language accepted by the **NFA** is $\\Sigma_{}^{*}$.\nII. There exists a regular language $A$ such that for all languages $B$, $A \\cap B$ is regular.\n\nWhich one of the following is **CORRECT**?",
     "options": [
-      "Only I is true",
-      "Only II is true",
-      "Both I and II are true",
-      "Both I and II are false"
+      "Only** I **is true",
+      "Only **II** is true",
+      "Both** I **and **II** are true",
+      "Both **I** and **II** are false"
     ],
     "answer": [
       "1"
@@ -1234,7 +1234,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "For the $\\text{IEEE 802.11 MAC}$ protocol for wireless communication, which of the following statements is/are TRUE?\n\nI. At least three non-overlapping channels are available for transmissions.\nII. The RTS-CTS mechanism is used for collision detection.\nIII. Unicast frames are ACKed.",
+    "text": "For the $\\text{IEEE 802.11 MAC}$ protocol for wireless communication, which of the following statements is/are **TRUE**?\n\nI. At least three non-overlapping channels are available for transmissions.\nII. The RTS-CTS mechanism is used for collision detection.\nIII. Unicast frames are ACKed.",
     "options": [
       "All I, II, and III",
       "I and III only",
@@ -1286,7 +1286,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider a set $U$ of $23$ different compounds in a chemistry lab. There is a subset $S$ of $U$ of $9$ compounds, each of which reacts with exactly $3$ compounds of $U$. Consider the following statements:\n\nI. Each compound in U \\ S reacts with an odd number of compounds.\nII. At least one compound in U \\ S reacts with an odd number of compounds.\nIII. Each compound in U \\ S reacts with an even number of compounds.\n\nWhich one of the above statements is ALWAYS TRUE?",
+    "text": "Consider a set $U$ of $23$ different compounds in a chemistry lab. There is a subset $S$ of $U$ of $9$ compounds, each of which reacts with exactly $3$ compounds of $U$. Consider the following statements:\n\nI. Each compound in U \\ S reacts with an odd number of compounds.\nII. At least one compound in U \\ S reacts with an odd number of compounds.\nIII. Each compound in U \\ S reacts with an even number of compounds.\n\nWhich one of the above statements is **ALWAYS TRUE**?",
     "options": [
       "Only I",
       "Only II",
@@ -1364,12 +1364,12 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "A student wrote two context-free grammars G1 and G2 for generating a single C-like array declaration. The dimension of the array is at least one. For example,\n\n```c\n                int a[10] [3];\n```\n\nThe grammars use D as the start symbol, and use six terminal symbols int ; id [ ] num.\n$\\begin{array}{l|l} \\text{Grammar } \\textbf{G1} & \\text{Grammar } \\textbf{G2} \\\\\\hline \\text{D} \\rightarrow \\textbf{int L;} & \\text{D} \\rightarrow \\textbf{int L;}\\\\ \\text{L} \\rightarrow \\textbf{id [E} & \\text{L} \\rightarrow \\textbf{id E}\\\\ \\text{E} \\rightarrow \\textbf{num ]} & \\text{E} \\rightarrow \\textbf{E [num]}\\\\ \\text{E} \\rightarrow \\textbf{num ] [E} & \\text{E} \\rightarrow \\textbf{[num]}\\\\ \\end{array}$Which of the grammars correctly generate the declaration mentioned above?",
+    "text": "A student wrote two context-free grammars G1 and G2 for generating a single C-like array declaration. The dimension of the array is at least one. For example,\n\n```c\n                int a[10] [3];\n```\n\nThe grammars use D as the start symbol, and use six terminal symbols **int ; id [ ] num.**\n$$\\begin{array}{l|l} \\text{Grammar } \\textbf{G1} & \\text{Grammar } \\textbf{G2} \\\\\\hline \\text{D} \\rightarrow \\textbf{int L;} & \\text{D} \\rightarrow \\textbf{int L;}\\\\ \\text{L} \\rightarrow \\textbf{id [E} & \\text{L} \\rightarrow \\textbf{id E}\\\\ \\text{E} \\rightarrow \\textbf{num ]} & \\text{E} \\rightarrow \\textbf{E [num]}\\\\ \\text{E} \\rightarrow \\textbf{num ] [E} & \\text{E} \\rightarrow \\textbf{[num]}\\\\ \\end{array}$$Which of the grammars correctly generate the declaration mentioned above?",
     "options": [
-      "Both G1 and G2",
-      "Only G1",
-      "Only G2",
-      "Neither G1 nor G2"
+      "Both** G1** and **G2**",
+      "Only **G1**",
+      "Only **G2**",
+      "Neither **G1** nor **G2**"
     ],
     "answer": [
       "0"
@@ -1390,7 +1390,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following two-process synchronization solution.\n$\\begin{array}{|l|l|}\\hline \\text{PROCESS 0 } & \\text{Process 1 }\\\\ \\\\ \\text{Entry: loop while (turn == 1); } & \\text{Entry: loop while (turn == 0);} \\\\ \\quad\\text{(critical section)} &\\quad \\text{ (critical section)} \\\\ \\text{Exit: turn = 1;} & \\text{Exit turn = 0; }\\\\ \\\\\\hline \\end{array}$\n\nThe shared variable turn is initialized to zero. Which one of the following is TRUE?",
+    "text": "Consider the following two-process synchronization solution.\n$$\\begin{array}{|l|l|}\\hline \\text{PROCESS 0 } & \\text{Process 1 }\\\\ \\\\ \\text{Entry: loop while (turn == 1); } & \\text{Entry: loop while (turn == 0);} \\\\ \\quad\\text{(critical section)} &\\quad \\text{ (critical section)} \\\\ \\text{Exit: turn = 1;} & \\text{Exit turn = 0; }\\\\ \\\\\\hline \\end{array}$$\n\nThe shared variable turn is initialized to zero. Which one of the following is TRUE?",
     "options": [
       "This is a correct two- process synchronization solution.",
       "This solution violates mutual exclusion requirement.",
@@ -1466,7 +1466,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "A binary relation $R$ on $\\mathbb{N} \\times \\mathbb{N}$ is defined as follows: $(a, b) R(c, d)$ if $a \\leq c$ or $b \\leq d$. Consider the following propositions:\n\n•. $P:$ $R$ is reflexive.\n•. $Q:$ $R$ is transitive.\n\nWhich one of the following statements is TRUE?",
+    "text": "A binary relation $R$ on $\\mathbb{N} \\times \\mathbb{N}$ is defined as follows: $(a, b) R(c, d)$ if $a \\leq c$ or $b \\leq d$. Consider the following propositions:\n\n•. $P:$ $R$ is reflexive.\n•. $Q:$ $R$ is transitive.\n\nWhich one of the following statements is **TRUE**?",
     "options": [
       "Both $P$ and $Q$ are true.",
       "$P$ is true and $Q$ is false.",
@@ -1492,7 +1492,7 @@
     "session": "Set 2",
     "type": "NAT",
     "marks": 2,
-    "text": "Consider the following database table named water_schemes:\n$\\overset{\\text{Water\\_schemes}}{\\begin{array}{|c|c|c|}\\hline \\textbf{scheme\\_no}& \\textbf{district\\_name}& \\textbf{capacity} \\\\\\hline 1& \\text{Ajmer}& 20 \\\\ \\hline 1& \\text{Bikaner}& 10 \\\\ \\hline 2& \\text{Bikaner}& 10 \\\\\\hline 3& \\text{Bikaner}&20 \\\\\\hline 1& \\text{Churu}& 10 \\\\\\hline 2& \\text{Churu}& 20 \\\\\\hline 1& \\text{Dungargarh}& 10 \\\\\\hline \\end{array}}$\n\nThe number of tuples returned by the following SQL query is _________.\n\n```c\nwith total (name, capacity) as \n    select district_name, sum (capacity) \n    from water_schemes\n    group by district_name \nwith total_avg (capacity) as \n   select avg (capacity) \n   from total \nselect name \n   from total, total_avg \n   where total.capacity ≥ total_avg.capacity\n```",
+    "text": "Consider the following database table named water_schemes:\n$$\\overset{\\text{Water\\_schemes}}{\\begin{array}{|c|c|c|}\\hline \\textbf{scheme\\_no}& \\textbf{district\\_name}& \\textbf{capacity} \\\\\\hline 1& \\text{Ajmer}& 20 \\\\ \\hline 1& \\text{Bikaner}& 10 \\\\ \\hline 2& \\text{Bikaner}& 10 \\\\\\hline 3& \\text{Bikaner}&20 \\\\\\hline 1& \\text{Churu}& 10 \\\\\\hline 2& \\text{Churu}& 20 \\\\\\hline 1& \\text{Dungargarh}& 10 \\\\\\hline \\end{array}}$$\n\nThe number of tuples returned by the following SQL query is _________.\n\n```c\nwith total (name, capacity) as \n    select district_name, sum (capacity) \n    from water_schemes\n    group by district_name \nwith total_avg (capacity) as \n   select avg (capacity) \n   from total \nselect name \n   from total, total_avg \n   where total.capacity ≥ total_avg.capacity\n```",
     "options": [],
     "answer": [
       "2"
@@ -1543,7 +1543,7 @@
     "session": "Set 2",
     "type": "MCQ",
     "marks": 2,
-    "text": "Which one of the following well-formed formulae in predicate calculus is NOT valid ?",
+    "text": "Which one of the following well-formed formulae in predicate calculus is **NOT** valid ?",
     "options": [
       "$(\\forall _{x} p(x) \\implies \\forall _{x} q(x)) \\implies (\\exists _{x} \\neg p(x) \\vee \\forall _{x} q(x))$",
       "$(\\exists x p(x) \\vee \\exists x q (x)) \\implies \\exists x (p(x) \\vee q (x))$",
@@ -1620,7 +1620,7 @@
     "session": "Set 2",
     "type": "NAT",
     "marks": 2,
-    "text": "Consider the following processes, with the arrival time and the length of the CPU burst given in milliseconds. The scheduling algorithm used is preemptive shortest remaining-time first.$\\small \\begin{array}{|c|c|c|} \\hline \\textbf{Process} & \\textbf{Arrival Time} & \\textbf{Burst Time}\\\\\\hline \\text{$P_1$} & 0 & 10 \\\\\\hline \\text{$P_2$} & 3 & 6 \\\\\\hline \\text{$P_3$} & 7 & 1 \\\\\\hline \\text{$P_4$} & 8 & 3 \\\\\\hline \\end{array}$The average turn around time of these processes is ___________ milliseconds.",
+    "text": "Consider the following processes, with the arrival time and the length of the CPU burst given in milliseconds. The scheduling algorithm used is preemptive shortest remaining-time first.$$\\small \\begin{array}{|c|c|c|} \\hline \\textbf{Process} & \\textbf{Arrival Time} & \\textbf{Burst Time}\\\\\\hline \\text{$P_1$} & 0 & 10 \\\\\\hline \\text{$P_2$} & 3 & 6 \\\\\\hline \\text{$P_3$} & 7 & 1 \\\\\\hline \\text{$P_4$} & 8 & 3 \\\\\\hline \\end{array}$$The average turn around time of these processes is ___________ milliseconds.",
     "options": [],
     "answer": [
       "8.25"

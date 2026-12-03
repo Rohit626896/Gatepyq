@@ -137,7 +137,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 2,
-    "text": "The number of students in a class who have answered correctly, wrongly, or not attempted each question in an exam, are listed in the table below. The marks for each question are also listed. There is no negative or partial marking.$\\begin{array}{|c|c|c|c|c|} \\hline \\textbf{Q No.} & \\textbf{Marks} &\\textbf{Answered}&\\textbf{Answered}&\\textbf{Not}\\\\&&\\textbf{ Correctly} &\\textbf{Wrongly} & \\textbf{Attempted} \\\\\\hline \\text{1} & \\text{2} &\\text{21} &\\text{17} &\\text{6}\\\\\\hline \\text{2} & \\text{3} &\\text{15} & \\text{27}& \\text{2}\\\\\\hline \\text{3} & \\text{1} &\\text{11} & \\text{29} & \\text{4}\\\\\\hline \\text{4} & \\text{2} &\\text{23} & \\text{18} & \\text{3}\\\\\\hline \\text{5} & \\text{5} &\\text{31} & \\text{12} & \\text{1} \\\\\\hline \\end{array}$What is the average of the marks obtained by the class in the examination?",
+    "text": "The number of students in a class who have answered correctly, wrongly, or not attempted each question in an exam, are listed in the table below. The marks for each question are also listed. There is no negative or partial marking.$$\\begin{array}{|c|c|c|c|c|} \\hline \\textbf{Q No.} & \\textbf{Marks} &\\textbf{Answered}&\\textbf{Answered}&\\textbf{Not}\\\\&&\\textbf{ Correctly} &\\textbf{Wrongly} & \\textbf{Attempted} \\\\\\hline \\text{1} & \\text{2} &\\text{21} &\\text{17} &\\text{6}\\\\\\hline \\text{2} & \\text{3} &\\text{15} & \\text{27}& \\text{2}\\\\\\hline \\text{3} & \\text{1} &\\text{11} & \\text{29} & \\text{4}\\\\\\hline \\text{4} & \\text{2} &\\text{23} & \\text{18} & \\text{3}\\\\\\hline \\text{5} & \\text{5} &\\text{31} & \\text{12} & \\text{1} \\\\\\hline \\end{array}$$What is the average of the marks obtained by the class in the examination?",
     "options": [
       "$2.290$",
       "$2.970$",
@@ -396,7 +396,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 1,
-    "text": "Match the following:\n$\\begin{array}{|ll|ll|}\\hline \\text{P.} & \\text{Prim's algorithm for minimum spanning tree} & \\text{i.} & \\text{Backtracking} \\\\\\hline \\text{Q.} & \\text{Floyd-Warshall algorithm for all pairs shortest path} & \\text{ii.}& \\text{ Greedy method} \\\\\\hline \\text{R.} & \\text{ Merge sort } & \\text{iii.} & \\text{ Dynamic programming} \\\\\\hline \\text{S.}& \\text{Hamiltonian circuit } & \\text{iv.} & \\text{ Divide and conquer} \\\\\\hline \\end{array}$",
+    "text": "Match the following:\n$$\\begin{array}{|ll|ll|}\\hline \\text{P.} & \\text{Prim's algorithm for minimum spanning tree} & \\text{i.} & \\text{Backtracking} \\\\\\hline \\text{Q.} & \\text{Floyd-Warshall algorithm for all pairs shortest path} & \\text{ii.}& \\text{ Greedy method} \\\\\\hline \\text{R.} & \\text{ Merge sort } & \\text{iii.} & \\text{ Dynamic programming} \\\\\\hline \\text{S.}& \\text{Hamiltonian circuit } & \\text{iv.} & \\text{ Divide and conquer} \\\\\\hline \\end{array}$$",
     "options": [
       "$\\text{P-iii, Q-ii, R-iv, S-i}$",
       "$\\text{P-i, Q-ii, R-iv, S-iii}$",
@@ -474,7 +474,7 @@
     "session": "Set 1",
     "type": "NAT",
     "marks": 1,
-    "text": "The following two functions $P1$ and $P2$ that share a variable $B$ with an initial value of $2$ execute concurrently. $\\begin{array}{|l|l|}\\hline \\text{P1() \\{ } & \\text{P2()\\{} \\\\ \\text{ C = B - 1;} & \\text{ D = 2 * B; } \\\\ \\text{ B = 2 * C;} & \\text{ B = D - 1;} \\\\ \\text{\\}} & \\text{\\}} \\\\\\hline \\end{array}$ The number of distinct values that $B$ can possibly take after the execution is______________________.",
+    "text": "The following two functions $P1$ and $P2$ that share a variable $B$ with an initial value of $2$ execute concurrently. $$\\begin{array}{|l|l|}\\hline \\text{P1() \\{ } & \\text{P2()\\{} \\\\ \\text{ C = B - 1;} & \\text{ D = 2 * B; } \\\\ \\text{ B = 2 * C;} & \\text{ B = D - 1;} \\\\ \\text{\\}} & \\text{\\}} \\\\\\hline \\end{array}$$ The number of distinct values that $B$ can possibly take after the execution is______________________.",
     "options": [],
     "answer": [
       "3"
@@ -835,7 +835,7 @@
     "session": "Set 1",
     "type": "NAT",
     "marks": 1,
-    "text": "Consider the following relation:\n\n$\\overset{\\text{Student}}{\\begin{array}{|c|c|}\\hline\\\\ \\underline{\\textbf{Roll\\_No}}& \\textbf{Student\\_Name}\\\\\\hline 1& \\text{Raj} \\\\ \\hline 2& \\text{Rohit}\\\\ \\hline 3& \\text{Raj} \\\\\\hline \\end{array}} \\qquad\\overset{\\text{Performance}}{\\begin{array}{|c|l|r|c|}\\hline\\\\ \\underline{\\textbf{Roll\\_No}}& \\underline{\\textbf{Course}}& \\textbf{Marks} \\\\\\hline 1& \\text{Math}& 80 \\\\ \\hline 1& \\text{English}& 70 \\\\ \\hline 2& \\text{Math}& 75 \\\\\\hline 3& \\text{English}& 80 \\\\\\hline 2& \\text{Physics}& 65 \\\\\\hline 3& \\text{Math}& 80 \\\\\\hline \\end{array}}$\n\nConsider the following SQL query.\n\n```c\nSELECT S.Student_Name, Sum(P. Marks) \nFROM Student S, Performance P\nWHERE S.Roll_No= P.Roll_No\nGROUP BY S.STUDENT_Name\n```\n\nThe numbers of rows that will be returned by the SQL query is_________________.",
+    "text": "Consider the following relation:\n\n$$\\overset{\\text{Student}}{\\begin{array}{|c|c|}\\hline\\\\ \\underline{\\textbf{Roll\\_No}}& \\textbf{Student\\_Name}\\\\\\hline 1& \\text{Raj} \\\\ \\hline 2& \\text{Rohit}\\\\ \\hline 3& \\text{Raj} \\\\\\hline \\end{array}} \\qquad\\overset{\\text{Performance}}{\\begin{array}{|c|l|r|c|}\\hline\\\\ \\underline{\\textbf{Roll\\_No}}& \\underline{\\textbf{Course}}& \\textbf{Marks} \\\\\\hline 1& \\text{Math}& 80 \\\\ \\hline 1& \\text{English}& 70 \\\\ \\hline 2& \\text{Math}& 75 \\\\\\hline 3& \\text{English}& 80 \\\\\\hline 2& \\text{Physics}& 65 \\\\\\hline 3& \\text{Math}& 80 \\\\\\hline \\end{array}}$$\n\nConsider the following SQL query.\n\n```c\nSELECT S.Student_Name, Sum(P. Marks) \nFROM Student S, Performance P\nWHERE S.Roll_No= P.Roll_No\nGROUP BY S.STUDENT_Name\n```\n\nThe numbers of rows that will be returned by the SQL query is_________________.",
     "options": [],
     "answer": [
       "2"
@@ -860,7 +860,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 1,
-    "text": "The binary operator $\\neq$ is defined by the following truth table.\n\n$\\begin{array}{|l|l|l|} \\hline \\textbf{p} & \\textbf{q}& \\textbf{p} \\neq \\textbf{q}\\\\\\hline \\text{0} & \\text{0}& \\text{0}\\\\\\hline \\text{0} & \\text{1}& \\text{1}\\\\\\hline \\text{1} & \\text{0}& \\text{1}\\\\\\hline \\text{1} & \\text{1}& \\text{0}\\\\\\hline \\end{array}$\n\nWhich one of the following is true about the binary operator $\\neq$ ?",
+    "text": "The binary operator $\\neq$ is defined by the following truth table.\n\n$$\\begin{array}{|l|l|l|} \\hline \\textbf{p} & \\textbf{q}& \\textbf{p} \\neq \\textbf{q}\\\\\\hline \\text{0} & \\text{0}& \\text{0}\\\\\\hline \\text{0} & \\text{1}& \\text{1}\\\\\\hline \\text{1} & \\text{0}& \\text{1}\\\\\\hline \\text{1} & \\text{1}& \\text{0}\\\\\\hline \\end{array}$$\n\nWhich one of the following is true about the binary operator $\\neq$ ?",
     "options": [
       "Both commutative and associative",
       "Commutative but not associative",
@@ -1064,7 +1064,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider a max heap, represented by the array: $40, 30, 20, 10, 15, 16, 17, 8, 4$.\n\n$\\begin{array}{|l|l|}\\hline \\text{Array index} & \\text{1} & \\text{2} & \\text{3} & \\text{4} & \\text{5} & \\text{6} & \\text{7} & \\text{8} & \\text{9} \\\\\\hline \\text{Value} & \\text{40} & \\text{30} & \\text{20} & \\text{10} &\\text{15} & \\text{16} & \\text{17} & \\text{8} & \\text{4} \\\\\\hline \\end{array}$\n\nNow consider that a value $35$ is inserted into this heap. After insertion, the new heap is",
+    "text": "Consider a max heap, represented by the array: $40, 30, 20, 10, 15, 16, 17, 8, 4$.\n\n$$\\begin{array}{|l|l|}\\hline \\text{Array index} & \\text{1} & \\text{2} & \\text{3} & \\text{4} & \\text{5} & \\text{6} & \\text{7} & \\text{8} & \\text{9} \\\\\\hline \\text{Value} & \\text{40} & \\text{30} & \\text{20} & \\text{10} &\\text{15} & \\text{16} & \\text{17} & \\text{8} & \\text{4} \\\\\\hline \\end{array}$$\n\nNow consider that a value $35$ is inserted into this heap. After insertion, the new heap is",
     "options": [
       "$40, 30, 20, 10, 15, 16, 17, 8, 4, 35$",
       "$40, 35, 20, 10, 30, 16, 17, 8, 4, 15$",
@@ -1347,7 +1347,7 @@
     "session": "Set 1",
     "type": "NAT",
     "marks": 2,
-    "text": "The graph shown below has $8$ edges with distinct integer edge weights. The minimum spanning tree (MST) is of weight $36$ and contains the edges: $\\{(A, C), (B, C), (B, E), (E, F), (D, F)\\}$. The edge weights of only those edges which are in the MST are given in the figure shown below. The minimum possible sum of weights of all $8$ edges of this graph is_______________.\n\n![Question diagram](/questions/gate-cse-2015-set-1/diagram-03.png)",
+    "text": "The graph shown below has $8$ edges with distinct integer edge weights. The minimum spanning tree (**MST**) is of weight $36$ and contains the edges: $\\{(A, C), (B, C), (B, E), (E, F), (D, F)\\}$. The edge weights of only those edges which are in the **MST **are given in the figure shown below. The minimum possible sum of weights of all $8$ edges of this graph is_______________.\n\n![Question diagram](/questions/gate-cse-2015-set-1/diagram-03.png)",
     "options": [],
     "answer": [
       "69"
@@ -1372,7 +1372,7 @@
     "session": "Set 1",
     "type": "NAT",
     "marks": 2,
-    "text": "Compute the value of: $\\large \\int \\limits_{\\frac{1}{\\pi}}^{\\frac{2}{\\pi}}\\frac{\\cos(1/x)}{x^{2}}dx$",
+    "text": "Compute the value of: $$\\large \\int \\limits_{\\frac{1}{\\pi}}^{\\frac{2}{\\pi}}\\frac{\\cos(1/x)}{x^{2}}dx$$",
     "options": [],
     "answer": [
       "-1"
@@ -1551,7 +1551,7 @@
     "session": "Set 1",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the NPDA $\\left \\langle Q= \\left \\{ q_{0}, q_{1}, q_{2} \\right \\},\\Sigma = \\left \\{ 0, 1 \\right \\}, \\Gamma = \\left \\{ 0, 1, \\perp \\right \\}, \\delta, q_{0}, \\perp, F =\\left \\{ q_{2} \\right \\} \\right \\rangle$, where (as per usual convention) $Q$ is the set of states, $\\Sigma$ is the input alphabet, $\\Gamma$ is the stack alphabet, $\\delta$ is the state transition function $q_{0}$ is the initial state, $\\perp$ is the initial stack symbol, and $F$ is the set of accepting states. The state transition is as follows:\n\n![Question diagram](/questions/gate-cse-2015-set-1/diagram-05.png)\n\nWhich one of the following sequences must follow the string $101100$ so that the overall string is accepted by the automaton?",
+    "text": "Consider the NPDA $$\\left \\langle Q= \\left \\{ q_{0}, q_{1}, q_{2} \\right \\},\\Sigma = \\left \\{ 0, 1 \\right \\}, \\Gamma = \\left \\{ 0, 1, \\perp \\right \\}, \\delta, q_{0}, \\perp, F =\\left \\{ q_{2} \\right \\} \\right \\rangle$$, where (as per usual convention) $Q$ is the set of states, $\\Sigma$ is the input alphabet, $\\Gamma$ is the stack alphabet, $\\delta$ is the state transition function $q_{0}$ is the initial state, $\\perp$ is the initial stack symbol, and $F$ is the set of accepting states. The state transition is as follows:\n\n![Question diagram](/questions/gate-cse-2015-set-1/diagram-05.png)\n\nWhich one of the following sequences must follow the string $101100$ so that the overall string is accepted by the automaton?",
     "options": [
       "$10110$",
       "$10010$",

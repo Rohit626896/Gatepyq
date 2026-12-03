@@ -33,7 +33,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Choose the most appropriate alternative from the options given below to complete the following sentence:\n\nDespite several _________ the mission succeeded in its attempt to resolve the conflict.",
+    "text": "Choose the most appropriate alternative from the options given below to complete the following sentence:\n\n**Despite several _________ the mission succeeded in its attempt to resolve the conflict. **",
     "options": [
       "attempts",
       "setbacks",
@@ -59,7 +59,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Which one of the following options is the closest in meaning to the word given below?\n\nMitigate",
+    "text": "Which one of the following options is the closest in meaning to the word given below?\n\n**Mitigate **",
     "options": [
       "Diminish",
       "Divulge",
@@ -85,7 +85,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Choose the grammatically INCORRECT sentence:",
+    "text": "Choose the grammatically ** INCORRECT** sentence:",
     "options": [
       "They gave us the money back less the service charges of Three Hundred rupees.",
       "This country’s expenditure is not less than that of Bangladesh.",
@@ -111,7 +111,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Choose the most appropriate alternative from the options given below to complete the following sentence:\n\nSuresh’s dog is the one ________ was hurt in the stampede.",
+    "text": "Choose the most appropriate alternative from the options given below to complete the following sentence:\n\n**Suresh’s dog is the one ________ was hurt in the stampede. **",
     "options": [
       "that",
       "which",
@@ -137,7 +137,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Wanted Temporary, Part-time persons for the post of Field Interviewer to conduct personal interviews to collect and collate economic data. Requirements: High School-pass, must be available for Day, Evening and Saturday work. Transportation paid, expenses reimbursed.\n\nWhich one of the following is the best inference from the above advertisement?",
+    "text": "**Wanted Temporary, Part-time persons for the post of Field Interviewer to conduct personal interviews to collect and collate economic data. Requirements: High School-pass, must be available for Day, Evening and Saturday work. Transportation paid, expenses reimbursed.**\n\nWhich one of the following is the best inference from the above advertisement?",
     "options": [
       "Gender-discriminatory",
       "Xenophobic",
@@ -215,7 +215,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Which of the following assertions are CORRECT?\n\n•. P: Adding $7$ to each entry in a list adds $7$ to the mean of the list\n•. Q: Adding $7$ to each entry in a list adds $7$ to the standard deviation of the list\n•. R: Doubling each entry in a list doubles the mean of the list\n•. S: Doubling each entry in a list leaves the standard deviation of the list unchanged",
+    "text": "Which of the following assertions are **CORRECT**?\n\n•. P: Adding $7$ to each entry in a list adds $7$ to the mean of the list\n•. Q: Adding $7$ to each entry in a list adds $7$ to the standard deviation of the list\n•. R: Doubling each entry in a list doubles the mean of the list\n•. S: Doubling each entry in a list leaves the standard deviation of the list unchanged",
     "options": [
       "$P$, $Q$",
       "$Q$, $R$",
@@ -267,7 +267,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Consider the following logical inferences.\n\n$I_{1}$: If it rains then the cricket match will not be played.\nThe cricket match was played.\nInference: There was no rain.\n\n$I_{2}$: If it rains then the cricket match will not be played.\nIt did not rain.\nInference: The cricket match was played.\n\nWhich of the following is TRUE?",
+    "text": "Consider the following logical inferences.\n\n$I_{1}$: If it rains then the cricket match will not be played.\nThe cricket match was played.\nInference: There was no rain.\n\n$I_{2}$: If it rains then the cricket match will not be played.\nIt did not rain.\nInference: The cricket match was played.\n\nWhich of the following is **TRUE**?",
     "options": [
       "Both $I_{1}$ and $I_{2}$ are correct inferences",
       "$I_{1}$ is correct but $I_{2}$ is not a correct inference",
@@ -293,7 +293,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Which of the following is TRUE?",
+    "text": "Which of the following is **TRUE**?",
     "options": [
       "Every relation in $\\text{3NF}$ is also in $\\text{BCNF}$",
       "A relation $\\text{R}$ is in $\\text{3NF}$ if every non-prime attribute of $\\text{R}$ is fully functionally dependent on every key of $R$",
@@ -319,7 +319,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Assuming $\\textsf{P} \\neq \\textsf{NP}$, which of the following is TRUE?",
+    "text": "Assuming $\\textsf{P} \\neq \\textsf{NP}$, which of the following is **TRUE**?",
     "options": [
       "$\\textsf{NP-complete} = \\textsf{NP}$",
       "$\\textsf{NP-complete} \\cap \\textsf{P} = \\phi$",
@@ -553,7 +553,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Given the basic ER and relational models, which of the following is INCORRECT?",
+    "text": "Given the basic ER and relational models, which of the following is **INCORRECT**?",
     "options": [
       "An attribute of an entity can have more than one value",
       "An attribute of an entity can be composite",
@@ -579,7 +579,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Which of the following statements are TRUE about an SQL query?\nP : An SQL query can contain a HAVING clause even if it does not have a GROUP BY clause\nQ : An SQL query can contain a HAVING clause only if it has a GROUP BY clause\nR : All attributes used in the GROUP BY clause must appear in the SELECT clause\nS : Not all attributes used in the GROUP BY clause need to appear in the SELECT clause",
+    "text": "Which of the following statements are **TRUE **about an SQL query?\nP : An SQL query can contain a HAVING clause even if it does not have a GROUP BY clause\nQ : An SQL query can contain a HAVING clause only if it has a GROUP BY clause\nR : All attributes used in the GROUP BY clause must appear in the SELECT clause\nS : Not all attributes used in the GROUP BY clause need to appear in the SELECT clause",
     "options": [
       "P and R",
       "P and S",
@@ -631,7 +631,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Let $G$ be a simple undirected planar graph on $10$ vertices with $15$ edges. If $G$ is a connected graph, then the number of bounded faces in any embedding of $G$ on the plane is equal to",
+    "text": "Let $G$ be a simple undirected planar graph on $10$ vertices with $15$ edges. If $G$ is a connected graph, then the number of **bounded** faces in any embedding of $G$ on the plane is equal to",
     "options": [
       "$3$",
       "$4$",
@@ -657,7 +657,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Let $W(n)$ and $A(n)$ denote respectively, the worst case and average case running time of an algorithm executed on an input of size $n$. Which of the following is ALWAYS TRUE?",
+    "text": "Let $W(n)$ and $A(n)$ denote respectively, the worst case and average case running time of an algorithm executed on an input of size $n$. Which of the following is **ALWAYS TRUE**?",
     "options": [
       "$A(n) = \\Omega (W(n))$",
       "$A(n) = \\Theta (W(n))$",
@@ -891,7 +891,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following transactions with data items $P$ and $Q$ initialized to zero:\n${\\begin{array}{|c|l|r|c|}\\hline \\textbf{$T_1$}& \\text{read (P);}\\\\ & \\text{read (Q);} \\\\ & \\text{if P = 0 then Q := Q + 1; }\\\\ & \\text{write (Q)} \\\\ \\hline \\textbf{$T_2$}& \\text{read (Q);}\\\\& \\text{read (P);} \\\\ & \\text{if Q = 0 then P := P + 1;} \\\\ & \\text{write (P)} \\\\ \\hline \\end{array}}$\n\nAny non-serial interleaving of T1 and T2 for concurrent execution leads to",
+    "text": "Consider the following transactions with data items $P$ and $Q$ initialized to zero:\n$${\\begin{array}{|c|l|r|c|}\\hline \\textbf{$T_1$}& \\text{read (P);}\\\\ & \\text{read (Q);} \\\\ & \\text{if P = 0 then Q := Q + 1; }\\\\ & \\text{write (Q)} \\\\ \\hline \\textbf{$T_2$}& \\text{read (Q);}\\\\& \\text{read (P);} \\\\ & \\text{if Q = 0 then P := P + 1;} \\\\ & \\text{write (P)} \\\\ \\hline \\end{array}}$$\n\nAny non-serial interleaving of **T1** and **T2** for concurrent execution leads to",
     "options": [
       "a serializable schedule",
       "a schedule that is not conflict serializable",
@@ -969,12 +969,12 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the $3$ processes, $P1, P2$ and $P3$ shown in the table. $\\small \\begin{array}{|c|c|c|} \\hline \\textbf{Process} & \\textbf{Arrival Time} & \\textbf{Time Units Required} \\\\\\hline \\text{P1} & 0 & 5\\\\\\hline \\text{P2} & 1 & 7 \\\\\\hline \\text{P3} & 3 & 4 \\\\\\hline \\end{array}$The completion order of the $3$ processes under the policies FCFS and RR$2$ (round robin scheduling with CPU quantum of $2$ time units) are",
+    "text": "Consider the $3$ processes, $P1, P2$ and $P3$ shown in the table. $$\\small \\begin{array}{|c|c|c|} \\hline \\textbf{Process} & \\textbf{Arrival Time} & \\textbf{Time Units Required} \\\\\\hline \\text{P1} & 0 & 5\\\\\\hline \\text{P2} & 1 & 7 \\\\\\hline \\text{P3} & 3 & 4 \\\\\\hline \\end{array}$$The completion order of the $3$ processes under the policies FCFS and RR$2$ (round robin scheduling with CPU quantum of $2$ time units) are",
     "options": [
-      "FCFS: $P1, P2, P3$ RR2: $P1, P2, P3$",
-      "FCFS: $P1, P3, P2$ RR2: $P1, P3, P2$",
-      "FCFS: $P1, P2, P3$ RR2: $P1, P3, P2$",
-      "FCFS: $P1, P3, P2$ RR2: $P1, P2, P3$"
+      "**FCFS**: $P1, P2, P3$ **RR2**: $P1, P2, P3$",
+      "**FCFS**: $P1, P3, P2$ **RR2**: $P1, P3, P2$",
+      "**FCFS**: $P1, P2, P3$ **RR2**: $P1, P3, P2$",
+      "**FCFS**: $P1, P3, P2$ **RR2**: $P1, P2, P3$"
     ],
     "answer": [
       "2"
@@ -995,7 +995,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Fetch_And_Add(X,i) is an atomic Read-Modify-Write instruction that reads the value of memory location $X$, increments it by the value $i$, and returns the old value of $X$. It is used in the pseudocode shown below to implement a busy-wait lock. $L$ is an unsigned integer shared variable initialized to $0$. The value of $0$ corresponds to lock being available, while any non-zero value corresponds to the lock being not available.\n\n```c\nAcquireLock(L){\n   while (Fetch_And_Add(L,1)) \n      L = 1;\n}\n\nReleaseLock(L){ \n   L = 0;\n}\n```\n\nThis implementation",
+    "text": "*Fetch_And_Add(X,i) *is an atomic Read-Modify-Write instruction that reads the value of memory location $X$, increments it by the value $i$, and returns the old value of $X$. It is used in the pseudocode shown below to implement a busy-wait lock. $L$ is an unsigned integer shared variable initialized to $0$. The value of $0$ corresponds to lock being available, while any non-zero value corresponds to the lock being not available.\n\n```c\nAcquireLock(L){\n   while (Fetch_And_Add(L,1)) \n      L = 1;\n}\n\nReleaseLock(L){ \n   L = 0;\n}\n```\n\nThis implementation",
     "options": [
       "fails as $L$ can overflow",
       "fails as $L$ can take on a non-zero value when the lock is actually available",
@@ -1229,7 +1229,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the virtual page reference string\n\n$\\text{1, 2, 3, 2, 4, 1, 3, 2, 4, 1}$\n\non a demand paged virtual memory system running on a computer system that has main memory size of $3$ page frames which are initially empty. Let $\\text{LRU}$, $\\text{FIFO}$ and $\\text{OPTIMAL}$ denote the number of page faults under the corresponding page replacement policy. Then",
+    "text": "Consider the virtual page reference string\n\n$$\\text{1, 2, 3, 2, 4, 1, 3, 2, 4, 1}$$\n\non a demand paged virtual memory system running on a computer system that has main memory size of $3$ page frames which are initially empty. Let $\\text{LRU}$, $\\text{FIFO}$ and $\\text{OPTIMAL}$ denote the number of page faults under the corresponding page replacement policy. Then",
     "options": [
       "$\\text{OPTIMAL} < \\text{LRU} < \\text{FIFO}$",
       "$\\text{OPTIMAL} < \\text{FIFO} < \\text{LRU}$",
@@ -1255,7 +1255,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Suppose $R_{1} (\\underline{A}, B)$ and $R_{2} (\\underline{C}, D)$ are two relation schemas. Let $r_{1}$ and $r_{2}$ be the corresponding relation instances. $B$ is a foreign key that refers to $C$ in $R_{2}$. If data in $r_{1}$ and $r_{2}$ satisfy referential integrity constraints, which of the following is ALWAYS TRUE?",
+    "text": "Suppose $R_{1} (\\underline{A}, B)$ and $R_{2} (\\underline{C}, D)$ are two relation schemas. Let $r_{1}$ and $r_{2}$ be the corresponding relation instances. $B$ is a foreign key that refers to $C$ in $R_{2}$. If data in $r_{1}$ and $r_{2}$ satisfy referential integrity constraints, which of the following is **ALWAYS TRUE**?",
     "options": [
       "$\\prod_{B}(r_{1})- \\prod _{C}(r_{2})= \\varnothing$",
       "$\\prod_{C}(r_{2})- \\prod _{B}(r_{1})= \\varnothing$",
@@ -1333,7 +1333,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the set of strings on $\\{0,1\\}$ in which, every substring of $3$ symbols has at most two zeros. For example, $001110$ and $011001$ are in the language, but $100010$ is not. All strings of length less than $3$ are also in the language. A partially completed DFA that accepts this language is shown below.\n\n![Question diagram](/questions/gate-cse-2012-main/diagram-10.png)\n\nThe missing arcs in the DFA are:",
+    "text": "Consider the set of strings on $\\{0,1\\}$ in which, *every substring of *$3$* symbols* has at most *two* zeros. For example, $001110$ and $011001$ are in the language, but $100010$ is not. All strings of length less than $3$ are also in the language. A partially completed DFA that accepts this language is shown below.\n\n![Question diagram](/questions/gate-cse-2012-main/diagram-10.png)\n\nThe missing arcs in the DFA are:",
     "options": [
       "$\\begin{array}{|l|l|l|l|l|l|}\\hline \\textbf{} & \\textbf{00} & \\textbf{01} & \\textbf{10}& \\textbf{11} & \\textbf{q} \\\\\\hline \\textbf{00} & \\text{1} & \\text{0} & \\text{}& \\text{} & \\text{} \\\\\\hline \\textbf{01} & \\text{} & \\text{} & \\text{}& \\text{1} & \\text{} \\\\\\hline \\textbf{10} & \\text{0} & \\text{} & \\text{}& \\text{} & \\text{} \\\\\\hline \\textbf{11} & \\text{} & \\text{} & \\text{0}& \\text{} & \\text{} \\\\\\hline \\end{array}$",
       "$\\begin{array}{|l|l|l|l|l|l|}\\hline \\textbf{} & \\textbf{00} & \\textbf{01} & \\textbf{10}& \\textbf{11} & \\textbf{q} \\\\\\hline \\textbf{00} & \\text{} & \\text{0} & \\text{}& \\text{} & \\text{1} \\\\\\hline \\textbf{01} & \\text{} & \\text{1} & \\text{}& \\text{} & \\text{} \\\\\\hline \\textbf{10} & \\text{} & \\text{} & \\text{}& \\text{0} & \\text{} \\\\\\hline \\textbf{11} & \\text{} & \\text{0} & \\text{}& \\text{} & \\text{} \\\\\\hline \\end{array}$",
@@ -1359,12 +1359,12 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "The height of a tree is defined as the number of edges on the longest path in the tree. The function shown in the pseudo-code below is invoked as height (root) to compute the height of a binary tree rooted at the tree pointer root.\n\n```c\nint height(treeptr n)\n{ if(n == NULL) return -1;\n  if(n -> left == NULL)\n     if(n -> right == NULL) return 0;\n     else return B1; // Box 1\n  \n  else{h1 = height(n -> left);\n       if(n -> right == NULL) return (1+h1);\n       else{h2 = height(n -> right);\n            return B2; // Box 2\n            }\n       }\n}\n```\n\nThe appropriate expressions for the two boxes B1 and B2 are:",
+    "text": "The height of a tree is defined as the number of edges on the longest path in the tree. The function shown in the pseudo-code below is invoked as height (root) to compute the height of a binary tree rooted at the tree pointer root.\n\n```c\nint height(treeptr n)\n{ if(n == NULL) return -1;\n  if(n -> left == NULL)\n     if(n -> right == NULL) return 0;\n     else return B1; // Box 1\n  \n  else{h1 = height(n -> left);\n       if(n -> right == NULL) return (1+h1);\n       else{h2 = height(n -> right);\n            return B2; // Box 2\n            }\n       }\n}\n```\n\nThe appropriate expressions for the two boxes **B1** and **B2** are:",
     "options": [
-      "B1: $(1+\\text{height}(n \\to \\text{ right}))$; B2: $(1+\\max(h1, h2))$",
-      "B1: $(\\text{height}(n \\to \\text{ right}))$ ; B2: $(1+\\max(h1,h2))$",
-      "B1: $\\text{height}(n \\to \\text{ right})$ ; B2: $\\max(h1, h2)$",
-      "B1: $(1+ \\text{height}(n \\to \\text{ right}))$ ; B2: $\\max(h1, h2)$"
+      "**B1**: $(1+\\text{height}(n \\to \\text{ right}))$; **B2**: $(1+\\max(h1, h2))$",
+      "**B1**: $(\\text{height}(n \\to \\text{ right}))$ ; **B2**: $(1+\\max(h1,h2))$",
+      "**B1**: $\\text{height}(n \\to \\text{ right})$ ; **B2**: $\\max(h1, h2)$",
+      "**B1**: $(1+ \\text{height}(n \\to \\text{ right}))$ ; **B2**: $\\max(h1, h2)$"
     ],
     "answer": [
       "0"
@@ -1411,7 +1411,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following C code segment.\n\n```c\nint a, b, c = 0; \nvoid prtFun(void); \nmain()\n{ \n    static int a = 1;       /* Line 1 */\n    prtFun(); \n    a += 1;\n    prtFun();\n    printf(“ \\n %d %d ”, a, b);\n}\n\nvoid prtFun(void)\n{\n    static int a = 2;       /* Line 2 */\n    int b = 1;\n    a += ++b;\n    printf(“ \\n %d %d ”, a, b);\n}\n```\n\nWhat output will be generated by the given code segment if:\n\nLine 1 is replaced by auto int $a = 1$;\n\nLine 2 is replaced by register int $a = 2$;",
+    "text": "Consider the following C code segment.\n\n```c\nint a, b, c = 0; \nvoid prtFun(void); \nmain()\n{ \n    static int a = 1;       /* Line 1 */\n    prtFun(); \n    a += 1;\n    prtFun();\n    printf(“ \\n %d %d ”, a, b);\n}\n\nvoid prtFun(void)\n{\n    static int a = 2;       /* Line 2 */\n    int b = 1;\n    a += ++b;\n    printf(“ \\n %d %d ”, a, b);\n}\n```\n\nWhat output will be generated by the given code segment if:\n\nLine 1 is replaced by **auto int **$a = 1$**;**\n\nLine 2 is replaced by **register int **$a = 2$**;**",
     "options": [
       "$\\begin{array}{ll} \\text{3} & \\text{1} \\\\ \\text{4} & \\text{1} \\\\ \\text{4} & \\text{2} \\\\ \\end{array}$",
       "$\\begin{array}{ll} \\text{4} & \\text{2} \\\\ \\text{6} & \\text{1} \\\\ \\text{6} & \\text{1} \\\\ \\end{array}$",
@@ -1437,7 +1437,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following relations $A, B$ and $C:$\n\n$\\overset{\\text{A}}{\\begin{array}{|c|c|c|} \\hline \\text {ID} & \\text {Name} & \\text {Age} \\\\\\hline\\text{12}& \\text{Arun} & \\text{60} \\\\\\hline\\text{15}& \\text{Shreya} & \\text{24} \\\\\\hline\\text{99}& \\text{Rohit} & \\text{11} \\\\\\hline \\end{array}} \\qquad \\overset{\\text{B}}{\\begin{array}{|c|c|c|} \\hline \\text {ID} & \\text {Name} & \\text {Age} \\\\\\hline \\text{15}& \\text{Shreya} & \\text{24} \\\\\\hline\\text{25}& \\text{Hari} & \\text{40} \\\\\\hline\\text{98}& \\text{Rohit} & \\text{20} \\\\\\hline\\text{99}& \\text{Rohit} & \\text{11} \\\\\\hline \\end{array}}\\qquad \\overset{\\text{C}}{\\begin{array}{|c|c|c|} \\hline \\text {ID} & \\text {Phone} & \\text {Area} \\\\\\hline \\text{10}& \\text{2200} & \\text{02} \\\\\\hline\\text{99}& \\text{2100} & \\text{01} \\\\\\hline \\end{array}}$\n\nHow many tuples does the result of the following relational algebra expression contain? Assume that the schema of $A\\cup B$ is the same as that of $A$.\n\n$(A\\cup B)\\bowtie _{A.Id > 40 \\vee C.Id < 15} C$",
+    "text": "Consider the following relations $A, B$ and $C:$\n\n$$\\overset{\\text{A}}{\\begin{array}{|c|c|c|} \\hline \\text {ID} & \\text {Name} & \\text {Age} \\\\\\hline\\text{12}& \\text{Arun} & \\text{60} \\\\\\hline\\text{15}& \\text{Shreya} & \\text{24} \\\\\\hline\\text{99}& \\text{Rohit} & \\text{11} \\\\\\hline \\end{array}} \\qquad \\overset{\\text{B}}{\\begin{array}{|c|c|c|} \\hline \\text {ID} & \\text {Name} & \\text {Age} \\\\\\hline \\text{15}& \\text{Shreya} & \\text{24} \\\\\\hline\\text{25}& \\text{Hari} & \\text{40} \\\\\\hline\\text{98}& \\text{Rohit} & \\text{20} \\\\\\hline\\text{99}& \\text{Rohit} & \\text{11} \\\\\\hline \\end{array}}\\qquad \\overset{\\text{C}}{\\begin{array}{|c|c|c|} \\hline \\text {ID} & \\text {Phone} & \\text {Area} \\\\\\hline \\text{10}& \\text{2200} & \\text{02} \\\\\\hline\\text{99}& \\text{2100} & \\text{01} \\\\\\hline \\end{array}}$$\n\nHow many tuples does the result of the following relational algebra expression contain? Assume that the schema of $A\\cup B$ is the same as that of $A$.\n\n$$(A\\cup B)\\bowtie _{A.Id > 40 \\vee C.Id < 15} C$$",
     "options": [
       "$7$",
       "$4$",
@@ -1463,7 +1463,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following relations $A, B$ and $C:$\n\n$\\overset{\\textbf{A}}{\\begin{array}{|c|c|c|}\\hline\\\\ \\textbf{Id}& \\textbf{Name}& \\textbf{Age} \\\\\\hline 12& \\text{Arun}& 60 \\\\ \\hline 15& \\text{Shreya}& 24 \\\\ \\hline 99& \\text{Rohit}& 11 \\\\\\hline \\end{array}}\\qquad \\overset{\\textbf{B}}{\\begin{array}{|c|c|c|}\\hline\\\\ \\textbf{Id}& \\textbf{Name}& \\textbf{Age} \\\\\\hline 15& \\text{Shreya}& 24 \\\\ \\hline 25 & \\text{Hari} & 40 \\\\ \\hline 98 & \\text{Rohit} & 20 \\\\ \\hline 99& \\text{Rohit}& 11 \\\\\\hline \\end{array}}\\qquad \\overset{\\textbf{C}}{\\begin{array}{|c|c|c|}\\hline\\\\ \\textbf{Id}& \\textbf{Phone}& \\textbf{Area} \\\\\\hline 10& 2200& 02 \\\\ \\hline 99& 2100& 01\\\\ \\hline \\end{array}}$\n\nHow many tuples does the result of the following SQL query contain?\n\n```c\nSELECT A.Id \nFROM A \nWHERE A.Age > ALL (SELECT B.Age \n                    FROM B \n                    WHERE B.Name = ‘Arun’)\n```",
+    "text": "Consider the following relations $A, B$ and $C:$\n\n$$\\overset{\\textbf{A}}{\\begin{array}{|c|c|c|}\\hline\\\\ \\textbf{Id}& \\textbf{Name}& \\textbf{Age} \\\\\\hline 12& \\text{Arun}& 60 \\\\ \\hline 15& \\text{Shreya}& 24 \\\\ \\hline 99& \\text{Rohit}& 11 \\\\\\hline \\end{array}}\\qquad \\overset{\\textbf{B}}{\\begin{array}{|c|c|c|}\\hline\\\\ \\textbf{Id}& \\textbf{Name}& \\textbf{Age} \\\\\\hline 15& \\text{Shreya}& 24 \\\\ \\hline 25 & \\text{Hari} & 40 \\\\ \\hline 98 & \\text{Rohit} & 20 \\\\ \\hline 99& \\text{Rohit}& 11 \\\\\\hline \\end{array}}\\qquad \\overset{\\textbf{C}}{\\begin{array}{|c|c|c|}\\hline\\\\ \\textbf{Id}& \\textbf{Phone}& \\textbf{Area} \\\\\\hline 10& 2200& 02 \\\\ \\hline 99& 2100& 01\\\\ \\hline \\end{array}}$$\n\nHow many tuples does the result of the following SQL query contain?\n\n```c\nSELECT A.Id \nFROM A \nWHERE A.Age > ALL (SELECT B.Age \n                    FROM B \n                    WHERE B.Name = ‘Arun’)\n```",
     "options": [
       "$4$",
       "$3$",
@@ -1489,7 +1489,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "For the grammar below, a partial $LL(1)$ parsing table is also presented along with the grammar. Entries that need to be filled are indicated as $E1, E2,$ and $E3$. $\\varepsilon$ is the empty string, $\\$$ indicates end of input, and, $\\mid$ separates alternate right hand sides of productions.\n\n•. $S\\rightarrow a$ A b $B \\mid$ b $A$ a $B \\mid \\varepsilon$\n•. $A\\rightarrow S$\n•. $B\\rightarrow S$\n\n$\\begin{array}{|l|l|l|l|}\\hline \\text{} & {\\textbf{a}} & \\textbf{b} & \\textbf{\\$} \\\\\\hline \\text{$S$} & \\text{E1} & \\text{E2} & \\text{$S\\rightarrow \\varepsilon $} \\\\\\hline \\text{$A$} & \\text{$A\\rightarrow S$} & \\text{$A\\rightarrow S$} & \\text{error} \\\\\\hline \\text{$B$} & \\text{$B\\rightarrow S$} & \\text{$B\\rightarrow S$} & \\text{$E3$} \\\\\\hline \\end{array}$\n\nThe FIRST and FOLLOW sets for the non-terminals $A$ and $B$ are",
+    "text": "For the grammar below, a partial $LL(1)$ parsing table is also presented along with the grammar. Entries that need to be filled are indicated as $E1, E2,$ and $E3$. $\\varepsilon$ is the empty string, $\\$$ indicates end of input, and, $\\mid$ separates alternate right hand sides of productions.\n\n•. $S\\rightarrow a$ A b $B \\mid$ b $A$ a $B \\mid \\varepsilon$\n•. $A\\rightarrow S$\n•. $B\\rightarrow S$\n\n$$\\begin{array}{|l|l|l|l|}\\hline \\text{} & {\\textbf{a}} & \\textbf{b} & \\textbf{\\$} \\\\\\hline \\text{$S$} & \\text{E1} & \\text{E2} & \\text{$S\\rightarrow \\varepsilon $} \\\\\\hline \\text{$A$} & \\text{$A\\rightarrow S$} & \\text{$A\\rightarrow S$} & \\text{error} \\\\\\hline \\text{$B$} & \\text{$B\\rightarrow S$} & \\text{$B\\rightarrow S$} & \\text{$E3$} \\\\\\hline \\end{array}$$\n\nThe FIRST and FOLLOW sets for the non-terminals $A$ and $B$ are",
     "options": [
       "$\\text{FIRST}(A) = \\{a, b, \\varepsilon\\} =\\text{FIRST}(B)$\n$\\text{FOLLOW}(A) = \\{a, b\\}$\n$\\text{FOLLOW}(B) = \\{a, b, \\$\\}$",
       "$\\text{FIRST}(A) = \\{a, b, \\$\\}$\n$\\text{FIRST}(B) = \\{a, b, \\varepsilon\\}$\n$\\text{FOLLOW}(A) = \\{a, b\\}$\n$\\text{FOLLOW}(B) = \\{\\$\\}$",
@@ -1515,7 +1515,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "For the grammar below, a partial $LL(1)$ parsing table is also presented along with the grammar. Entries that need to be filled are indicated as $E1, E2,$ and $E3$. $\\varepsilon$ is the empty string, $ indicates end of input, and, | separates alternate right hand sides of productions.\n\n•. $S \\rightarrow a A b B \\mid b A a B \\mid \\varepsilon$\n•. $A \\rightarrow S$\n•. $B \\rightarrow S$\n\n$\\begin{array}{|l|l|l|l|}\\hline \\text{} & \\textbf{a} & \\textbf{b} & \\textbf{\\$} \\\\\\hline \\text{$S$} & \\text{E1} & \\text{E2} & \\text{$S\\rightarrow \\varepsilon $} \\\\\\hline \\text{$A$} & \\text{$A\\rightarrow S$} & \\text{$A\\rightarrow S$} & \\text{error} \\\\\\hline \\text{$B$} & \\text{$B\\rightarrow S$} & \\text{$B\\rightarrow S$} & \\text{$E3$} \\\\\\hline \\end{array}$The appropriate entries for $E1, E2,$ and $E3$ are",
+    "text": "For the grammar below, a partial $LL(1)$ parsing table is also presented along with the grammar. Entries that need to be filled are indicated as $E1, E2,$ and $E3$. $\\varepsilon$ is the empty string, $ indicates end of input, and, | separates alternate right hand sides of productions.\n\n•. $S \\rightarrow a A b B \\mid b A a B \\mid \\varepsilon$\n•. $A \\rightarrow S$\n•. $B \\rightarrow S$\n\n$$\\begin{array}{|l|l|l|l|}\\hline \\text{} & \\textbf{a} & \\textbf{b} & \\textbf{\\$} \\\\\\hline \\text{$S$} & \\text{E1} & \\text{E2} & \\text{$S\\rightarrow \\varepsilon $} \\\\\\hline \\text{$A$} & \\text{$A\\rightarrow S$} & \\text{$A\\rightarrow S$} & \\text{error} \\\\\\hline \\text{$B$} & \\text{$B\\rightarrow S$} & \\text{$B\\rightarrow S$} & \\text{$E3$} \\\\\\hline \\end{array}$$The appropriate entries for $E1, E2,$ and $E3$ are",
     "options": [
       "$E1 : S \\rightarrow aAbB, A\\rightarrow S$\n$E2 : S \\rightarrow bAaB, B\\rightarrow S$\n$E3 : B \\rightarrow S$",
       "$E1 : S \\rightarrow aAbB, S \\rightarrow \\varepsilon$\n$E2 : S \\rightarrow bAaB, S \\rightarrow \\varepsilon$\n$E3 : S \\rightarrow \\varepsilon$",

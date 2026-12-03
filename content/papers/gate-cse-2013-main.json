@@ -7,7 +7,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Which one of the following options is the closest in meaning to the word given below?\n\nNadir",
+    "text": "Which one of the following options is the closest in meaning to the word given below?\n\n**Nadir**",
     "options": [
       "Highest",
       "Lowest",
@@ -111,7 +111,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Choose the grammatically INCORRECT sentence:",
+    "text": "Choose the grammatically **INCORRECT** sentence:",
     "options": [
       "He is of Asian origin.",
       "They belonged to Africa.",
@@ -267,7 +267,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "A binary operation $\\oplus$ on a set of integers is defined as $x \\oplus y = x^{2}+y^{2}$. Which one of the following statements is TRUE about $\\oplus$?",
+    "text": "A binary operation $\\oplus$ on a set of integers is defined as $x \\oplus y = x^{2}+y^{2}$. Which one of the following statements is **TRUE** about $\\oplus$?",
     "options": [
       "Commutative but not associative",
       "Both commutative and associative",
@@ -319,7 +319,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Which one of the following does NOT equal $\\begin{vmatrix} 1 & x & x^{2}\\\\ 1& y & y^{2}\\\\ 1 & z & z^{2} \\end{vmatrix} \\quad ?$",
+    "text": "Which one of the following does NOT equal $$\\begin{vmatrix} 1 & x & x^{2}\\\\ 1& y & y^{2}\\\\ 1 & z & z^{2} \\end{vmatrix} \\quad ?$$",
     "options": [
       "$\\begin{vmatrix} 1& x(x+1)& x+1\\\\ 1& y(y+1) & y+1\\\\ 1& z(z+1) & z+1 \\end{vmatrix}$",
       "$\\begin{vmatrix} 1& x+1 & x^{2}+1\\\\ 1& y+1 & y^{2}+1\\\\ 1& z+1 & z^{2}+1 \\end{vmatrix}$",
@@ -371,7 +371,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "In the following truth table, $V = 1$ if and only if the input is valid.\n\n$\\begin{array}{cc} \\textbf{Inputs}&\\textbf{Outputs}\\\\ \\begin{array}{|c|c|c|c|} \\hline {D_0}&D_1&D_2&D_3 \\\\ \\hline 0&0&0&0 \\\\ \\hline 1&0&0&0 \\\\ \\hline \\text{x}&1&0&0 \\\\ \\hline \\text{x}&\\text{x}&1&0 \\\\ \\hline \\text{x}&\\text{x}&\\text{x}&1 \\\\ \\hline \\end{array}& \\begin{array}{|c|c|c|} \\hline X_0&X_1&V \\\\ \\hline \\text{x}&\\text{x}&0\\\\ \\hline 0&0&1\\\\ \\hline 0&1&1\\\\ \\hline 1&0&1\\\\ \\hline 1&1&1\\\\ \\hline \\end{array} \\\\ \\end{array}$\n\nWhat function does the truth table represent?",
+    "text": "In the following truth table, $V = 1$ if and only if the input is valid.\n\n$$\\begin{array}{cc} \\textbf{Inputs}&\\textbf{Outputs}\\\\ \\begin{array}{|c|c|c|c|} \\hline {D_0}&D_1&D_2&D_3 \\\\ \\hline 0&0&0&0 \\\\ \\hline 1&0&0&0 \\\\ \\hline \\text{x}&1&0&0 \\\\ \\hline \\text{x}&\\text{x}&1&0 \\\\ \\hline \\text{x}&\\text{x}&\\text{x}&1 \\\\ \\hline \\end{array}& \\begin{array}{|c|c|c|} \\hline X_0&X_1&V \\\\ \\hline \\text{x}&\\text{x}&0\\\\ \\hline 0&0&1\\\\ \\hline 0&1&1\\\\ \\hline 1&0&1\\\\ \\hline 1&1&1\\\\ \\hline \\end{array} \\\\ \\end{array}$$\n\nWhat function does the truth table represent?",
     "options": [
       "Priority encoder",
       "Decoder",
@@ -501,7 +501,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "A scheduling algorithm assigns priority proportional to the waiting time of a process. Every process starts with zero (the lowest priority). The scheduler re-evaluates the process priorities every $T$ time units and decides the next process to schedule. Which one of the following is TRUE if the processes have no I/O operations and all arrive at time zero?",
+    "text": "A scheduling algorithm assigns priority proportional to the waiting time of a process. Every process starts with zero (the lowest priority). The scheduler re-evaluates the process priorities every $T$ time units and decides the next process to schedule. Which one of the following is **TRUE** if the processes have no I/O operations and all arrive at time zero?",
     "options": [
       "This algorithm is equivalent to the first-come-first-serve algorithm.",
       "This algorithm is equivalent to the round-robin algorithm.",
@@ -527,7 +527,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Match the problem domains in GROUP I with the solution technologies in GROUP II.\n\n| GROUP I | GROUP II |\n| --- | --- |\n| (P) Service oriented computing | (1) Interoperability |\n| (Q) Heterogeneous communicating systems | (2) BPMN |\n| (R) Information representation | (3) Publish-find-bind |\n| (S) Process description | (4) XML |",
+    "text": "Match the problem domains in ** GROUP I** with the solution technologies in** GROUP II**.\n\n:::question-table\n{\"rows\":[[{\"text\":\"GROUP I\",\"header\":true,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"GROUP II\",\"header\":true,\"rowSpan\":1,\"colSpan\":1}],[{\"text\":\"(P) Service oriented computing\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"(1) Interoperability\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}],[{\"text\":\"(Q) Heterogeneous communicating systems\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"(2) BPMN\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}],[{\"text\":\"(R) Information representation\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"(3) Publish-find-bind\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}],[{\"text\":\"(S) Process description\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"(4) XML\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}]],\"bordered\":false}\n:::",
     "options": [
       "P-1, Q-2, R-3, S-4",
       "P-3, Q-4, R-2, S-1",
@@ -581,10 +581,10 @@
     "marks": 1,
     "text": "Using public key cryptography, $X$ adds a digital signature σ to message $M$, encrypts $\\langle M, \\sigma \\rangle$, and sends it to $Y$, where it is decrypted. Which one of the following sequences of keys is used for the operations?",
     "options": [
-      "Encryption: $X’s$ private key followed by $Y’s$ private key;\nDecryption: $X’s$ public key followed by $Y’s$ public key;",
-      "Encryption: $X’s$ private key followed by $Y’s$ public key;\nDecryption: $X’s$ public key followed by $Y’s$ private key;",
-      "Encryption: $X’s$ public key followed by $Y’s$ private key;\nDecryption: $Y’s$ public key followed by $X’s$ private key;",
-      "Encryption: $X’s$ private key followed by $Y’s$ public key;\nDecryption: $Y’s$ private key followed by $X’s$ public key"
+      "**Encryption:** $X’s$ private key followed by $Y’s$ private key;\n**Decryption:** $X’s$ public key followed by $Y’s$ public key;",
+      "**Encryption:** $X’s$ private key followed by $Y’s$ public key;\n**Decryption:** $X’s$ public key followed by $Y’s$ private key;",
+      "**Encryption:** $X’s$ public key followed by $Y’s$ private key;\n**Decryption:** $Y’s$ public key followed by $X’s$ private key;",
+      "** Encryption:** $X’s$ private key followed by $Y’s$ public key;\n**Decryption:** $Y’s$ private key followed by $X’s$ public key"
     ],
     "answer": [
       "3"
@@ -683,7 +683,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Which of the following statements is/are FALSE?\n\n1. For every non-deterministic Turing machine, there exists an equivalent deterministic Turing machine.\n2. Turing recognizable languages are closed under union and complementation.\n3. Turing decidable languages are closed under intersection and complementation.\n4. Turing recognizable languages are closed under union and intersection.",
+    "text": "Which of the following statements is/are **FALSE**?\n\n1. For every non-deterministic Turing machine, there exists an equivalent deterministic Turing machine.\n2. Turing recognizable languages are closed under union and complementation.\n3. Turing decidable languages are closed under intersection and complementation.\n4. Turing recognizable languages are closed under union and intersection.",
     "options": [
       "$1$ and $4$ only",
       "$1$ and $3$ only",
@@ -709,7 +709,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Which of the following statements are TRUE?\n\n1. The problem of determining whether there exists a cycle in an undirected graph is in $P$.\n2. The problem of determining whether there exists a cycle in an undirected graph is in $NP$.\n3. If a problem A is $NP-Complete$, there exists a non-deterministic polynomial time algorithm to solve $A$",
+    "text": "Which of the following statements are **TRUE**?\n\n1. The problem of determining whether there exists a cycle in an undirected graph is in $P$.\n2. The problem of determining whether there exists a cycle in an undirected graph is in $NP$.\n3. If a problem A is $NP-Complete$, there exists a non-deterministic polynomial time algorithm to solve $A$",
     "options": [
       "$1$, $2$ and $3$",
       "$1$ and $2$ only",
@@ -787,7 +787,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Which one of the following expressions does NOT represent exclusive NOR of $x$ and $y$?",
+    "text": "Which one of the following expressions does **NOT** represent exclusive NOR of $x$ and $y$?",
     "options": [
       "$xy + x′ y′$",
       "$x\\oplus y′$",
@@ -839,7 +839,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Function $f$ is known at the following points:\n\n| $x$ | 0 | 0.3 | 0.6 | 0.9 | 1.2 | 1.5 | 1.8 | 2.1 | 2.4 | 2.7 | 3.0 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| $f(x)$ | 0 | 0.09 | 0.36 | 0.81 | 1.44 | 2.25 | 3.24 | 4.41 | 5.76 | 7.29 | 9.00 |\n\nThe value of $\\int_{0}^{3} f(x) \\text{d}x$ computed using the trapezoidal rule is",
+    "text": "Function $f$ is known at the following points:\n\n:::question-table\n{\"rows\":[[{\"text\":\"$x$\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0.3\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0.6\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0.9\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"1.2\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"1.5\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"1.8\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"2.1\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"2.4\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"2.7\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"3.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}],[{\"text\":\"$f(x)$\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0.09\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0.36\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0.81\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"1.44\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"2.25\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"3.24\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"4.41\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"5.76\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"7.29\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"9.00\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}]],\"bordered\":true}\n:::\n\nThe value of $\\int_{0}^{3} f(x) \\text{d}x$ computed using the trapezoidal rule is",
     "options": [
       "8.983",
       "9.003",
@@ -1073,7 +1073,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following languages.\n\n$L_1 = \\left \\{ 0^p1^q0^r \\mid p,q,r \\geq 0 \\right \\}$\n\n$L_2 = \\left \\{ 0^p1^q0^r \\mid p,q,r \\geq 0, p\\neq r \\right \\}$\n\nWhich one of the following statements is FALSE?",
+    "text": "Consider the following languages.\n\n$L_1 = \\left \\{ 0^p1^q0^r \\mid p,q,r \\geq 0 \\right \\}$\n\n$L_2 = \\left \\{ 0^p1^q0^r \\mid p,q,r \\geq 0, p\\neq r \\right \\}$\n\nWhich one of the following statements is **FALSE**?",
     "options": [
       "$L_2$ is context-free.",
       "$L_1\\cap L_2$ is context-free.",
@@ -1099,7 +1099,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the DFA $A$ given below.\n\n![Question diagram](/questions/gate-cse-2013-main/diagram-01.png)\n\nWhich of the following are FALSE?\n\n1. Complement of $L(A)$ is context-free.\n2. $L(A) = L((11^*0+0)(0 + 1)^*0^*1^*)$\n3. For the language accepted by $A, A$ is the minimal DFA.\n4. $A$ accepts all strings over $\\{0, 1\\}$ of length at least $2$.",
+    "text": "Consider the DFA $A$ given below.\n\n![Question diagram](/questions/gate-cse-2013-main/diagram-01.png)\n\nWhich of the following are **FALSE**?\n\n1. Complement of $L(A)$ is context-free.\n2. $L(A) = L((11^*0+0)(0 + 1)^*0^*1^*)$\n3. For the language accepted by $A, A$ is the minimal DFA.\n4. $A$ accepts all strings over $\\{0, 1\\}$ of length at least $2$.",
     "options": [
       "1 and 3 only",
       "2 and 4 only",
@@ -1151,7 +1151,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following relational schema.\n\n•. Students(rollno: integer, sname: string)\n•. Courses(courseno: integer, cname: string)\n•. Registration(rollno: integer, courseno: integer, percent: real)\n\nWhich of the following queries are equivalent to this query in English?\n\n“Find the distinct names of all students who score more than $90\\%$ in the course numbered 107”\n\nI. ```sql\nSELECT DISTINCT S.sname FROM Students as S, Registration\n    as R WHERE \n    R.rollno=S.rollno AND R.courseno=107 AND R.percent >90\n```\nII. $∏_{sname}(σ_{courseno=107 ∧ percent > 90} (Registration ⋈ Students))$\nIII. $\\{T \\mid ∃S \\in Students, ∃R \\in Registration ( S.rollno=R.rollno$\n$∧ R.courseno=107 ∧ R.percent>90 ∧T.sname=S.sname) \\}$\nIV. $\\left\\{ \\langle S_N\\rangle \\mid ∃S_R∃R_P (\\langle S_R,S_N\\rangle ∈Students ∧ \\\\ \\langle S_R,107,R_P\\rangle ∈Registration ∧ R_P>90) \\right\\}$",
+    "text": "Consider the following relational schema.\n\n•. Students(rollno: integer, sname: string)\n•. Courses(courseno: integer, cname: string)\n•. Registration(rollno: integer, courseno: integer, percent: real)\n\nWhich of the following queries are equivalent to this query in English?\n\n*“Find the distinct names of all students who score more than $90\\%$ in the course numbered 107”*\n\nI. ```sql\nSELECT DISTINCT S.sname FROM Students as S, Registration\n    as R WHERE \n    R.rollno=S.rollno AND R.courseno=107 AND R.percent >90\n```\nII. $∏_{sname}(σ_{courseno=107 ∧ percent > 90} (Registration ⋈ Students))$\nIII. $\\{T \\mid ∃S \\in Students, ∃R \\in Registration ( S.rollno=R.rollno$\n$∧ R.courseno=107 ∧ R.percent>90 ∧T.sname=S.sname) \\}$\nIV. $\\left\\{ \\langle S_N\\rangle \\mid ∃S_R∃R_P (\\langle S_R,S_N\\rangle ∈Students ∧ \\\\ \\langle S_R,107,R_P\\rangle ∈Registration ∧ R_P>90) \\right\\}$",
     "options": [
       "I, II, III and IV",
       "I, II and III only",
@@ -1255,7 +1255,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "A certain computation generates two arrays a and b such that $a[i] = f(i)$ for $0 \\leq i < n$ and $b[i] = g(a[i])$ for $0 \\leq i < n$. Suppose this computation is decomposed into two concurrent processes $X$ and $Y$ such that $X$ computes the array $a$ and $Y$ computes the array $b$. The processes employ two binary semaphores $R$ and $S$, both initialized to zero. The array $a$ is shared by the two processes. The structures of the processes are shown below.\n\nProcess X:\n\n```c\nprivate i; \nfor (i=0; i< n; i++) { \n a[i] = f(i); \n ExitX(R, S); \n}\n```\n\nProcess Y:\n\n```c\nprivate i;\nfor (i=0; i< n; i++) { \n  EntryY(R, S); \n  b[i] = g(a[i]); \n}\n```\n\nWhich one of the following represents the CORRECT implementations of ExitX and EntryY?",
+    "text": "A certain computation generates two arrays a and b such that $a[i] = f(i)$ for $0 \\leq i < n$ and $b[i] = g(a[i])$ for $0 \\leq i < n$. Suppose this computation is decomposed into two concurrent processes $X$ and $Y$ such that $X$ computes the array $a$ and $Y$ computes the array $b$. The processes employ two binary semaphores $R$ and $S$, both initialized to zero. The array $a$ is shared by the two processes. The structures of the processes are shown below.\n\nProcess X:\n\n```c\nprivate i; \nfor (i=0; i< n; i++) { \n a[i] = f(i); \n ExitX(R, S); \n}\n```\n\nProcess Y:\n\n```c\nprivate i;\nfor (i=0; i< n; i++) { \n  EntryY(R, S); \n  b[i] = g(a[i]); \n}\n```\n\nWhich one of the following represents the **CORRECT** implementations of ExitX and EntryY?",
     "options": [
       "```c\nExitX(R, S) { \n P(R); \n V(S); \n}\nEntryY(R, S) { \n P(S); \n V(R); \n}\n```",
       "```c\nExitX(R, S) { \n V(R); \n V(S); \n}\nEntryY(R, S) { \n P(R); \n P(S); \n}\n```",
@@ -1281,7 +1281,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following two sets of $\\textsf{LR(1)}$ items of an $\\textsf{LR(1)}$ grammar.$\\begin{array}{l|l} X \\rightarrow c.X, c∕d &X → c.X, \\$\\\\ X \\rightarrow .cX, c∕ d& X → .cX, \\$\\\\ X \\rightarrow .d, c∕ d & X → .d, \\$ \\end{array}$Which of the following statements related to merging of the two sets in the corresponding $\\textsf{LALR}$ parser is/are FALSE?\n\n1. Cannot be merged since look aheads are different.\n2. Can be merged but will result in $\\textsf{S-R}$ conflict.\n3. Can be merged but will result in $\\textsf{R-R}$ conflict.\n4. Cannot be merged since $\\textsf{goto}$ on $c$ will lead to two different sets.",
+    "text": "Consider the following two sets of $\\textsf{LR(1)}$ items of an $\\textsf{LR(1)}$ grammar.$$\\begin{array}{l|l} X \\rightarrow c.X, c∕d &X → c.X, \\$\\\\ X \\rightarrow .cX, c∕ d& X → .cX, \\$\\\\ X \\rightarrow .d, c∕ d & X → .d, \\$ \\end{array}$$Which of the following statements related to merging of the two sets in the corresponding $\\textsf{LALR}$ parser is/are **FALSE**?\n\n1. Cannot be merged since look aheads are different.\n2. Can be merged but will result in $\\textsf{S-R}$ conflict.\n3. Can be merged but will result in $\\textsf{R-R}$ conflict.\n4. Cannot be merged since $\\textsf{goto}$ on $c$ will lead to two different sets.",
     "options": [
       "$1$ only",
       "$2$ only",

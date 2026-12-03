@@ -7,7 +7,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Which of the following options is the closest in the meaning to the word below:\n\nInexplicable",
+    "text": "Which of the following options is the closest in the meaning to the word below:\n\n**Inexplicable**",
     "options": [
       "Incomprehensible",
       "Indelible",
@@ -33,7 +33,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "If $\\log (\\text{P}) = (1/2)\\log (\\text{Q}) = (1/3)\\log (\\text{R})$, then which of the following options is TRUE?",
+    "text": "If $\\log (\\text{P}) = (1/2)\\log (\\text{Q}) = (1/3)\\log (\\text{R})$, then which of the following options is **TRUE**?",
     "options": [
       "$\\text{P}^2 = \\text{Q}^3\\text{R}^2$",
       "$\\text{Q}^2=\\text{P}\\text{R}$",
@@ -59,7 +59,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Choose the most appropriate word(s) from the options given below to complete the following sentence.\n\nI contemplated _________ Singapore for my vacation but decided against it.",
+    "text": "Choose the most appropriate word(s) from the options given below to complete the following sentence.\n\n**I contemplated _________ Singapore for my vacation but decided against it.**",
     "options": [
       "to visit",
       "having to visit",
@@ -85,7 +85,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Choose the most appropriate word from the options given below to complete the following sentence.\n\nIf you are trying to make a strong impression on your audience, you cannot do so by being understated, tentative or ________.",
+    "text": "Choose the most appropriate word from the options given below to complete the following sentence.\n\n**If you are trying to make a strong impression on your audience, you cannot do so by being understated, tentative or ________.**",
     "options": [
       "hyperbolic",
       "restrained",
@@ -111,7 +111,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Choose the word from the options given below that is most nearly opposite in the meaning to the given word\n\nAmalgamate",
+    "text": "Choose the word from the options given below that is most nearly opposite in the meaning to the given word\n\n**Amalgamate**",
     "options": [
       "merge",
       "split",
@@ -137,7 +137,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Few school curricula include a unit on how to deal with bereavement and grief, and yet all students at some point in their lives suffer from losses through death and parting.\n\nBased on the above passage which topic would not be included in a unit on bereavement?",
+    "text": "**Few school curricula include a unit on how to deal with bereavement and grief, and yet all students at some point in their lives suffer from losses through death and parting.**\n\nBased on the above passage which topic would not be included in a unit on bereavement?",
     "options": [
       "how to write a letter of condolence",
       "what emotional stages are passed through in the healing process",
@@ -293,7 +293,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "A layer-$4$ firewall (a device that can look at all protocol headers up to the transport layer) CANNOT",
+    "text": "A layer-$4$ firewall (a device that can look at all protocol headers up to the transport layer) **CANNOT**",
     "options": [
       "block entire $\\text{HTTP}$ traffic during $9:00PM$ and $5:00AM$",
       "block all $\\text{ICMP}$ traffic",
@@ -371,7 +371,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "A company needs to develop a strategy for software product development for which it has a choice of two programming languages L1 and L2. The number lines of code (LOC) developed using L2 is estimated to be twice of the LOC developed with L1. The product will have to be maintained for five years. Various parameters for the company are given in the table below.\n\n| Parameter | Language L1 | Language L2 |\n| --- | --- | --- |\n| Man years needed for development | LOC/10000 | LOC/10000 |\n| Development Cost per man year | र 10, 00, 000 | र 7, 50, 000 |\n| Maintenance Time | 5 years | 5 years |\n| Cost of maintenance per year | र 1,00,000 | र 50, 000 |\n\nTotal cost of the project includes cost of development and maintenance. What is the LOC for L1 for which of the cost of the project using L1 is equal to the cost of the project using L2?",
+    "text": "A company needs to develop a strategy for software product development for which it has a choice of two programming languages L1 and L2. The number lines of code (LOC) developed using L2 is estimated to be twice of the LOC developed with L1. The product will have to be maintained for five years. Various parameters for the company are given in the table below.\n\n:::question-table\n{\"rows\":[[{\"text\":\"**Parameter**\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"**Language L1**\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"**Language L2**\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}],[{\"text\":\"Man years needed for development\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"LOC/10000\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"LOC/10000\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}],[{\"text\":\"Development Cost per man year\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"र 10, 00, 000\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"र 7, 50, 000\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}],[{\"text\":\"Maintenance Time\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"5 years\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"5 years\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}],[{\"text\":\"Cost of maintenance per year\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"र 1,00,000\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"र 50, 000\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}]],\"bordered\":true}\n:::\n\nTotal cost of the project includes cost of development and maintenance. What is the LOC for L1 for which of the cost of the project using L1 is equal to the cost of the project using L2?",
     "options": [
       "4000",
       "5000",
@@ -449,7 +449,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Which of the following pairs have DIFFERENT expressive power?",
+    "text": "Which of the following pairs have **DIFFERENT **expressive power?",
     "options": [
       "Deterministic finite automata (DFA) and Non-deterministic finite automata (NFA)",
       "Deterministic push down automata (DPDA) and Non-deterministic push down automata (NPDA)",
@@ -475,7 +475,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "HTML (HyperText Markup Language) has language element which permit certain actions other than describing the structure of the web document. Which one of the following actions is NOT supported by pure HTML (without any server or client side scripting) pages?",
+    "text": "HTML (HyperText Markup Language) has language element which permit certain actions other than describing the structure of the web document. Which one of the following actions is **NOT **supported by pure HTML (without any server or client side scripting) pages?",
     "options": [
       "Embed web objects from different sites into the same page",
       "Refresh the page automatically after a specified interval",
@@ -501,7 +501,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Which one of the following is NOT desired in a good Software Requirement Specifications (SRS) document?",
+    "text": "Which one of the following is **NOT** desired in a good Software Requirement Specifications (SRS) document?",
     "options": [
       "Functional Requirements",
       "Non-Functional Requirements",
@@ -527,7 +527,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "A computer handles several interrupt sources of which of the following are relevant for this question.\n\n•. Interrupt from CPU temperature sensor (raises interrupt if CPU temperature is too high)\n•. Interrupt from Mouse (raises Interrupt if the mouse is moved or a button is pressed)\n•. Interrupt from Keyboard (raises Interrupt if a key is pressed or released)\n•. Interrupt from Hard Disk (raises Interrupt when a disk read is completed)\n\nWhich one of these will be handled at the HIGHEST priority?",
+    "text": "A computer handles several interrupt sources of which of the following are relevant for this question.\n\n•. Interrupt from CPU temperature sensor (raises interrupt if CPU temperature is too high)\n•. Interrupt from Mouse (raises Interrupt if the mouse is moved or a button is pressed)\n•. Interrupt from Keyboard (raises Interrupt if a key is pressed or released)\n•. Interrupt from Hard Disk (raises Interrupt when a disk read is completed)\n\nWhich one of these will be handled at the **HIGHEST** priority?",
     "options": [
       "Interrupt from Hard Disk",
       "Interrupt from Mouse",
@@ -553,7 +553,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Consider a relational table with a single record for each registered student with the following attributes:\n\n1. $\\text {Registration\\_Num:}$ Unique registration number for each registered student\n2. $\\text {UID:}$ Unique identity number, unique at the national level for each citizen\n3. $\\text {BankAccount\\_Num:}$ Unique account number at the bank. A student can have multiple accounts or joint accounts. This attribute stores the primary account number.\n4. $\\text {Name:}$ Name of the student\n5. $\\text {Hostel\\_Room:}$ Room number of the hostel\n\nWhich of the following options is INCORRECT?",
+    "text": "Consider a relational table with a single record for each registered student with the following attributes:\n\n1. $\\text {Registration\\_Num:}$ Unique registration number for each registered student\n2. $\\text {UID:}$ Unique identity number, unique at the national level for each citizen\n3. $\\text {BankAccount\\_Num:}$ Unique account number at the bank. A student can have multiple accounts or joint accounts. This attribute stores the primary account number.\n4. $\\text {Name:}$ Name of the student\n5. $\\text {Hostel\\_Room:}$ Room number of the hostel\n\nWhich of the following options is **INCORRECT**?",
     "options": [
       "$\\text {BankAccount\\_Num}$ is a candidate key",
       "$\\text {Registration\\_Num}$ can be a primary key",
@@ -579,7 +579,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Which one of the following circuits is NOT equivalent to a $2$-input $XNOR$ (exclusive $NOR$) gate?",
+    "text": "Which one of the following circuits is **NOT **equivalent to a $2$-input $XNOR$ (exclusive $NOR$) gate?",
     "options": [
       "![Question diagram](/questions/gate-cse-2011-main/diagram-02.png)",
       "![Question diagram](/questions/gate-cse-2011-main/diagram-03.png)",
@@ -605,7 +605,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "The simplified SOP (Sum of Product) from the Boolean expression\n\n$(P + \\bar{Q} + \\bar{R}) . (P + \\bar{Q} + R) . (P + Q +\\bar{R})$ is",
+    "text": "The simplified SOP (Sum of Product) from the Boolean expression\n\n$$(P + \\bar{Q} + \\bar{R}) . (P + \\bar{Q} + R) . (P + Q +\\bar{R})$$ is",
     "options": [
       "$(\\bar{P}.Q+\\bar{R})$",
       "$(P+\\bar{Q}.\\bar{R})$",
@@ -683,7 +683,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "K4 and Q3 are graphs with the following structures.\n\n![Question diagram](/questions/gate-cse-2011-main/diagram-06.png)\n\n![Question diagram](/questions/gate-cse-2011-main/diagram-07.png)\n\nWhich one of the following statements is TRUE in relation to these graphs?",
+    "text": "K4 and Q3 are graphs with the following structures.\n\n![Question diagram](/questions/gate-cse-2011-main/diagram-06.png)\n\n![Question diagram](/questions/gate-cse-2011-main/diagram-07.png)\n\nWhich one of the following statements is **TRUE **in relation to these graphs?",
     "options": [
       "K4 is a planar while Q3 is not",
       "Both K4 and Q3 are planar",
@@ -865,7 +865,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Let $P$ be a regular language and $Q$ be a context-free language such that $Q \\subseteq P$. (For example, let $P$ be the language represented by the regular expression $p^*q^*$ and $Q$ be $\\{p^nq^n \\mid n \\in N\\})$. Then which of the following is ALWAYS regular?",
+    "text": "Let $P$ be a regular language and $Q$ be a context-free language such that $Q \\subseteq P$. (For example, let $P$ be the language represented by the regular expression $p^*q^*$ and $Q$ be $\\{p^nq^n \\mid n \\in N\\})$. Then which of the following is **ALWAYS** regular?",
     "options": [
       "$P \\cap Q$",
       "$P-Q$",
@@ -891,7 +891,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "An algorithm to find the length of the longest monotonically increasing sequence of numbers in an array $A[0:n-1]$ is given below.\n\nLet $L_i$, denote the length of the longest monotonically increasing sequence starting at index $i$ in the array.\n\nInitialize $L_{n-1} = 1$.\n\nFor all $i$ such that $0 \\leq i \\leq n-2$\n\n$L_i = \\begin{cases} 1+ L_{i+1} & \\quad\\text{if A[i] < A[i+1]} \\\\ 1 & \\quad\\text{Otherwise}\\end{cases}$\n\nFinally, the length of the longest monotonically increasing sequence is $\\text{max} \\:(L_0, L_1, \\dots , L_{n-1}).$\n\nWhich of the following statements is TRUE?",
+    "text": "An algorithm to find the length of the longest monotonically increasing sequence of numbers in an array $A[0:n-1]$ is given below.\n\nLet $L_i$, denote the length of the longest monotonically increasing sequence starting at index $i$ in the array.\n\nInitialize $L_{n-1} = 1$.\n\nFor all $i$ such that $0 \\leq i \\leq n-2$\n\n$L_i = \\begin{cases} 1+ L_{i+1} & \\quad\\text{if A[i] < A[i+1]} \\\\ 1 & \\quad\\text{Otherwise}\\end{cases}$\n\nFinally, the length of the longest monotonically increasing sequence is $\\text{max} \\:(L_0, L_1, \\dots , L_{n-1}).$\n\nWhich of the following statements is **TRUE**?",
     "options": [
       "The algorithm uses dynamic programming paradigm",
       "The algorithm has a linear complexity and uses branch and bound paradigm",
@@ -917,7 +917,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the languages $L1, \\:L2 \\:and \\: L3$ as given below.\n\n$L1=\\{0^p 1^q \\mid p, q \\in N\\}, \\\\ L2 = \\{0^p 1^q \\mid p, q \\in N \\:and \\:p=q\\} \\: and, \\\\ L3 = \\{0^p 1^q 0^r \\mid p, q, r \\in N\\: and \\: p=q=r\\}.$\n\nWhich of the following statements is NOT TRUE?",
+    "text": "Consider the languages $L1, \\:L2 \\:and \\: L3$ as given below.\n\n$L1=\\{0^p 1^q \\mid p, q \\in N\\}, \\\\ L2 = \\{0^p 1^q \\mid p, q \\in N \\:and \\:p=q\\} \\: and, \\\\ L3 = \\{0^p 1^q 0^r \\mid p, q, r \\in N\\: and \\: p=q=r\\}.$\n\nWhich of the following statements is **NOT TRUE**?",
     "options": [
       "Push Down Automata (PDA) can be used to recognize $L1$ and $L2$",
       "$L1$ is a regular language",
@@ -1021,7 +1021,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Which one of the following options is CORRECT given three positive integers $x, y$ and $z$, and a predicate\n$P\\left(x\\right) = \\neg \\left(x=1\\right)\\wedge \\forall y \\left(\\exists z\\left(x=y*z\\right) \\Rightarrow \\left(y=x\\right) \\vee \\left(y=1\\right) \\right)$",
+    "text": "Which one of the following options is CORRECT given three positive integers $x, y$ and $z$, and a predicate\n$$P\\left(x\\right) = \\neg \\left(x=1\\right)\\wedge \\forall y \\left(\\exists z\\left(x=y*z\\right) \\Rightarrow \\left(y=x\\right) \\vee \\left(y=1\\right) \\right)$$",
     "options": [
       "$P(x)$ being true means that $x$ is a prime number",
       "$P(x)$ being true means that $x$ is a number other than $1$",
@@ -1099,7 +1099,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider a finite sequence of random values $X=[x_1,x_2,\\dots x_n]$. Let $\\mu_x$ be the mean and $\\sigma_x$ be the standard deviation of $X$. Let another finite sequence $Y$ of equal length be derived from this as $y_i=a*x_i+b$, where $a$ and $b$ are positive constants. Let $\\mu_y$ be the mean and $\\sigma_y$ be the standard deviation of this sequence.\n\nWhich one of the following statements is INCORRECT?",
+    "text": "Consider a finite sequence of random values $X=[x_1,x_2,\\dots x_n]$. Let $\\mu_x$ be the mean and $\\sigma_x$ be the standard deviation of $X$. Let another finite sequence $Y$ of equal length be derived from this as $y_i=a*x_i+b$, where $a$ and $b$ are positive constants. Let $\\mu_y$ be the mean and $\\sigma_y$ be the standard deviation of this sequence.\n\nWhich one of the following statements is **INCORRECT**?",
     "options": [
       "Index position of mode of $X$ in $X$ is the same as the index position of mode of $Y$ in $Y$",
       "Index position of median of $X$ in $X$ is the same as the index position of median of $Y$ in $Y$",
@@ -1151,7 +1151,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following table of arrival time and burst time for three processes $P0, P1$ and $P2.$\n\n$\\small \\begin{array}{|c|c|c|} \\hline \\textbf{Process} & \\textbf{Arrival Time} & \\textbf{Burst Time}\\\\\\hline \\text{P0} & \\text{0 ms} & 9 \\\\\\hline \\text{P1} & \\text{1 ms} & 4 \\\\\\hline \\text{P2} & \\text{2 ms} & 9 \\\\\\hline \\end{array}$The pre-emptive shortest job first scheduling algorithm is used. Scheduling is carried out only at arrival or completion of processes. What is the average waiting time for the three processes?",
+    "text": "Consider the following table of arrival time and burst time for three processes $P0, P1$ and $P2.$\n\n$$\\small \\begin{array}{|c|c|c|} \\hline \\textbf{Process} & \\textbf{Arrival Time} & \\textbf{Burst Time}\\\\\\hline \\text{P0} & \\text{0 ms} & 9 \\\\\\hline \\text{P1} & \\text{1 ms} & 4 \\\\\\hline \\text{P2} & \\text{2 ms} & 9 \\\\\\hline \\end{array}$$The pre-emptive shortest job first scheduling algorithm is used. Scheduling is carried out only at arrival or completion of processes. What is the average waiting time for the three processes?",
     "options": [
       "$5.0$ ms",
       "$4.33$ ms",
@@ -1255,7 +1255,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider a relational table $r$ with sufficient number of records, having attributes $A_1, A_2, \\dots ,A_n$ and let $1 \\leq p \\leq n$. Two queries $Q1$ and $Q2$ are given below.\n\n•. $Q1: \\pi_{A_1, \\dots ,A_p} \\left(\\sigma_{A_p=c}\\left(r\\right)\\right)$ where $c$ is a constant\n•. $Q2: \\pi_{A_1, \\dots ,A_p} \\left(\\sigma_{c_1 \\leq A_p \\leq c_2}\\left(r\\right)\\right)$ where $c_1$ and $c_2$ are constants.\n\nThe database can be configured to do ordered indexing on $A_p$ or hashing on $A_p$. Which of the following statements is TRUE?",
+    "text": "Consider a relational table $r$ with sufficient number of records, having attributes $A_1, A_2, \\dots ,A_n$ and let $1 \\leq p \\leq n$. Two queries $Q1$ and $Q2$ are given below.\n\n•. $Q1: \\pi_{A_1, \\dots ,A_p} \\left(\\sigma_{A_p=c}\\left(r\\right)\\right)$ where $c$ is a constant\n•. $Q2: \\pi_{A_1, \\dots ,A_p} \\left(\\sigma_{c_1 \\leq A_p \\leq c_2}\\left(r\\right)\\right)$ where $c_1$ and $c_2$ are constants.\n\nThe database can be configured to do ordered indexing on $A_p$ or hashing on $A_p$. Which of the following statements is **TRUE**?",
     "options": [
       "Ordered indexing will always outperform hashing for both queries",
       "Hashing will always outperform ordered indexing for both queries",
@@ -1281,7 +1281,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the matrix as given below.\n\n$\\begin{bmatrix} 1 & 2 & 3 \\\\ 0 & 4 & 7 \\\\ 0 & 0 & 3\\end{bmatrix}$\n\nWhich one of the following options provides the CORRECT values of the eigenvalues of the matrix?",
+    "text": "Consider the matrix as given below.\n\n$$\\begin{bmatrix} 1 & 2 & 3 \\\\ 0 & 4 & 7 \\\\ 0 & 0 & 3\\end{bmatrix}$$\n\nWhich one of the following options provides the **CORRECT **values of the eigenvalues of the matrix?",
     "options": [
       "$1, 4, 3$",
       "$3, 7, 3$",
@@ -1333,7 +1333,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Definition of a language $L$ with alphabet $\\{a\\}$ is given as following.$L = \\left\\{a^{nk} \\mid k > 0, \\:\\: and \\:\\: n \\text{ is a positive integer constant} \\right\\}$What is the minimum number of states needed in a DFA to recognize $L$?",
+    "text": "Definition of a language $L$ with alphabet $\\{a\\}$ is given as following.$$L = \\left\\{a^{nk} \\mid k > 0, \\:\\: and \\:\\: n \\text{ is a positive integer constant} \\right\\}$$What is the minimum number of states needed in a DFA to recognize $L$?",
     "options": [
       "$k+1$",
       "$n+1$",
@@ -1437,7 +1437,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Database table by name $\\text{Loan\\_Records}$ is given below.\n$\\begin{array}{|c|c|c|} \\hline \\textbf {Borrower} & \\textbf {Bank\\_Manager} &\\textbf {Loan\\_Amount} \\\\\\hline \\text{Ramesh }& \\text{Sunderajan} & 10000.00 \\\\\\hline \\text{Suresh} & \\text{Ramgopal} & 5000.00 \\\\\\hline \\text{Mahesh} & \\text{Sunderajan} & 7000.00\\\\\\hline \\end{array}$\nWhat is the output of the following SQL query?\n\n```sql\nSELECT count(*)\nFROM (\n    SELECT Borrower, Bank_Manager FROM Loan_Records) AS S \n    NATURAL JOIN\n    (SELECT Bank_Manager, Loan_Amount FROM Loan_Records) AS T\n);\n```",
+    "text": "Database table by name $\\text{Loan\\_Records}$ is given below.\n$$\\begin{array}{|c|c|c|} \\hline \\textbf {Borrower} & \\textbf {Bank\\_Manager} &\\textbf {Loan\\_Amount} \\\\\\hline \\text{Ramesh }& \\text{Sunderajan} & 10000.00 \\\\\\hline \\text{Suresh} & \\text{Ramgopal} & 5000.00 \\\\\\hline \\text{Mahesh} & \\text{Sunderajan} & 7000.00\\\\\\hline \\end{array}$$\nWhat is the output of the following SQL query?\n\n```sql\nSELECT count(*)\nFROM (\n    SELECT Borrower, Bank_Manager FROM Loan_Records) AS S \n    NATURAL JOIN\n    (SELECT Bank_Manager, Loan_Amount FROM Loan_Records) AS T\n);\n```",
     "options": [
       "$3$",
       "$9$",
@@ -1463,7 +1463,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "The following is the comment written for a C function.\n\n```c\n/* This function computes the roots of a quadratic equation\na.x^2 + b.x + c = 0. The function stores two real roots\nin *root1 and *root2 and returns the status of validity\nof roots. It handles four different kinds of cases.\n    (i) When coefficient a is zero irrespective of discriminant\n    (ii) When discriminant is positive\n    (iii) When discriminant is zero\n    (iv) When discriminant is negative\nOnly in case (ii) and (iii), the stored roots are valid.\nOtherwise 0 is stored in the roots. The function returns\n0 when the roots are valid and -1 otherwise.\nThe function also ensures root1 >= root2.\n    int get_QuadRoots (float a, float b, float c,\n        float *root1, float *root2);\n*/\n```\n\nA software engineer is assigned the job of doing black box testing. He comes up with the following test cases, many of which are redundant.\n\n| Test Case | Input Set | Expected Output Set | | | | |\n| --- | --- | --- | --- | --- | --- | --- |\n| a | b | c | root1 | root2 | Return Value | |\n| T1 | 0.0 | 0.0 | 7.0 | 0.0 | 0.0 | -1 |\n| T2 | 0.0 | 1.0 | 3.0 | 0.0 | 0.0 | -1 |\n| T3 | 1.0 | 2.0 | 1.0 | -1.0 | -1.0 | 0 |\n| T4 | 4.0 | -12.0 | 9.0 | 1.5 | 1.5 | 0 |\n| T5 | 1.0 | -2.0 | -3.0 | 3.0 | -1.0 | 0 |\n| T6 | 1.0 | 1.0 | 4.0 | 0.0 | 0.0 | -1 |\n\nWhich one of the following options provide the set of non-redundant tests using equivalence class partitioning approach from input perspective for black box testing?",
+    "text": "The following is the comment written for a C function.\n\n```c\n/* This function computes the roots of a quadratic equation\na.x^2 + b.x + c = 0. The function stores two real roots\nin *root1 and *root2 and returns the status of validity\nof roots. It handles four different kinds of cases.\n    (i) When coefficient a is zero irrespective of discriminant\n    (ii) When discriminant is positive\n    (iii) When discriminant is zero\n    (iv) When discriminant is negative\nOnly in case (ii) and (iii), the stored roots are valid.\nOtherwise 0 is stored in the roots. The function returns\n0 when the roots are valid and -1 otherwise.\nThe function also ensures root1 >= root2.\n    int get_QuadRoots (float a, float b, float c,\n        float *root1, float *root2);\n*/\n```\n\nA software engineer is assigned the job of doing black box testing. He comes up with the following test cases, many of which are redundant.\n\n:::question-table\n{\"rows\":[[{\"text\":\"**Test\\nCase**\",\"header\":false,\"rowSpan\":2,\"colSpan\":1},{\"text\":\"**Input Set**\",\"header\":false,\"rowSpan\":1,\"colSpan\":3},{\"text\":\"**Expected Output Set**\",\"header\":false,\"rowSpan\":1,\"colSpan\":3}],[{\"text\":\"**a**\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"**b**\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"**c**\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"**root1**\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"**root2**\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"**Return Value**\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}],[{\"text\":\"T1\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"7.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"-1\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}],[{\"text\":\"T2\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"1.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"3.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"-1\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}],[{\"text\":\"T3\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"1.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"2.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"1.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"-1.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"-1.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}],[{\"text\":\"T4\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"4.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"-12.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"9.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"1.5\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"1.5\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}],[{\"text\":\"T5\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"1.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"-2.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"-3.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"3.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"-1.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}],[{\"text\":\"T6\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"1.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"1.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"4.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"0.0\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"-1\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}]],\"bordered\":true}\n:::\n\nWhich one of the following options provide the set of non-redundant tests using equivalence class partitioning approach from input perspective for black box testing?",
     "options": [
       "T1, T2, T3, T6",
       "T1, T3, T4, T5",
@@ -1593,7 +1593,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider a network with five nodes, $N1$ to $N5$, as shown as below.\n\n![Question diagram](/questions/gate-cse-2011-main/diagram-25.png)\n\nThe network uses a Distance Vector Routing protocol. Once the routes have been stabilized, the distance vectors at different nodes are as follows.\n\nN1: $(0, 1, 7, 8, 4)$\n\nN2: $(1, 0, 6, 7, 3)$\n\nN3: $(7, 6, 0, 2, 6)$\n\nN4: $(8, 7, 2, 0, 4)$\n\nN5: $(4, 3, 6, 4, 0)$\n\nEach distance vector is the distance of the best known path at that instance to nodes, $N1$ to $N5$, where the distance to itself is $0$. Also, all links are symmetric and the cost is identical in both directions. In each round, all nodes exchange their distance vectors with their respective neighbors. Then all nodes update their distance vectors. In between two rounds, any change in cost of a link will cause the two incident nodes to change only that entry in their distance vectors.\n\nThe cost of link $N2-N3$ reduces to $2$ (in both directions). After the next round of updates, what will be the new distance vector at node, $N3$?",
+    "text": "Consider a network with five nodes, $N1$ to $N5$, as shown as below.\n\n![Question diagram](/questions/gate-cse-2011-main/diagram-25.png)\n\nThe network uses a Distance Vector Routing protocol. Once the routes have been stabilized, the distance vectors at different nodes are as follows.\n\n**N1**: $(0, 1, 7, 8, 4)$\n\n**N2**: $(1, 0, 6, 7, 3)$\n\n**N3**: $(7, 6, 0, 2, 6)$\n\n**N4**: $(8, 7, 2, 0, 4)$\n\n**N5**: $(4, 3, 6, 4, 0)$\n\nEach distance vector is the distance of the best known path at that instance to nodes, $N1$ to $N5$, where the distance to itself is $0$. Also, all links are symmetric and the cost is identical in both directions. In each round, all nodes exchange their distance vectors with their respective neighbors. Then all nodes update their distance vectors. In between two rounds, any change in cost of a link will cause the two incident nodes to change only that entry in their distance vectors.\n\nThe cost of link $N2-N3$ reduces to $2$ (in both directions). After the next round of updates, what will be the new distance vector at node, $N3$?",
     "options": [
       "$(3, 2, 0, 2, 5)$",
       "$(3, 2, 0, 2, 6)$",
@@ -1619,7 +1619,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider a network with five nodes, $N1$ to $N5$, as shown as below.\n\n![Question diagram](/questions/gate-cse-2011-main/diagram-26.png)\n\nThe network uses a Distance Vector Routing protocol. Once the routes have been stabilized, the distance vectors at different nodes are as follows.\n\n•. N1: $(0, 1, 7, 8, 4)$\n•. N2: $(1, 0, 6, 7, 3)$\n•. N3: $(7, 6, 0, 2, 6)$\n•. N4: $(8, 7, 2, 0, 4)$\n•. N5: $(4, 3, 6, 4, 0)$\n\nEach distance vector is the distance of the best known path at that instance to nodes, $N1$ to $N5$, where the distance to itself is $0$. Also, all links are symmetric and the cost is identical in both directions. In each round, all nodes exchange their distance vectors with their respective neighbors. Then all nodes update their distance vectors. In between two rounds, any change in cost of a link will cause the two incident nodes to change only that entry in their distance vectors.\n\nThe cost of link $N2-N3$ reduces to $2$ (in both directions). After the next round of updates, the link $N1-N2$ goes down. $N2$ will reflect this change immediately in its distance vector as cost, $\\infty$. After the NEXT ROUND of update, what will be the cost to $N1$ in the distance vector of $N3$ ?",
+    "text": "Consider a network with five nodes, $N1$ to $N5$, as shown as below.\n\n![Question diagram](/questions/gate-cse-2011-main/diagram-26.png)\n\nThe network uses a Distance Vector Routing protocol. Once the routes have been stabilized, the distance vectors at different nodes are as follows.\n\n•. **N1**: $(0, 1, 7, 8, 4)$\n•. **N2**: $(1, 0, 6, 7, 3)$\n•. **N3**: $(7, 6, 0, 2, 6)$\n•. **N4**: $(8, 7, 2, 0, 4)$\n•. **N5**: $(4, 3, 6, 4, 0)$\n\nEach distance vector is the distance of the best known path at that instance to nodes, $N1$ to $N5$, where the distance to itself is $0$. Also, all links are symmetric and the cost is identical in both directions. In each round, all nodes exchange their distance vectors with their respective neighbors. Then all nodes update their distance vectors. In between two rounds, any change in cost of a link will cause the two incident nodes to change only that entry in their distance vectors.\n\nThe cost of link $N2-N3$ reduces to $2$ (in both directions). After the next round of updates, the link $N1-N2$ goes down. $N2$ will reflect this change immediately in its distance vector as cost, $\\infty$. After the **NEXT ROUND** of update, what will be the cost to $N1$ in the distance vector of $N3$ ?",
     "options": [
       "$3$",
       "$9$",

@@ -85,7 +85,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "A relation $R$ is defined on ordered pairs of integers as follows: $(x,y)R(u,v) \\text{ if } x<u \\text{ and } y>v$ Then $R$ is:",
+    "text": "A relation $R$ is defined on ordered pairs of integers as follows: $$(x,y)R(u,v) \\text{ if } x<u \\text{ and } y>v$$ Then $R$ is:",
     "options": [
       "Neither a Partial Order nor an Equivalence Relation",
       "A Partial Order but not a Total Order",
@@ -657,7 +657,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Which one of the first order predicate calculus statements given below correctly expresses the following English statement?\n\nTigers and lions attack if they are hungry or threatened.",
+    "text": "Which one of the first order predicate calculus statements given below correctly expresses the following English statement?\n\n** Tigers and lions attack if they are hungry or threatened.**",
     "options": [
       "$∀x[(\\text{tiger}(x) ∧ \\text{lion}(x)) → {(\\text{hungry}(x) ∨ \\text{threatened}(x)) → \\text{attacks}(x)}]$",
       "$∀x[(\\text{tiger}(x) ∨ \\text{lion}(x)) → {(\\text{hungry}(x) ∨ \\text{threatened}(x)) ∧ \\text{attacks}(x)}]$",
@@ -709,7 +709,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "A logical binary relation $\\odot$, is defined as follows:\n\n$\\begin{array}{|l|l|l|} \\hline \\textbf{A} & \\textbf{B}& \\textbf{A} \\odot \\textbf{B}\\\\\\hline \\text{True} & \\text{True}& \\text{True}\\\\\\hline \\text{True} & \\text{False}& \\text{True}\\\\\\hline \\text{False} & \\text{True}& \\text{False}\\\\\\hline \\text{False} & \\text{False}& \\text{True}\\\\\\hline \\end{array}$\n\nLet $\\sim$ be the unary negation (NOT) operator, with higher precedence then $\\odot$.\n\nWhich one of the following is equivalent to $A\\wedge B$ ?",
+    "text": "A logical binary relation $\\odot$, is defined as follows:\n\n$$\\begin{array}{|l|l|l|} \\hline \\textbf{A} & \\textbf{B}& \\textbf{A} \\odot \\textbf{B}\\\\\\hline \\text{True} & \\text{True}& \\text{True}\\\\\\hline \\text{True} & \\text{False}& \\text{True}\\\\\\hline \\text{False} & \\text{True}& \\text{False}\\\\\\hline \\text{False} & \\text{False}& \\text{True}\\\\\\hline \\end{array}$$\n\nLet $\\sim$ be the unary negation (NOT) operator, with higher precedence then $\\odot$.\n\nWhich one of the following is equivalent to $A\\wedge B$ ?",
     "options": [
       "$(\\sim A\\odot B)$",
       "$\\sim(A \\odot \\sim B)$",
@@ -761,7 +761,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "For $s\\in (0+1)^{*}$ let $d(s)$ denote the decimal value of $s ($e.g. $d (101) = 5 ).$ Let\n$L=\\left \\{ s\\in (0+1)^*\\mid d(s) \\text{ mod } 5=2 \\text{ and }d(s) \\text{ mod } 7\\neq 4 \\right \\}$Which one of the following statements is true?",
+    "text": "For $s\\in (0+1)^{*}$ let $d(s)$ denote the decimal value of $s ($e.g. $d (101) = 5 ).$ Let\n$$L=\\left \\{ s\\in (0+1)^*\\mid d(s) \\text{ mod } 5=2 \\text{ and }d(s) \\text{ mod } 7\\neq 4 \\right \\}$$Which one of the following statements is true?",
     "options": [
       "$L$ is recursively enumerable, but not recursive",
       "$L$ is recursive, but not context-free",
@@ -813,7 +813,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following statements about the context free grammar\n\n$G = \\left \\{ S \\rightarrow SS, S \\rightarrow ab, S \\rightarrow ba, S \\rightarrow \\epsilon \\right \\}$\n\nI. $G$ is ambiguous\nII. $G$ produces all strings with equal number of $a$’s and $b$’s\nIII. $G$ can be accepted by a deterministic PDA.\n\nWhich combination below expresses all the true statements about $G$?",
+    "text": "Consider the following statements about the context free grammar\n\n$$G = \\left \\{ S \\rightarrow SS, S \\rightarrow ab, S \\rightarrow ba, S \\rightarrow \\epsilon \\right \\}$$\n\nI. $G$ is ambiguous\nII. $G$ produces all strings with equal number of $a$’s and $b$’s\nIII. $G$ can be accepted by a deterministic PDA.\n\nWhich combination below expresses all the true statements about $G$?",
     "options": [
       "I only",
       "I and III only",
@@ -917,7 +917,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Given two three bit numbers $a_{2}a_{1}a_{0}$ and $b_{2}b_{1}b_{0}$ and $c$ the carry in, the function that represents the carry generate function when these two numbers are added is:",
+    "text": "Given two three bit numbers $a_{2}a_{1}a_{0}$ and $b_{2}b_{1}b_{0}$ and $c$ the carry in, the function that represents the c*arry* generate function when these two numbers are added is:",
     "options": [
       "$a_{2}b_{2}+a_{2}a_{1}b_{1}+a_{2}a_{1}a_{0}b_{0}+a_{2}a_{0}b_{1}b_{0}+a_{1}b_{2}b_{1}+a_{1}a_{0}b_{2}b_{0}+a_{0}b_{2}b_{1}b_{0}$",
       "$a_{2}b_{2}+a_{2}b_{1}b_{0}+a_{2}a_{1}b_{1}b_{0}+a_{1}a_{0}b_{2}b_{1}+a_{1}a_{0}b_{2}+a_{1}a_{0}b_{2}b_{0}+a_{2}a_{0}b_{1}b_{0}$",
@@ -1203,7 +1203,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following graph:\n\n![Question diagram](/questions/gate-cse-2006-main/diagram-07.png)\n\nWhich one of the following cannot be the sequence of edges added, in that order, to a minimum spanning tree using Kruskal’s algorithm?",
+    "text": "Consider the following graph:\n\n![Question diagram](/questions/gate-cse-2006-main/diagram-07.png)\n\nWhich one of the following cannot be the sequence of edges added, **in that order**, to a minimum spanning tree using Kruskal’s algorithm?",
     "options": [
       "$(a-b),(d-f),(b-f),(d-c),(d-e)$",
       "$(a-b),(d-f),(d-c),(b-f),(d-e)$",
@@ -1255,7 +1255,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "An implementation of a queue $Q$, using two stacks $S1$ and $S2$, is given below:\n\n```c\nvoid insert (Q, x) { \n    push (S1, x); \n} \nvoid delete (Q) { \n    if (stack-empty(S2)) then \n        if (stack-empty(S1)) then { \n            print(“Q is empty”); \n            return; \n        } \n        else while (!(stack-empty(S1))){ \n            x=pop(S1); \n            push(S2,x); \n        } \n    x=pop(S2);\n}\n```\n\nLet $n$ insert and $m(\\leq n)$ delete operations be performed in an arbitrary order on an empty queue $Q$. Let $x$ and $y$ be the number of push and pop operations performed respectively in the process. Which one of the following is true for all $m$ and $n$?",
+    "text": "An implementation of a queue $Q$, using two stacks $S1$ and $S2$, is given below:\n\n```c\nvoid insert (Q, x) { \n    push (S1, x); \n} \nvoid delete (Q) { \n    if (stack-empty(S2)) then \n        if (stack-empty(S1)) then { \n            print(“Q is empty”); \n            return; \n        } \n        else while (!(stack-empty(S1))){ \n            x=pop(S1); \n            push(S2,x); \n        } \n    x=pop(S2);\n}\n```\n\nLet $n$ *insert* and $m(\\leq n)$ *delete* operations be performed in an arbitrary order on an empty queue $Q$. Let $x$ and $y$ be the number of *push* and *pop* operations performed respectively in the process. Which one of the following is true for all $m$ and $n$?",
     "options": [
       "$n+m\\leq x<2n$ and $2m\\leq y\\leq n+m$",
       "$n+m\\leq x<2n$ and $2m\\leq y\\leq 2n$",
@@ -1411,7 +1411,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider these two functions and two statements S1 and S2 about them.\n\n| ```c int work1(int *a, int i, int j) {     int x = a[i+2];     a[j] = x+1;     return a[i+2] - 3; } ``` | ```c int work2(int *a, int i, int j) {     int t1 = i+2;     int t2 = a[t1];     a[j] = t2+1;     return t2 - 3; } ``` |\n| --- | --- |\n\nS1: The transformation form work1 to work2 is valid, i.e., for any program state and input arguments, work2 will compute the same output and have the same effect on program state as work1\n\nS2: All the transformations applied to work1 to get work2 will always improve the performance (i.e reduce CPU time) of work2 compared to work1",
+    "text": "Consider these two functions and two statements S1 and S2 about them.\n\n:::question-table\n{\"rows\":[[{\"text\":\"```c\\nint work1(int *a, int i, int j)\\n{\\n    int x = a[i+2];\\n    a[j] = x+1;\\n    return a[i+2] - 3;\\n}\\n```\",\"header\":false,\"rowSpan\":1,\"colSpan\":1},{\"text\":\"```c\\nint work2(int *a, int i, int j)\\n{\\n    int t1 = i+2;\\n    int t2 = a[t1];\\n    a[j] = t2+1;\\n    return t2 - 3;\\n}\\n```\",\"header\":false,\"rowSpan\":1,\"colSpan\":1}]],\"bordered\":true}\n:::\n\nS1: The transformation form *work1* to *work2* is valid, i.e., for any program state and input arguments, *work2* will compute the same output and have the same effect on program state as *work1*\n\nS2: All the transformations applied to *work1* to get *work2* will always improve the performance (i.e reduce CPU time) of *work2* compared to *work1*",
     "options": [
       "S1 is false and S2 is false",
       "S1 is false and S2 is true",
@@ -1437,7 +1437,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following code written in a pass-by-reference language like FORTRAN and these statements about the code.\n\n```c\nsubroutine swap(ix,iy) \n     it = ix \nL1 : ix = iy \nL2 : iy = it \n    end \n    ia = 3 \n    ib = 8 \n    call swap (ia, ib+5)\n    print *, ia, ib \n    end\n```\n\nS1: The compiler will generate code to allocate a temporary nameless cell, initialize it to 13, and pass the address of the cell to swap\nS2: On execution the code will generate a runtime error on line L1\nS3: On execution the code will generate a runtime error on line L2\nS4: The program will print 13 and 8\nS5: The program will print 13 and -2\n\nExactly the following set of statement(s) is correct:",
+    "text": "Consider the following code written in a pass-by-reference language like FORTRAN and these statements about the code.\n\n```c\nsubroutine swap(ix,iy) \n     it = ix \nL1 : ix = iy \nL2 : iy = it \n    end \n    ia = 3 \n    ib = 8 \n    call swap (ia, ib+5)\n    print *, ia, ib \n    end\n```\n\n**S1**: The compiler will generate code to allocate a temporary nameless cell, initialize it to 13, and pass the address of the cell to swap\n**S2**: On execution the code will generate a runtime error on line L1\n**S3**: On execution the code will generate a runtime error on line L2\n**S4**: The program will print 13 and 8\n**S5**: The program will print 13 and -2\n\nExactly the following set of statement(s) is correct:",
     "options": [
       "S1 and S2",
       "S1 and S4",
@@ -1463,7 +1463,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider this C code to swap two integers and these five statements: the code\n\n```c\nvoid swap (int *px, int *py) \n{ \n        *px = *px - *py;\n        *py = *px + *py;\n        *px = *py - *px;      \n}\n```\n\nS1: will generate a compilation error\n\nS2: may generate a segmentation fault at runtime depending on the arguments passed\n\nS3: correctly implements the swap procedure for all input pointers referring to integers stored in memory locations accessible to the process\n\nS4: implements the swap procedure correctly for some but not all valid input pointers\n\nS5: may add or subtract integers and pointers",
+    "text": "Consider this C code to swap two integers and these five statements: the code\n\n```c\nvoid swap (int *px, int *py) \n{ \n        *px = *px - *py;\n        *py = *px + *py;\n        *px = *py - *px;      \n}\n```\n\n**S1**: will generate a compilation error\n\n**S2**: may generate a segmentation fault at runtime depending on the arguments passed\n\n**S3**: correctly implements the swap procedure for all input pointers referring to integers stored in memory locations accessible to the process\n\n**S4**: implements the swap procedure correctly for some but not all valid input pointers\n\n**S5**: may add or subtract integers and pointers",
     "options": [
       "S1",
       "S2 and S3",
@@ -1567,10 +1567,10 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "The atomic fetch-and-set $x, y$ instruction unconditionally sets the memory location $x$ to $1$ and fetches the old value of $x$ in $y$ without allowing any intervening access to the memory location $x$. Consider the following implementation of $P$ and $V$ functions on a binary semaphore $S$.\n\n```c\nvoid P (binary_semaphore *s) { \n    unsigned y; \n    unsigned *x = &(s->value); \n    do { \n        fetch-and-set x, y; \n    } while (y); \n}\n\nvoid V (binary_semaphore *s) { \n    S->value = 0; \n}\n```\n\nWhich one of the following is true?",
+    "text": "The atomic *fetch-and-set* $x, y$ instruction unconditionally sets the memory location $x$ to $1$ and fetches the old value of $x$ in $y$ without allowing any intervening access to the memory location $x$. Consider the following implementation of $P$ and $V$ functions on a binary semaphore $S$.\n\n```c\nvoid P (binary_semaphore *s) { \n    unsigned y; \n    unsigned *x = &(s->value); \n    do { \n        fetch-and-set x, y; \n    } while (y); \n}\n\nvoid V (binary_semaphore *s) { \n    S->value = 0; \n}\n```\n\nWhich one of the following is true?",
     "options": [
       "The implementation may not work if context switching is disabled in $P$",
-      "Instead of using fetch-and –set, a pair of normal load/store can be used",
+      "Instead of using *fetch-and –set*, a pair of normal load/store can be used",
       "The implementation of $V$ is wrong",
       "The code does not implement a binary semaphore"
     ],
@@ -1775,7 +1775,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the relation enrolled (student, course) in which (student, course) is the primary key, and the relation paid (student, amount) where student is the primary key. Assume no null values and no foreign keys or integrity constraints. Assume that amounts $6000, 7000, 8000, 9000$ and $10000$ were each paid by $20\\%$ of the students. Consider these query plans (Plan 1 on left, Plan 2 on right) to “list all courses taken by students who have paid more than x”\n\n![Question diagram](/questions/gate-cse-2006-main/diagram-08.png)\n\nA disk seek takes $4ms,$ disk data transfer bandwidth is $300$ MB/s and checking a tuple to see if amount is greater than $x$ takes $10µs.$ Which of the following statements is correct?",
+    "text": "Consider the relation enrolled (student, course) in which (student, course) is the primary key, and the relation paid (student, amount) where student is the primary key. Assume no null values and no foreign keys or integrity constraints. Assume that amounts $6000, 7000, 8000, 9000$ and $10000$ were each paid by $20\\%$ of the students. Consider these query plans (Plan 1 on left, Plan 2 on right) to *“list all courses taken by students who have paid more than x”*\n\n![Question diagram](/questions/gate-cse-2006-main/diagram-08.png)\n\nA disk seek takes $4ms,$ disk data transfer bandwidth is $300$ MB/s and checking a tuple to see if amount is greater than $x$ takes $10µs.$ Which of the following statements is correct?",
     "options": [
       "Plan 1 and Plan 2 will not output identical row sets for all databases",
       "A course may be listed more than once in the output of Plan 1 for some databases",
@@ -2009,7 +2009,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Barrier is a synchronization construct where a set of processes synchronizes globally i.e., each process in the set arrives at the barrier and waits for all others to arrive and then all processes leave the barrier. Let the number of processes in the set be three and $S$ be a binary semaphore with the usual $P$ and $V$ functions. Consider the following $C$ implementation of a barrier with line numbers shown on left.\n\nvoid barrier (void) {\n\n```c\n   1: P(S);\n   2: process_arrived++;\n   3: V(S);\n   4: while (process_arrived !=3);\n   5: P(S);\n   6: process_left++;\n   7: if (process_left==3) {\n   8:     process_arrived = 0;\n   9:     process_left = 0;\n   10: }\n   11: V(S);\n```\n\n}\n\nThe variables process_arrived and process_left are shared among all processes and are initialized to zero. In a concurrent program all the three processes call the barrier function when they need to synchronize globally.\n\nThe above implementation of barrier is incorrect. Which one of the following is true?",
+    "text": "Barrier is a synchronization construct where a set of processes synchronizes globally i.e., each process in the set arrives at the barrier and waits for all others to arrive and then all processes leave the barrier. Let the number of processes in the set be three and $S$ be a binary semaphore with the usual $P$ and $V$ functions. Consider the following $C$ implementation of a barrier with line numbers shown on left.\n\nvoid barrier (void) {\n\n```c\n   1: P(S);\n   2: process_arrived++;\n   3: V(S);\n   4: while (process_arrived !=3);\n   5: P(S);\n   6: process_left++;\n   7: if (process_left==3) {\n   8:     process_arrived = 0;\n   9:     process_left = 0;\n   10: }\n   11: V(S);\n```\n\n}\n\nThe variables *process_arrived* and *process_left* are shared among all processes and are initialized to zero. In a concurrent program all the three processes call the barrier function when they need to synchronize globally.\n\nThe above implementation of barrier is incorrect. Which one of the following is true?",
     "options": [
       "The barrier implementation is wrong due to the use of binary semaphore $S$",
       "The barrier implementation may lead to a deadlock if two barrier in invocations are used in immediate succession.",
@@ -2061,7 +2061,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "A CPU has a $32 KB$ direct mapped cache with $128$ byte-block size. Suppose A is two dimensional array of size $512 \\times512$ with elements that occupy $8$-bytes each. Consider the following two C code segments, $P1$ and $P2$.\n\nP1:\n\n```c\nfor (i=0; i<512; i++)\n{ \n    for (j=0; j<512; j++)\n    { \n        x +=A[i] [j]; \n    } \n}\n```\n\nP2:\n\n```c\nfor (i=0; i<512; i++)\n{ \n    for (j=0; j<512; j++)\n    { \n        x +=A[j] [i]; \n    } \n}\n```\n\n$P1$ and $P2$ are executed independently with the same initial state, namely, the array $A$ is not in the cache and $i$, $j$, $x$ are in registers. Let the number of cache misses experienced by $P1$ be $M_{1}$and that for $P2$ be $M_{2}$.\n\nThe value of $M_{1}$ is:",
+    "text": "A CPU has a $32 KB$ direct mapped cache with $128$ byte-block size. Suppose A is two dimensional array of size $512 \\times512$ with elements that occupy $8$-bytes each. Consider the following two C code segments, $P1$ and $P2$.\n\nP1:\n\n```c\nfor (i=0; i<512; i++)\n{ \n    for (j=0; j<512; j++)\n    { \n        x +=A[i] [j]; \n    } \n}\n```\n\nP2:\n\n```c\nfor (i=0; i<512; i++)\n{ \n    for (j=0; j<512; j++)\n    { \n        x +=A[j] [i]; \n    } \n}\n```\n\n$P1$ and $P2$ are executed independently with the same initial state, namely, the array $A$ is not in the cache and *$i$, $j$, $x$* are in registers. Let the number of cache misses experienced by $P1$ be $M_{1}$and that for $P2$ be $M_{2}$.\n\nThe value of $M_{1}$ is:",
     "options": [
       "$0$",
       "$2048$",
@@ -2087,7 +2087,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "A CPU has a $32$ $KB$ direct mapped cache with $128$ byte-block size. Suppose $A$ is two dimensional array of size $512 \\times512$ with elements that occupy $8-bytes$ each. Consider the following two $C$ code segments, $P1$ and $P2$.\n\n$P1$:\n\n```c\nfor (i=0; i<512; i++)\n{ \n    for (j=0; j<512; j++)\n    { \n        x +=A[i] [j]; \n    } \n}\n```\n\nP2:\n\n```c\nfor (i=0; i<512; i++)\n{ \n    for (j=0; j<512; j++)\n    { \n        x +=A[j] [i]; \n    } \n}\n```\n\n$P1$ and $P2$ are executed independently with the same initial state, namely, the array $A$ is not in the cache and $i$, $j$, $x$ are in registers. Let the number of cache misses experienced by $P1$ be $M1$ and that for $P2$ be $M2$.\n\nThe value of the ratio $\\frac{M_{1}}{M_{2}}$:",
+    "text": "A **CPU** has a $32$ $KB$ direct mapped cache with $128$ byte-block size. Suppose $A$ is two dimensional array of size $512 \\times512$ with elements that occupy $8-bytes$ each. Consider the following two $C$ code segments, $P1$ and $P2$.\n\n$P1$:\n\n```c\nfor (i=0; i<512; i++)\n{ \n    for (j=0; j<512; j++)\n    { \n        x +=A[i] [j]; \n    } \n}\n```\n\nP2:\n\n```c\nfor (i=0; i<512; i++)\n{ \n    for (j=0; j<512; j++)\n    { \n        x +=A[j] [i]; \n    } \n}\n```\n\n$P1$ and $P2$ are executed independently with the same initial state, namely, the array $A$ is not in the cache and $i$, $j$, $x$ are in registers. Let the number of cache misses experienced by $P1$ be $M1$ and that for $P2$ be $M2$.\n\nThe value of the ratio $\\frac{M_{1}}{M_{2}}$:",
     "options": [
       "$0$",
       "$\\frac{1}{16}$",

@@ -21,13 +21,17 @@ function code(pre){const fragment=parse(pre.innerHTML);const lines=fragment.quer
 function render(node){
  if(node.nodeType===3)return node.text.replace(/[\r\n\t]+/g,' ');
  const tag=node.rawTagName?.toLowerCase();
- if(tag==='script')return node.getAttribute('type')?.startsWith('math/tex')?'$'+node.text.replace(/[\r\n]+/g,' ')+'$':'';
+ if(tag==='script'){const type=node.getAttribute('type')||'';const tex=node.text.replace(/[\r\n]+/g,' ').trim();const delimiter=type.includes('mode=display')?'$$':'$';return type.startsWith('math/tex')&&tex?delimiter+tex+delimiter:'';}
  if(tag==='style'||/MathJax|mjx-chtml/.test(node.getAttribute?.('class')||''))return '';
  if(tag==='img'){const src=node.getAttribute('src');if(!assets.has(src))assets.set(src,`diagram-${String(assets.size+1).padStart(2,'0')}${path.extname(src).toLowerCase()}`);const alt=node.getAttribute('alt')?.trim()||'Question diagram';return `\n\n![${alt}](/questions/gate-2025-set-2/${assets.get(src)})\n\n`;}
  if(tag==='pre')return '\n\n```c\n'+code(node)+'\n```\n\n';
  if(tag==='br')return '\n';
  if(tag==='ol'||tag==='ul'){const roman=/roman/.test(node.getAttribute('style')||'');const upper=/upper/.test(node.getAttribute('style')||'');return '\n\n'+node.childNodes.filter(n=>n.rawTagName==='li').map((n,i)=>{let label=roman?['i','ii','iii','iv','v'][i]:tag==='ul'?'•':String(i+1);if(upper)label=label.toUpperCase();return label+'. '+clean(n.childNodes.map(render).join(''));}).join('\n')+'\n\n';}
- const value=(node.childNodes||[]).map(render).join('');return ['p','div','blockquote'].includes(tag)?'\n\n'+value+'\n\n':value;
+ const value=(node.childNodes||[]).map(render).join('');
+ if(tag==='strong'||tag==='b')return '**'+value+'**';
+ if(tag==='em'||tag==='i')return '*'+value+'*';
+ if(['u','sub','sup','code'].includes(tag))return clean(value)?'<'+tag+'>'+value+'</'+tag+'>':value;
+ return ['p','div','blockquote'].includes(tag)?'\n\n'+value+'\n\n':value;
 }
 const records=questions.map((q,index)=>{
  const postId=q.getAttribute('data-postid'),originalNumber=Number(q.getAttribute('data-orignum'));

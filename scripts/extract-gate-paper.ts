@@ -10,6 +10,7 @@ import { subjects } from '../src/lib/questions/catalog';
 import type { Question } from '../src/types';
 import { validateQuestionContent } from './lib/question-content';
 import { numericalRanges } from '../src/lib/questions/engine';
+import {sourceTableBlock} from '../src/lib/questions/rich-content';
 
 const require = createRequire(import.meta.url);
 const { parse } = require('next/dist/compiled/node-html-parser');
@@ -127,7 +128,7 @@ const TAG_TO_TOPIC: Array<[RegExp, string, string?]> = [
 
 function clean(text: string): string {
   const blocks: string[] = [];
-  const masked = text.replace(/```[\s\S]*?```/g, (block) => {
+  const masked = text.replace(/:::question-table\n[^\n]*\n:::|```[\s\S]*?```/g, (block) => {
     blocks.push(block);
     return `__CODE_BLOCK_${blocks.length - 1}__`;
   });
@@ -252,7 +253,7 @@ export async function extractSavedPaper(inputPath: string, {
     if (tag === 'script') {
       if (!node.getAttribute('type')?.startsWith('math/tex')) return '';
       const tex = normalizeSavedTex(node.text.replace(/[\r\n]+/g, ' ').trim());
-      return tex ? '$' + tex + '$' : '';
+      return tex ? (node.getAttribute('type').includes('mode=display') ? '$$' + tex + '$$' : '$' + tex + '$') : '';
     }
     if (tag === 'style' || /MathJax|mjx-chtml|MJX_Assistive_MathML/.test(node.getAttribute?.('class') || '')) return '';
     if (tag === 'img') {
@@ -277,15 +278,13 @@ export async function extractSavedPaper(inputPath: string, {
     if (tag === 'br') return '\n';
     if (tag === 'table') {
       const rows = node.querySelectorAll('tr').map((tr: any) =>
-        tr.childNodes.filter((c: any) => c.rawTagName === 'th' || c.rawTagName === 'td').map((cell: any) => clean(cell.childNodes.map(render).join('')).replace(/\n+/g, ' '))
-      ).filter((r: string[]) => r.length > 0);
+        tr.childNodes.filter((c: any) => c.rawTagName === 'th' || c.rawTagName === 'td').map((cell: any) => ({
+          text: clean(cell.childNodes.map(render).join('')), header: cell.rawTagName === 'th',
+          rowSpan: Math.max(1, Number(cell.getAttribute('rowspan')) || 1), colSpan: Math.max(1, Number(cell.getAttribute('colspan')) || 1),
+        }))
+      ).filter((r: unknown[]) => r.length > 0);
       if (!rows.length) return '';
-      const cols = Math.max(...rows.map((r: string[]) => r.length));
-      const pad = (r: string[]) => Array.from({ length: cols }, (_, i) => r[i] || '').join(' | ');
-      const header = `| ${pad(rows[0])} |`;
-      const sep = `| ${Array.from({ length: cols }, () => '---').join(' | ')} |`;
-      const body = rows.slice(1).map((r: string[]) => `| ${pad(r)} |`).join('\n');
-      return `\n\n${header}\n${sep}${body ? '\n' + body : ''}\n\n`;
+      return '\n\n' + sourceTableBlock({rows, bordered: !!node.getAttribute('border') && node.getAttribute('border') !== '0'}) + '\n\n';
     }
     if (tag === 'ol' || tag === 'ul') {
       const style = node.getAttribute('style') || '';
@@ -305,6 +304,9 @@ export async function extractSavedPaper(inputPath: string, {
       );
     }
     const value = (node.childNodes || []).map(render).join('');
+    if (tag === 'strong' || tag === 'b') return `**${value}**`;
+    if (tag === 'em' || tag === 'i') return `*${value}*`;
+    if (['u', 'sub', 'sup', 'code'].includes(tag)) return clean(value) ? `<${tag}>${value}</${tag}>` : value;
     return ['p', 'div', 'blockquote'].includes(tag) ? `\n\n${value}\n\n` : value;
   }
 

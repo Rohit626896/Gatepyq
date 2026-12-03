@@ -371,7 +371,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 1,
-    "text": "Choose the best matching between $\\text{Group 1}$ and $\\text{Group 2}$\n\n$\\begin{array}{|l|l|}\\hline \\textbf{Group-1} & \\textbf{Group-2} \\\\\\hline \\text{P. Data link layer} & \\text{1. Ensures reliable transport of data over a physical point-}\\\\ & \\text{to-point link} \\\\\\hline \\text{Q. Network layer} & \\text{2. Encodes/decodes data for physical transmission} \\\\\\hline \\text{R. Transport layer} & \\text{3. Allows end-to-end communication between two }\\\\ & \\text{processes} \\\\\\hline \\text{} & \\text{4. Routes data from one network node to the next} \\\\\\hline \\end{array}$",
+    "text": "Choose the best matching between $\\text{Group 1}$ and $\\text{Group 2}$\n\n$$\\begin{array}{|l|l|}\\hline \\textbf{Group-1} & \\textbf{Group-2} \\\\\\hline \\text{P. Data link layer} & \\text{1. Ensures reliable transport of data over a physical point-}\\\\ & \\text{to-point link} \\\\\\hline \\text{Q. Network layer} & \\text{2. Encodes/decodes data for physical transmission} \\\\\\hline \\text{R. Transport layer} & \\text{3. Allows end-to-end communication between two }\\\\ & \\text{processes} \\\\\\hline \\text{} & \\text{4. Routes data from one network node to the next} \\\\\\hline \\end{array}$$",
     "options": [
       "$\\text{P-1, Q-4, R-3}$",
       "$\\text{P-2, Q-4, R-1}$",
@@ -1151,7 +1151,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the grammar with the following translation rules and $E$ as the start symbol$\\begin{array}{lll} E \\rightarrow E_ 1\\# \\: T & \\qquad\\left\\{E.value = E_1.value * T.value\\right\\}\\\\ \\qquad\\mid T & \\qquad \\{E.value = T.value\\}\\\\ T \\rightarrow T_1 \\& \\: F &\\qquad \\{T.value = T_1.value + F.value\\}\\\\ \\qquad\\mid F&\\qquad \\{T.value = F.value\\}\\\\ F \\rightarrow \\text{num}&\\qquad \\{F.value=num.value\\} \\end{array}$\n\nCompute $E.value$ for the root of the parse tree for the expression:$2$ # $3$ & $5$ # $6$ & $4$",
+    "text": "Consider the grammar with the following translation rules and $E$ as the start symbol$$\\begin{array}{lll} E \\rightarrow E_ 1\\# \\: T & \\qquad\\left\\{E.value = E_1.value * T.value\\right\\}\\\\ \\qquad\\mid T & \\qquad \\{E.value = T.value\\}\\\\ T \\rightarrow T_1 \\& \\: F &\\qquad \\{T.value = T_1.value + F.value\\}\\\\ \\qquad\\mid F&\\qquad \\{T.value = F.value\\}\\\\ F \\rightarrow \\text{num}&\\qquad \\{F.value=num.value\\} \\end{array}$$\n\nCompute $E.value$ for the root of the parse tree for the expression:$2$ # $3$ & $5$ # $6$ & $4$",
     "options": [
       "$200$",
       "$180$",
@@ -1177,7 +1177,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following set of processes, with the arrival times and the CPU-burst times gives in milliseconds.$\\small \\begin{array}{|c|c|c|} \\hline \\textbf{Process} & \\textbf{Arrival Time} & \\textbf{Burst Time}\\\\\\hline \\text{P1} & 0 & 5\\\\ \\text{P2} & 1 & 3\\\\ \\text{P3} & 2 & 3 \\\\ \\text{P4} & 4 & 1\\\\\\hline \\end{array}$What is the average turnaround time for these processes with the preemptive shortest remaining processing time first (SRPT) algorithm?",
+    "text": "Consider the following set of processes, with the arrival times and the CPU-burst times gives in milliseconds.$$\\small \\begin{array}{|c|c|c|} \\hline \\textbf{Process} & \\textbf{Arrival Time} & \\textbf{Burst Time}\\\\\\hline \\text{P1} & 0 & 5\\\\ \\text{P2} & 1 & 3\\\\ \\text{P3} & 2 & 3 \\\\ \\text{P4} & 4 & 1\\\\\\hline \\end{array}$$What is the average turnaround time for these processes with the preemptive shortest remaining processing time first (SRPT) algorithm?",
     "options": [
       "$5.50$",
       "$5.75$",
@@ -1229,7 +1229,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider two processes $P_1$ and $P_2$ accessing the shared variables $X$ and $Y$ protected by two binary semaphores $S_X$ and $S_Y$ respectively, both initialized to 1. $P$ and $V$ denote the usual semaphore operators, where $P$ decrements the semaphore value, and $V$ increments the semaphore value. The pseudo-code of $P_1$ and $P_2$ is as follows:\n$\\begin{array}{|l|l|} \\hline P_1: & P_2: \\\\ \\hline \\text{While true do \\{} & \\text{While true do \\{} \\\\ L_1:\\dots\\dots & L_3:\\dots\\dots \\\\ L_2:\\dots\\dots & L_4:\\dots\\dots \\\\ \\text{X = X + 1;} & \\text{Y = Y + 1;} \\\\ Y = Y - 1; & X = Y - 1; \\\\ V(S_X); & V(S_Y); \\\\ V(S_Y); & V(S_X); \\\\ \\} & \\} \\\\ \\hline \\end{array}$\nIn order to avoid deadlock, the correct operators at $L_1$, $L_2$, $L_3$ and $L_4$ are respectively.",
+    "text": "Consider two processes $P_1$ and $P_2$ accessing the shared variables $X$ and $Y$ protected by two binary semaphores $S_X$ and $S_Y$ respectively, both initialized to 1. $P$ and $V$ denote the usual semaphore operators, where $P$ decrements the semaphore value, and $V$ increments the semaphore value. The pseudo-code of $P_1$ and $P_2$ is as follows:\n$$\\begin{array}{|l|l|} \\hline P_1: & P_2: \\\\ \\hline \\text{While true do \\{} & \\text{While true do \\{} \\\\ L_1:\\dots\\dots & L_3:\\dots\\dots \\\\ L_2:\\dots\\dots & L_4:\\dots\\dots \\\\ \\text{X = X + 1;} & \\text{Y = Y + 1;} \\\\ Y = Y - 1; & X = Y - 1; \\\\ V(S_X); & V(S_Y); \\\\ V(S_Y); & V(S_X); \\\\ \\} & \\} \\\\ \\hline \\end{array}$$\nIn order to avoid deadlock, the correct operators at $L_1$, $L_2$, $L_3$ and $L_4$ are respectively.",
     "options": [
       "$P(S_Y), P(S_X); P(S_X), P(S_Y)$",
       "$P(S_X), P(S_Y); P(S_Y), P(S_X)$",
@@ -1411,7 +1411,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "The routing table of a router is shown below:\n$\\begin{array}{|l|l|l|} \\hline \\textbf {Destination} & \\textbf {Subnet Mask} & \\textbf{Interface} \\\\\\hline \\text {128.75.43.0} & \\text{255.255.255.0} & \\text{Eth$0$} \\\\\\hline\\text {128.75.43.0} & \\text{255.255.255.128} & \\text{Eth$1$} \\\\\\hline\\text {192.12.17.5} & \\text{255.255.255.255} & \\text{Eth$3$}\\\\\\hline \\text {Default} & \\text{} & \\text{Eth$2$}\\\\\\hline\\end{array}$\nOn which interface will the router forward packets addressed to destinations $128.75.43.16$ and $192.12.17.10$ respectively?",
+    "text": "The routing table of a router is shown below:\n$$\\begin{array}{|l|l|l|} \\hline \\textbf {Destination} & \\textbf {Subnet Mask} & \\textbf{Interface} \\\\\\hline \\text {128.75.43.0} & \\text{255.255.255.0} & \\text{Eth$0$} \\\\\\hline\\text {128.75.43.0} & \\text{255.255.255.128} & \\text{Eth$1$} \\\\\\hline\\text {192.12.17.5} & \\text{255.255.255.255} & \\text{Eth$3$}\\\\\\hline \\text {Default} & \\text{} & \\text{Eth$2$}\\\\\\hline\\end{array}$$\nOn which interface will the router forward packets addressed to destinations $128.75.43.16$ and $192.12.17.10$ respectively?",
     "options": [
       "Eth$1$ and Eth$2$",
       "Eth$0$ and Eth$2$",
@@ -1619,7 +1619,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following program segment for a hypothetical CPU having three user registers $R_1, R_2$ and $R_3.$ $\\begin{array}{|l|l|c|} \\hline \\text {Instruction} & \\text{Operation }& \\text{Instruction size} \\\\&& \\text{(in words)} \\\\\\hline \\text{MOV $R_1,5000$} & \\text{$R_1$} \\leftarrow \\text{Memory$[5000]$}& \\text{$2$} \\\\\\hline\\text{MOV $R2,(R1)$} & \\text{$R2$} \\leftarrow \\text{Memory$[(R_1)]$}& \\text{$1$} \\\\\\hline \\text{ADD $R_2,R_3$} & \\text{$R2$} \\leftarrow \\text{$R_2 + R_3$} & \\text{$1$} \\\\\\hline \\text{MOV $6000,R_2$} & \\text{Memory$[6000]$} \\leftarrow \\text{$R_2$} & \\text{$2$} \\\\\\hline \\text{HALT} & \\text{Machine Halts} & \\text{$1$} \\\\\\hline \\end{array}$Consider that the memory is byte addressable with size $32$ bits, and the program has been loaded starting from memory location $1000$ (decimal). If an interrupt occurs while the CPU has been halted after executing the HALT instruction, the return address (in decimal) saved in the stack will be",
+    "text": "Consider the following program segment for a hypothetical CPU having three user registers $R_1, R_2$ and $R_3.$ $$\\begin{array}{|l|l|c|} \\hline \\text {Instruction} & \\text{Operation }& \\text{Instruction size} \\\\&& \\text{(in words)} \\\\\\hline \\text{MOV $R_1,5000$} & \\text{$R_1$} \\leftarrow \\text{Memory$[5000]$}& \\text{$2$} \\\\\\hline\\text{MOV $R2,(R1)$} & \\text{$R2$} \\leftarrow \\text{Memory$[(R_1)]$}& \\text{$1$} \\\\\\hline \\text{ADD $R_2,R_3$} & \\text{$R2$} \\leftarrow \\text{$R_2 + R_3$} & \\text{$1$} \\\\\\hline \\text{MOV $6000,R_2$} & \\text{Memory$[6000]$} \\leftarrow \\text{$R_2$} & \\text{$2$} \\\\\\hline \\text{HALT} & \\text{Machine Halts} & \\text{$1$} \\\\\\hline \\end{array}$$Consider that the memory is byte addressable with size $32$ bits, and the program has been loaded starting from memory location $1000$ (decimal). If an interrupt occurs while the CPU has been halted after executing the HALT instruction, the return address (in decimal) saved in the stack will be",
     "options": [
       "$1007$",
       "$1020$",
@@ -1645,7 +1645,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Consider the following program segment for a hypothetical CPU having three user registers $R_1, R_2$ and $R_3.$\n\n$\\begin{array}{|l|l|c|} \\hline \\text{Instruction} & \\text{Operation} & \\text{Instruction size (in Words)} \\\\ \\hline \\text{MOV } R_1, 5000 & R_1 \\leftarrow \\text{Memory}[5000] & 2 \\\\ \\hline \\text{MOV } R_2, (R_1) & R_2 \\leftarrow \\text{Memory}[(R_1)] & 1 \\\\ \\hline \\text{ADD } R_2, R_3 & R_2 \\leftarrow R_2 + R_3 & 1 \\\\ \\hline \\text{MOV } 6000, R_2 & \\text{Memory}[6000] \\leftarrow R_2 & 2 \\\\ \\hline \\text{Halt} & \\text{Machine Halts} & 1 \\\\ \\hline \\end{array}$\n\nLet the clock cycles required for various operations be as follows:\n\n$\\begin{array}{|l|l|} \\hline \\text {Register to/from memory transfer} & \\text{3 clock cycles } \\\\\\hline \\text {ADD with both operands in register} & \\text{1 clock cycles } \\\\\\hline \\text {Instruction fetch and decode} & \\text{2 clock cycles }\\\\\\hline \\end{array}$\n\nThe total number of clock cycles required to execute the program is",
+    "text": "Consider the following program segment for a hypothetical CPU having three user registers $R_1, R_2$ and $R_3.$\n\n$$\\begin{array}{|l|l|c|} \\hline \\text{Instruction} & \\text{Operation} & \\text{Instruction size (in Words)} \\\\ \\hline \\text{MOV } R_1, 5000 & R_1 \\leftarrow \\text{Memory}[5000] & 2 \\\\ \\hline \\text{MOV } R_2, (R_1) & R_2 \\leftarrow \\text{Memory}[(R_1)] & 1 \\\\ \\hline \\text{ADD } R_2, R_3 & R_2 \\leftarrow R_2 + R_3 & 1 \\\\ \\hline \\text{MOV } 6000, R_2 & \\text{Memory}[6000] \\leftarrow R_2 & 2 \\\\ \\hline \\text{Halt} & \\text{Machine Halts} & 1 \\\\ \\hline \\end{array}$$\n\nLet the clock cycles required for various operations be as follows:\n\n$$\\begin{array}{|l|l|} \\hline \\text {Register to/from memory transfer} & \\text{3 clock cycles } \\\\\\hline \\text {ADD with both operands in register} & \\text{1 clock cycles } \\\\\\hline \\text {Instruction fetch and decode} & \\text{2 clock cycles }\\\\\\hline \\end{array}$$\n\nThe total number of clock cycles required to execute the program is",
     "options": [
       "$29$",
       "$24$",
@@ -1853,7 +1853,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "The following is the incomplete operation table of a $4-$element group.\n\n$\\begin{array}{|l|l|l|l|l|} \\hline \\textbf{*} & \\textbf{e}& \\textbf{a} &\\textbf{b} & \\textbf{c}\\\\\\hline \\textbf{e} & \\text{e}& \\text{a} & \\text{b} & \\text{c} \\\\\\hline \\textbf{a} & \\text{a}& \\text{b} & \\text{c} & \\text{e}\\\\\\hline \\textbf{b}\\\\\\hline \\textbf{c} \\\\\\hline\\end{array}$\n\nThe last row of the table is",
+    "text": "The following is the incomplete operation table of a $4-$element group.\n\n$$\\begin{array}{|l|l|l|l|l|} \\hline \\textbf{*} & \\textbf{e}& \\textbf{a} &\\textbf{b} & \\textbf{c}\\\\\\hline \\textbf{e} & \\text{e}& \\text{a} & \\text{b} & \\text{c} \\\\\\hline \\textbf{a} & \\text{a}& \\text{b} & \\text{c} & \\text{e}\\\\\\hline \\textbf{b}\\\\\\hline \\textbf{c} \\\\\\hline\\end{array}$$\n\nThe last row of the table is",
     "options": [
       "$c\\;a\\;e\\; b$",
       "$c\\; b\\; a\\; e$",
@@ -2191,7 +2191,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "A program takes as input a balanced binary search tree with $n$ leaf nodes and computes the value of a function $g(x)$ for each node $x$. If the cost of computing $g(x)$ is: $\\Large \\min \\left ( \\substack{\\text{number of leaf-nodes}\\\\\\text{in left-subtree of $x$}}\\;,\\; \\substack{\\text{number of leaf-nodes}\\\\\\text{in right-subtree of $x$}}\\right )$\n\nThen the worst-case time complexity of the program is?",
+    "text": "A program takes as input a balanced binary search tree with $n$ leaf nodes and computes the value of a function $g(x)$ for each node $x$. If the cost of computing $g(x)$ is: $$\\Large \\min \\left ( \\substack{\\text{number of leaf-nodes}\\\\\\text{in left-subtree of $x$}}\\;,\\; \\substack{\\text{number of leaf-nodes}\\\\\\text{in right-subtree of $x$}}\\right )$$\n\nThen the worst-case time complexity of the program is?",
     "options": [
       "$\\Theta (n)$",
       "$\\Theta (n \\log n)$",
@@ -2321,7 +2321,7 @@
     "session": "Main",
     "type": "MCQ",
     "marks": 2,
-    "text": "Choose the best matching between the programming styles in Group 1 and their characteristics in Group 2.$\\begin{array}{|ll|ll|}\\hline \\rlap{\\textbf{Group 1}} & & \\rlap{\\textbf{Group 2}} \\\\\\hline P. & \\text{Functional} & 1. & \\text{Common-based, procedural} \\\\ Q. & \\text{Logic} & 2. & \\text{Imperative, abstract data types} \\\\ R. & \\text{Object-oriented} & 3. & \\text{Side-effect free, declarative, expression evaluations} \\\\ S. & \\text{Imperative} & 4. & \\text{Declarative, clausal representation, theorem proving} \\\\\\hline \\end{array}$",
+    "text": "Choose the best matching between the programming styles in Group 1 and their characteristics in Group 2.$$\\begin{array}{|ll|ll|}\\hline \\rlap{\\textbf{Group 1}} & & \\rlap{\\textbf{Group 2}} \\\\\\hline P. & \\text{Functional} & 1. & \\text{Common-based, procedural} \\\\ Q. & \\text{Logic} & 2. & \\text{Imperative, abstract data types} \\\\ R. & \\text{Object-oriented} & 3. & \\text{Side-effect free, declarative, expression evaluations} \\\\ S. & \\text{Imperative} & 4. & \\text{Declarative, clausal representation, theorem proving} \\\\\\hline \\end{array}$$",
     "options": [
       "$P-2\\quad Q-3\\quad R-4\\quad S-1$",
       "$P-4\\quad Q-3 \\quad R-2\\quad S-1$",
